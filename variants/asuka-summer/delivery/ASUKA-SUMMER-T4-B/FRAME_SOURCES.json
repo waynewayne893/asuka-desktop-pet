@@ -1,0 +1,512 @@
+{
+  "index_base": 0,
+  "crop_box_convention": "[left, top, right, bottom], right and bottom excluded",
+  "state_sources": {
+    "waving": {
+      "selected_version": "v1",
+      "status": "selected",
+      "source_file": "waving/raw/waving-v1.png",
+      "source_sha256": "b4e69789af25c357af85cfb19089cafee3fa31d639ab9ebbc0901e92cd62cae0",
+      "prompt_file": "waving/prompts/waving-v1.txt",
+      "frame_canvas": [
+        490,
+        724
+      ],
+      "source_y_origin": 0,
+      "contact_frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "airborne_frames": [],
+      "leading_leg_note": null,
+      "frames": [
+        {
+          "index": 0,
+          "file": "waving/frames/waving_00.png",
+          "source_file": "waving/raw/waving-v1.png",
+          "crop_box_xyxy": [
+            95,
+            0,
+            585,
+            724
+          ],
+          "sha256": "cf2e4dc1dfc13003805c309f5251aef89e3ad895c669127d7454e3de585a4d99",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left, screen-right relaxed wrist: one visible red watch; raised/lowering right hand bare.",
+          "solid_sole_y_exclusive": 686
+        },
+        {
+          "index": 1,
+          "file": "waving/frames/waving_01.png",
+          "source_file": "waving/raw/waving-v1.png",
+          "crop_box_xyxy": [
+            589,
+            0,
+            1079,
+            724
+          ],
+          "sha256": "4f37e4ddaa337706572d486e161f0713d157e3427d6d610a7c26a6cdfc2ab3f9",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left, screen-right relaxed wrist: one visible red watch; raised/lowering right hand bare.",
+          "solid_sole_y_exclusive": 685
+        },
+        {
+          "index": 2,
+          "file": "waving/frames/waving_02.png",
+          "source_file": "waving/raw/waving-v1.png",
+          "crop_box_xyxy": [
+            1085,
+            0,
+            1575,
+            724
+          ],
+          "sha256": "46fb2403baa7f296a6bea58ba728ad86e7d00ac2f736246a17024b592b84c785",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left, screen-right relaxed wrist: one visible red watch; raised/lowering right hand bare.",
+          "solid_sole_y_exclusive": 686
+        },
+        {
+          "index": 3,
+          "file": "waving/frames/waving_03.png",
+          "source_file": "waving/raw/waving-v1.png",
+          "crop_box_xyxy": [
+            1580,
+            0,
+            2070,
+            724
+          ],
+          "sha256": "35e8397954eb9e502fcd2da8bf88e4672afd693b36a40dce0b965cf6fe5d6487",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left, screen-right relaxed wrist: one visible red watch; raised/lowering right hand bare.",
+          "solid_sole_y_exclusive": 686
+        }
+      ]
+    },
+    "running": {
+      "selected_version": "v1",
+      "status": "selected",
+      "source_file": "running/raw/running-v1.png",
+      "source_sha256": "37d431b832b62c8d3a48fa176ef700cdd3fbacc0909a38b87c2297fbe01444f6",
+      "prompt_file": "running/prompts/running-v1.txt",
+      "frame_canvas": [
+        354,
+        724
+      ],
+      "source_y_origin": 0,
+      "contact_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "airborne_frames": [],
+      "leading_leg_note": null,
+      "frames": [
+        {
+          "index": 0,
+          "file": "running/frames/running_00.png",
+          "source_file": "running/raw/running-v1.png",
+          "crop_box_xyxy": [
+            10,
+            0,
+            364,
+            724
+          ],
+          "sha256": "24d3643f508eeb023d9262b65acf3e19e16a15f4960d200ada576f5382fb9086",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder across the waist to one red watch; right arm traced to chin, bare.",
+          "solid_sole_y_exclusive": 686
+        },
+        {
+          "index": 1,
+          "file": "running/frames/running_01.png",
+          "source_file": "running/raw/running-v1.png",
+          "crop_box_xyxy": [
+            371,
+            0,
+            725,
+            724
+          ],
+          "sha256": "3f08004b3ab0920e977ee1491ce5d173223cfe8ab95dcc5b9512dce248b09fcf",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder across the waist to one red watch; right arm traced to chin, bare.",
+          "solid_sole_y_exclusive": 686
+        },
+        {
+          "index": 2,
+          "file": "running/frames/running_02.png",
+          "source_file": "running/raw/running-v1.png",
+          "crop_box_xyxy": [
+            734,
+            0,
+            1088,
+            724
+          ],
+          "sha256": "3926da395a812ca08f17b467c3aa7cbe58754dcbff3e2fa8d4e1b78b480df51e",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder across the waist to one red watch; right arm traced to chin, bare.",
+          "solid_sole_y_exclusive": 686
+        },
+        {
+          "index": 3,
+          "file": "running/frames/running_03.png",
+          "source_file": "running/raw/running-v1.png",
+          "crop_box_xyxy": [
+            1093,
+            0,
+            1447,
+            724
+          ],
+          "sha256": "354c667bbf8e2e1d0b82e4a1fe0cc6f8a2c668898088cfa319061fd6cdeb8aab",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder across the waist to one red watch; right arm traced to chin, bare.",
+          "solid_sole_y_exclusive": 686
+        },
+        {
+          "index": 4,
+          "file": "running/frames/running_04.png",
+          "source_file": "running/raw/running-v1.png",
+          "crop_box_xyxy": [
+            1455,
+            0,
+            1809,
+            724
+          ],
+          "sha256": "2ed6c77e2b9c47194d4f2ebfd2f164b369f334b6507cf983a91c8e0b78883a7c",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder across the waist to one red watch; right arm traced to chin, bare.",
+          "solid_sole_y_exclusive": 686
+        },
+        {
+          "index": 5,
+          "file": "running/frames/running_05.png",
+          "source_file": "running/raw/running-v1.png",
+          "crop_box_xyxy": [
+            1816,
+            0,
+            2170,
+            724
+          ],
+          "sha256": "6934a712aebbd15425c73a982316b238915b0fd209ed7ee8788623622ca04e09",
+          "selected_version": "v1",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder across the waist to one red watch; right arm traced to chin, bare.",
+          "solid_sole_y_exclusive": 686
+        }
+      ]
+    },
+    "jumping": {
+      "selected_version": "v6",
+      "status": "selected",
+      "source_file": "jumping/raw/jumping-v6.png",
+      "source_sha256": "f70705574eb5091da01b60c38128eef51d860fc5ce6fcd120eb2723285cbe540",
+      "prompt_file": "jumping/prompts/jumping-v6.txt",
+      "frame_canvas": [
+        400,
+        724
+      ],
+      "source_y_origin": 0,
+      "contact_frames": [
+        0,
+        4
+      ],
+      "airborne_frames": [
+        2,
+        3
+      ],
+      "leading_leg_note": null,
+      "frames": [
+        {
+          "index": 0,
+          "file": "jumping/frames/jumping_00.png",
+          "source_file": "jumping/raw/jumping-v6.png",
+          "crop_box_xyxy": [
+            32,
+            0,
+            432,
+            724
+          ],
+          "sha256": "7ea7da1fa2086c765417554c549a809372f70397a0d3991e917cd95971325fd4",
+          "selected_version": "v6",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder to one visible cherry-red watch; opposite wrist is bare.",
+          "solid_sole_y_exclusive": 690
+        },
+        {
+          "index": 1,
+          "file": "jumping/frames/jumping_01.png",
+          "source_file": "jumping/raw/jumping-v6.png",
+          "crop_box_xyxy": [
+            454,
+            0,
+            854,
+            724
+          ],
+          "sha256": "ea8e8c8c3b592ab63d88f67222d6687862b56ae776863ee1275850802f022e34",
+          "selected_version": "v6",
+          "is_contact": false,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder to one visible cherry-red watch; opposite wrist is bare.",
+          "solid_sole_y_exclusive": 690
+        },
+        {
+          "index": 2,
+          "file": "jumping/frames/jumping_02.png",
+          "source_file": "jumping/raw/jumping-v6.png",
+          "crop_box_xyxy": [
+            875,
+            0,
+            1275,
+            724
+          ],
+          "sha256": "766939aa1e5ecaa6930f5257bb0385a32e9178af5998fde79236b837c8ff20ac",
+          "selected_version": "v6",
+          "is_contact": false,
+          "is_airborne": true,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder to one visible cherry-red watch; opposite wrist is bare.",
+          "solid_sole_y_exclusive": 607
+        },
+        {
+          "index": 3,
+          "file": "jumping/frames/jumping_03.png",
+          "source_file": "jumping/raw/jumping-v6.png",
+          "crop_box_xyxy": [
+            1308,
+            0,
+            1708,
+            724
+          ],
+          "sha256": "816e4bf1ee5a54045a014a607696185e6cd678dbecfcf3d6554fff7888f07012",
+          "selected_version": "v6",
+          "is_contact": false,
+          "is_airborne": true,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder to one visible cherry-red watch; opposite wrist is bare.",
+          "solid_sole_y_exclusive": 656
+        },
+        {
+          "index": 4,
+          "file": "jumping/frames/jumping_04.png",
+          "source_file": "jumping/raw/jumping-v6.png",
+          "crop_box_xyxy": [
+            1737,
+            0,
+            2137,
+            724
+          ],
+          "sha256": "f3acc0946363d4c41b124d2d5e2d27f56464ded11c3dbcd1908cbc1cf7612795",
+          "selected_version": "v6",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": null,
+          "watch_review": "Left arm traced from screen-right shoulder to one visible cherry-red watch; opposite wrist is bare.",
+          "solid_sole_y_exclusive": 690
+        }
+      ]
+    },
+    "running-left": {
+      "selected_version": "v9",
+      "status": "selected_for_manual_review",
+      "source_file": "running-left/raw/running-left-v9.png",
+      "source_sha256": "a0c5ae70d1fb0c0104412c0d903b7dc1b870148ebce8435e20396501a302388b",
+      "prompt_file": "running-left/prompts/running-left-v9.txt",
+      "frame_canvas": [
+        278,
+        724
+      ],
+      "source_y_origin": 0,
+      "contact_frames": [
+        0,
+        4
+      ],
+      "airborne_frames": [
+        3,
+        7
+      ],
+      "leading_leg_note": "Cycle lead labels follow the intended take-off/contact role for the half-cycle. Frame 05 has a clear darker far stance leg. Leg depth at frame 04 contact is harder to distinguish, so right-leg contact is a visual interpretation, not a verified anatomical match.",
+      "frames": [
+        {
+          "index": 0,
+          "file": "running-left/frames/running-left_00.png",
+          "source_file": "running-left/raw/running-left-v9.png",
+          "crop_box_xyxy": [
+            0,
+            0,
+            278,
+            724
+          ],
+          "sha256": "0e3b0e08dcb2dff089e500b61ee0cc05da4c6a06fb5384ebcb4cca167c6ce307",
+          "selected_version": "v9",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": "left",
+          "watch_review": "One cherry-red accessory on visible near left wrist behind the hip. The forward far wrist shows skin shading.",
+          "solid_sole_y_exclusive": 549
+        },
+        {
+          "index": 1,
+          "file": "running-left/frames/running-left_01.png",
+          "source_file": "running-left/raw/running-left-v9.png",
+          "crop_box_xyxy": [
+            270,
+            0,
+            548,
+            724
+          ],
+          "sha256": "4129fe8081e2e8bc73946244034d99d16c7833d102984adfd9a12bcadf6e56e8",
+          "selected_version": "v9",
+          "is_contact": false,
+          "is_airborne": false,
+          "leading_leg": "left",
+          "watch_review": "One cherry-red accessory on the near left wrist low at the hip; the forward far wrist is bare.",
+          "solid_sole_y_exclusive": 549
+        },
+        {
+          "index": 2,
+          "file": "running-left/frames/running-left_02.png",
+          "source_file": "running-left/raw/running-left-v9.png",
+          "crop_box_xyxy": [
+            521,
+            0,
+            799,
+            724
+          ],
+          "sha256": "9ce4dade57376175ef013b7c805e1d59eff8d092d799aca626161476dd28b532",
+          "selected_version": "v9",
+          "is_contact": false,
+          "is_airborne": false,
+          "leading_leg": "left",
+          "watch_review": "One cherry-red accessory on the near left wrist trailing below the elbow; the raised far hand is bare.",
+          "solid_sole_y_exclusive": 547
+        },
+        {
+          "index": 3,
+          "file": "running-left/frames/running-left_03.png",
+          "source_file": "running-left/raw/running-left-v9.png",
+          "crop_box_xyxy": [
+            802,
+            0,
+            1080,
+            724
+          ],
+          "sha256": "d37506306b3ae8ce0bbc3b70e18b29c34d2c2d65b6e11730e01976c5e9a873d8",
+          "selected_version": "v9",
+          "is_contact": false,
+          "is_airborne": true,
+          "leading_leg": "left",
+          "watch_review": "One distinct cherry-red watch and case on the leading arm traced over the bodice. The far wrist behind the torso has a reddish crease but no distinct second watch case. Review this frame in full resolution.",
+          "solid_sole_y_exclusive": 493
+        },
+        {
+          "index": 4,
+          "file": "running-left/frames/running-left_04.png",
+          "source_file": "running-left/raw/running-left-v9.png",
+          "crop_box_xyxy": [
+            1086,
+            0,
+            1364,
+            724
+          ],
+          "sha256": "7f7c9c55a13fc37dc035d6e12caceec49003f9df6cd77f9c26492c8c7e1d193d",
+          "selected_version": "v9",
+          "is_contact": true,
+          "is_airborne": false,
+          "leading_leg": "right",
+          "watch_review": "One cherry-red watch and case on the near left arm across the bodice; rear far wrist shows skin shading and no red strap.",
+          "solid_sole_y_exclusive": 549
+        },
+        {
+          "index": 5,
+          "file": "running-left/frames/running-left_05.png",
+          "source_file": "running-left/raw/running-left-v9.png",
+          "crop_box_xyxy": [
+            1363,
+            0,
+            1641,
+            724
+          ],
+          "sha256": "aab12892840ab832b7e19c24c1c46e365b4794310049b09de952f78b30f22f02",
+          "selected_version": "v9",
+          "is_contact": false,
+          "is_airborne": false,
+          "leading_leg": "right",
+          "watch_review": "One cherry-red watch on the near left hand as it passes low at the waist. The forward far wrist is bare.",
+          "solid_sole_y_exclusive": 547
+        },
+        {
+          "index": 6,
+          "file": "running-left/frames/running-left_06.png",
+          "source_file": "running-left/raw/running-left-v9.png",
+          "crop_box_xyxy": [
+            1616,
+            0,
+            1894,
+            724
+          ],
+          "sha256": "7cf0a5fdfec67cedd4fd58c6fdd3b2bd395a3e942ab66ee2bb0334c9b6bd28d3",
+          "selected_version": "v9",
+          "is_contact": false,
+          "is_airborne": false,
+          "leading_leg": "right",
+          "watch_review": "One cherry-red watch on the near left wrist at the trailing hand. The forward far wrist is bare.",
+          "solid_sole_y_exclusive": 545
+        },
+        {
+          "index": 7,
+          "file": "running-left/frames/running-left_07.png",
+          "source_file": "running-left/raw/running-left-v9.png",
+          "crop_box_xyxy": [
+            1886,
+            0,
+            2164,
+            724
+          ],
+          "sha256": "cbd79825c0c185f69261a94cbe749bf84c2f6aff1d01554da046b805bcc32dfa",
+          "selected_version": "v9",
+          "is_contact": false,
+          "is_airborne": true,
+          "leading_leg": "right",
+          "watch_review": "One cherry-red band and case edge on the visible trailing near left wrist. The forward far hand is bare.",
+          "solid_sole_y_exclusive": 494
+        }
+      ]
+    }
+  }
+}

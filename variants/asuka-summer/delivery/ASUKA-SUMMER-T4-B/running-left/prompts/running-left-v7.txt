@@ -1,0 +1,27 @@
+Create one eight-frame LEFTWARD running source strip: a single wide horizontal row of eight complete full-body figures in playback order, evenly spaced with generous transparent gutters and wide outer margins. Reference 1 is the frozen appearance and body-proportion master: match its face, cel-painted linework, small slender head, long legs and body proportions exactly, and do not enlarge the head. Reference 2 is the approved rightward run strip: use it only for style, scale, bounce and gait timing. Do NOT mirror it and do NOT copy its poses; draw all eight poses fresh, facing screen-LEFT. Reference 3 (if attached) is a flipped copy of reference 2 for rough timing only; its watch is on the wrong wrist, ignore that.
+
+Left-facing three-quarter profile, eyes glancing ahead to screen-left. Her anatomical LEFT side is toward the camera, so the NEAR limbs are her left limbs and the slightly darker FAR limbs are her right limbs. This is the reverse of the rightward strip. Hair and skirt hem stream behind her to screen-RIGHT.
+
+Watch: exactly one red wristwatch, a thin cherry-red strap with a small case, the same cherry red as the hair clips and Mary Jane shoes, on her anatomical LEFT wrist only. In this strip that is the NEAR arm, so the watch must be clearly readable in all eight frames. Her anatomical RIGHT wrist (the far arm) is always bare. Never put a red band on both wrists, never move the watch to the right wrist.
+
+Gait, one real stride cycle with a different leg leading in each half. Frames 1-4: her LEFT (near) leg leads. Frames 5-8: her RIGHT (far) leg leads. Every frame is a new drawing; do not reuse a leg or arm drawing from another frame. Near and far legs must be distinguishable by overlap and slightly darker far-side shading.
+1 left-foot contact: left foot lands ahead toward screen-left, right leg trailing behind. LEFT (watch) arm swung BACK, elbow bent about 90 degrees, loosely fisted hand behind the hip. RIGHT arm swung FORWARD, elbow bent about 90 degrees, bare fist at chest height ahead of the torso.
+2 left absorption: left knee bends under the hip, torso at its lowest. Both arms about 70 percent of the frame-1 swing.
+3 left push-off, arms passing: left leg drives back while the right knee swings forward. Both forearms roughly vertical beside the torso: the left (watch) hand at waist height, the right hand at chest height, clearly apart and never together in front of the chest.
+4 airborne, right leg reaching forward to land: both feet off the ground. Left (watch) arm about 70 percent of the way forward, right arm about 70 percent of the way back.
+5 right-foot contact: mirror-opposite of frame 1 in roles. Right foot lands ahead, left leg trailing. LEFT (watch) arm swung FORWARD at chest height, RIGHT arm swung BACK, bare fist behind the hip.
+6 right absorption (opposite of 2). 7 right push-off, arms passing the other way (opposite of 3). 8 airborne, left leg reaching forward to land, flowing back into frame 1.
+The lowest soles in frames 1 and 5 sit on the same ground line; the airborne frames 4 and 8 are clearly lifted. Same figure scale in all frames.
+
+Keep the approved look: long copper-orange hair with the same asymmetric bangs and cowlick, both glossy cherry-red hair clips, blue eyes, a confident slightly smug smile, pale butter-yellow flared sweetheart-neckline dress with two tied shoulder bows, blue-violet choker, red strapped Mary Jane shoes. Keep the master's leg length and head size.
+
+Draw all eight frames in one consistent arm and hand drawing style: elbows bent about 90 degrees, hands lightly fisted, never punching, never one straight stiff arm in some frames and bent arms in others. Arms move in small continuous steps from frame to frame so looped playback is smooth.
+
+Exactly eight complete figures in one horizontal row, no pixel of hair, hand or shoe touching the image border or entering a neighbouring figure's space. True transparent background (real alpha). No text, numbers, guide marks, shadows, ground, props, motion lines or effects.
+
+Retry note: Reject any duplicated wrist jewelry. The bare far right forearm and hand must be rendered as continuous plain skin into the hand with no wrist line, band or red highlight, across all eight slots. Only the near-side wrist has the one small red watch, and the strap and case move with that same whole arm when it swings forward in frames 4–6. The bare far hand can be behind her hair during frames 4–6 if needed. Make the watched wrist readable in every pose.
+
+--- Attached references ---
+Ref 1: variants/asuka-summer/masters/asuka-summer-cell-192x208.png
+Ref 1: variants/asuka-summer/references/asuka-summer-user-master_original.png
+Ref 2: variants/asuka-summer/delivery/ASUKA-SUMMER-T4-A/running-right-arm-revision/running-right-revised.png

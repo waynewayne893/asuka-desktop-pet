@@ -1,0 +1,20 @@
+Create one five-frame jumping source strip: a single wide horizontal row of exactly five complete full-body figures in playback order, evenly spaced with generous transparent gutters and wide outer margins. Reference 1 is the frozen appearance and body-proportion master: match its face, cel-painted linework, small slender head, long legs and body proportions exactly, and do not enlarge the head. Reference 2 is the approved idle strip: use it for the front-facing stance, scale and style only.
+
+A joyful, confident little hop, front-facing three-quarter view like the master, never turned to a side. Use one identical figure scale in every frame. Do not shrink the figure when she is in the air. Keep the hop LOW: at the highest frame her soles are lifted only about 12 to 15 percent of her body height above the ground line, so the whole strip fits a small frame. Leave plenty of clear space above the highest hair tip.
+1 anticipation: both feet flat on the ground line, knees bent, torso lowered by about a tenth of her height, both arms swung back and down beside the hips, determined smirk, eyes on the viewer.
+2 take-off: legs straightening, only the balls of the feet and toes still touching the ground, body stretched upward, arms swinging forward and up, hair starting to rise.
+3 apex: both feet clearly off the ground (the highest lift), knees tucked a little with the lower legs bent back, both arms raised up and out in a cheerful "yay", big confident grin, eyes bright. Hair and skirt billow upward.
+4 descent: lift about half of frame 3, legs reaching down with pointed toes, arms coming down and out, hem and hair still lifted by the fall.
+5 landing: both feet flat on the same ground line and in the same foot positions as frame 1, knees bent to absorb the landing, body low, arms out slightly for balance, hair and hem settling, smug smile.
+Every frame is a new drawing with its own arms and legs. Keep the head the same size in every frame.
+
+Watch: exactly one red wristwatch, a thin cherry-red strap with a small case, the same cherry red as the hair clips and Mary Jane shoes, on her anatomical LEFT wrist only (screen right), clearly readable whenever that wrist is visible. Her anatomical RIGHT wrist (screen left) is always bare. Never put a red band on both wrists. If a raised arm hides the left wrist, the watch may be hidden, but never move it to the right wrist.
+
+Keep the approved look: long copper-orange hair with the same asymmetric bangs and cowlick, both glossy cherry-red hair clips, blue eyes, a confident slightly smug smile, pale butter-yellow flared sweetheart-neckline dress with two tied shoulder bows, blue-violet choker, red strapped Mary Jane shoes.
+
+Draw all five frames in one consistent arm and hand drawing style, with the poses changing in small continuous steps so the loop is smooth. Exactly five complete figures in one horizontal row, no pixel touching the image border or a neighbouring figure's space. True transparent background (real alpha). No text, numbers, guide marks, shadows, ground, props, motion lines, sparkles or effects.
+
+--- Attached references ---
+Ref 1: variants/asuka-summer/masters/asuka-summer-cell-192x208.png
+Ref 1: variants/asuka-summer/references/asuka-summer-user-master_original.png
+Ref 2: variants/asuka-summer/delivery/ASUKA-SUMMER-T4-A/raw/idle-v1.png
