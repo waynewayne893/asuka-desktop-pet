@@ -1,0 +1,102 @@
+{
+ "tool": "step2_normalize.py",
+ "input_commit": "04d40b888190094473dc536d3fa38eb3786de5ae",
+ "method": "Pillow RGBA Lanczos, uniform scale per state + translation only; alpha<8 cleared",
+ "state": "idle",
+ "params": {
+  "scale": 0.29429429429429427,
+  "scale_rule": "196/median(src bbox height a>=128 of 6 standing frames)",
+  "src_heights": [
+   666,
+   666,
+   666,
+   666,
+   666,
+   666
+  ],
+  "vertical_ref_src_row": 676.0,
+  "vertical_policy": "common row -> y=202 (no per-frame snapping)",
+  "horizontal_policy": "per-frame feet-band centre -> x=96",
+  "frames": [
+   {
+    "index": 0,
+    "src_bbox_a128": [
+     19,
+     10,
+     353,
+     676
+    ],
+    "src_foot_x": 186.5,
+    "src_bottom": 676,
+    "src_height": 666,
+    "alpha_cleared_px": 887
+   },
+   {
+    "index": 1,
+    "src_bbox_a128": [
+     21,
+     10,
+     353,
+     676
+    ],
+    "src_foot_x": 186.5,
+    "src_bottom": 676,
+    "src_height": 666,
+    "alpha_cleared_px": 899
+   },
+   {
+    "index": 2,
+    "src_bbox_a128": [
+     19,
+     10,
+     358,
+     676
+    ],
+    "src_foot_x": 187.5,
+    "src_bottom": 676,
+    "src_height": 666,
+    "alpha_cleared_px": 943
+   },
+   {
+    "index": 3,
+    "src_bbox_a128": [
+     20,
+     10,
+     354,
+     676
+    ],
+    "src_foot_x": 187.0,
+    "src_bottom": 676,
+    "src_height": 666,
+    "alpha_cleared_px": 901
+   },
+   {
+    "index": 4,
+    "src_bbox_a128": [
+     22,
+     10,
+     352,
+     676
+    ],
+    "src_foot_x": 187.0,
+    "src_bottom": 676,
+    "src_height": 666,
+    "alpha_cleared_px": 904
+   },
+   {
+    "index": 5,
+    "src_bbox_a128": [
+     21,
+     10,
+     353,
+     676
+    ],
+    "src_foot_x": 187.0,
+    "src_bottom": 676,
+    "src_height": 666,
+    "alpha_cleared_px": 906
+   }
+  ],
+  "codex_declared_preview_scale": 0.29429429429429427
+ }
+}

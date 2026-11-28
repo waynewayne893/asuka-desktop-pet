@@ -1,0 +1,485 @@
+{
+ "report": "ASUKA-SUMMER T4-A running-right v7 (arm revision) QA - evidence only, not art/runtime approval",
+ "repo": "https://github.com/waynewayne893/asuka-desktop-pet",
+ "branch": "variant/asuka-summer-init",
+ "head": "a188b6ddf7e60322147d5237952e478ddd7a5bff",
+ "prev_delivery": "04d40b888190094473dc536d3fa38eb3786de5ae",
+ "status_commit": "18ac38db01c9c05d20c2b933d7a5511400d93b95",
+ "new_commits_since_04d40b8": [
+  {
+   "sha": "a188b6ddf7e60322147d5237952e478ddd7a5bff",
+   "author": "Codex",
+   "date": "2026-11-28 00:45:35 -0800",
+   "subject": "art: revise opposing arm swing in summer run cycle",
+   "files": 26
+  }
+ ],
+ "delivery_layout_note": "new work is in delivery/ASUKA-SUMMER-T4-A/running-right-arm-revision/ ; delivery frames/running-right, raw/running-right-v1..v6, prompts/, previews/, FRAME_SOURCES.json are UNCHANGED from 04d40b8 (still v4). No prompts/running-right-v7.txt; prompts are raw/*-prompt.txt inside the revision folder. GENERATION_LOG.md gained only a 2-line pointer.",
+ "source_frames": "8 x 560x544 RGBA assembled by Codex from forward-four.png (frames 00,01,06,07) + reverse-four-elbow.png (02-05): legs cropped from v4, arms newly generated; crop+uniform 0.79 scale+registration by Codex",
+ "normalize": {
+  "tool": "v7_step2_normalize.py",
+  "input_commit": "a188b6ddf7e60322147d5237952e478ddd7a5bff",
+  "scale": 0.3975659229208925,
+  "scale_rule": "196/max_i(contact_row-top_i), contact frames 00,04 (per REVISION.md: 00 right contact, 04 left contact)",
+  "contact_bottoms_src": [
+   519,
+   515
+  ],
+  "contact_row_src": 517.0,
+  "limiting_frame": 2,
+  "X0_out": 91.83471479795837,
+  "common_up_shift_px": 0,
+  "contact_anchor_y_used": 202,
+  "src_bottoms_all": [
+   519,
+   517,
+   524,
+   478,
+   515,
+   520,
+   521,
+   469
+  ]
+ },
+ "alpha_quality": {
+  "summary": "NOT native alpha. Generator RGBA, then Codex crop/scale/registration with alpha<8 cleared; our Lanczos resample + alpha<8 cleared. Interior (eroded, a>=250) alpha median 253/255, ~every interior pixel 250-254 (almost no pixels at 255). Visible-edge: ~9.6-10.5k partial-alpha px per cell. Hidden RGB under alpha 0: 0 in delivered frames and in our cells; raw generator PNGs DO carry hidden RGB (~3.2-3.5k px) and many alpha 1-7 px (75k-211k) that Codex's frames cleared.",
+  "same_as_v4": "v4 normalized cells have the same interior median 253"
+ },
+ "head_proportion": "v7 head/hair clip visibly smaller than v4 and close to master/idle_00 (near hair-clip area v7 125-155 px vs v4 171-215 px vs master 103/idle 81 in cell px; see v7_head_proportion_compare_4x.png). Not measured to a pixel-exact head ratio.",
+ "loop": [
+  {
+   "from": 0,
+   "to": 1,
+   "iou": 0.665,
+   "mad_over_union": 51.3
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "iou": 0.536,
+   "mad_over_union": 68.0
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "iou": 0.567,
+   "mad_over_union": 61.7
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "iou": 0.565,
+   "mad_over_union": 61.9
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "iou": 0.658,
+   "mad_over_union": 56.3
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "iou": 0.574,
+   "mad_over_union": 61.5
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "iou": 0.578,
+   "mad_over_union": 57.6
+  },
+  {
+   "from": 7,
+   "to": 0,
+   "iou": 0.514,
+   "mad_over_union": 63.9
+  }
+ ],
+ "loop_v4": [
+  {
+   "from": 0,
+   "to": 1,
+   "iou": 0.642,
+   "mad_over_union": 65.7
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "iou": 0.649,
+   "mad_over_union": 62.1
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "iou": 0.555,
+   "mad_over_union": 69.6
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "iou": 0.546,
+   "mad_over_union": 70.7
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "iou": 0.676,
+   "mad_over_union": 56.5
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "iou": 0.638,
+   "mad_over_union": 63.6
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "iou": 0.601,
+   "mad_over_union": 67.9
+  },
+  {
+   "from": 7,
+   "to": 0,
+   "iou": 0.636,
+   "mad_over_union": 65.0
+  }
+ ],
+ "loop_note": "7->0 IoU 0.514 is the lowest of the 8 transitions but only slightly below 1->2 (0.536); arm state is continuous across the wrap (both: far arm w/ watch forward). Largest arm discontinuities are the hard one-frame swaps 1->2 and 5->6.",
+ "frames": [
+  {
+   "index": 0,
+   "leg_phase_codex": "right contact",
+   "arms": "far/left arm (watch) forward at chest/chin height, near/right arm bare fist back behind torso at waist",
+   "arms_opposed_forward_vs_behind": true,
+   "both_hands_in_front_of_chest": false,
+   "watch_red_components": 1,
+   "watch_wrist": "left/far",
+   "watch_position": "forward (screen right)",
+   "watch_src_centroid_xy": [
+    356,
+    218
+   ],
+   "watch_src_px": 134,
+   "double_wrist_red": false,
+   "right_wrist_bare": true,
+   "arm_leg_opposition_visual": "opposed (near arm back, near/front leg forward)",
+   "facing_right": true,
+   "both_shoes_visible": true,
+   "hair_cx_minus_dress_cx_px": -7.8,
+   "skirt_hem_minus_waist_cx_px": -11.1,
+   "bbox_a128": [
+    27,
+    7,
+    158,
+    203
+   ],
+   "clearance_LTRB": [
+    27,
+    7,
+    34,
+    5
+   ],
+   "border_px": 0,
+   "hidden_rgb_px_alpha0": 0,
+   "interior_alpha_median": 253.0
+  },
+  {
+   "index": 1,
+   "leg_phase_codex": "right absorption",
+   "arms": "far/left arm (watch) forward at chest/chin height, near/right arm bare fist back behind torso at waist",
+   "arms_opposed_forward_vs_behind": true,
+   "both_hands_in_front_of_chest": false,
+   "watch_red_components": 1,
+   "watch_wrist": "left/far",
+   "watch_position": "forward (screen right)",
+   "watch_src_centroid_xy": [
+    345,
+    237
+   ],
+   "watch_src_px": 137,
+   "double_wrist_red": false,
+   "right_wrist_bare": true,
+   "arm_leg_opposition_visual": "opposed",
+   "facing_right": true,
+   "both_shoes_visible": true,
+   "hair_cx_minus_dress_cx_px": -8.3,
+   "skirt_hem_minus_waist_cx_px": -5.0,
+   "bbox_a128": [
+    26,
+    13,
+    137,
+    202
+   ],
+   "clearance_LTRB": [
+    26,
+    13,
+    55,
+    6
+   ],
+   "border_px": 0,
+   "hidden_rgb_px_alpha0": 0,
+   "interior_alpha_median": 253.0
+  },
+  {
+   "index": 2,
+   "leg_phase_codex": "right push-off",
+   "arms": "near/right arm forward (bare fist, ~horizontal), far/left arm (darker, watch) back behind torso, forearm hanging down",
+   "arms_opposed_forward_vs_behind": true,
+   "both_hands_in_front_of_chest": false,
+   "watch_red_components": 1,
+   "watch_wrist": "left/far",
+   "watch_position": "behind torso (screen left)",
+   "watch_src_centroid_xy": [
+    216,
+    239
+   ],
+   "watch_src_px": 129,
+   "double_wrist_red": false,
+   "right_wrist_bare": true,
+   "arm_leg_opposition_visual": "same-side likely: near arm forward, near knee forward",
+   "facing_right": true,
+   "both_shoes_visible": true,
+   "hair_cx_minus_dress_cx_px": 1.5,
+   "skirt_hem_minus_waist_cx_px": -13.8,
+   "bbox_a128": [
+    36,
+    6,
+    148,
+    205
+   ],
+   "clearance_LTRB": [
+    36,
+    6,
+    44,
+    3
+   ],
+   "border_px": 0,
+   "hidden_rgb_px_alpha0": 0,
+   "interior_alpha_median": 253.0
+  },
+  {
+   "index": 3,
+   "leg_phase_codex": "airborne -> left contact",
+   "arms": "near/right arm forward (bare fist, ~horizontal), far/left arm (darker, watch) back behind torso, forearm hanging down",
+   "arms_opposed_forward_vs_behind": true,
+   "both_hands_in_front_of_chest": false,
+   "watch_red_components": 1,
+   "watch_wrist": "left/far",
+   "watch_position": "behind torso (screen left)",
+   "watch_src_centroid_xy": [
+    193,
+    235
+   ],
+   "watch_src_px": 121,
+   "double_wrist_red": false,
+   "right_wrist_bare": true,
+   "arm_leg_opposition_visual": "same-side likely (leg near/far ambiguous)",
+   "facing_right": true,
+   "both_shoes_visible": true,
+   "hair_cx_minus_dress_cx_px": -2.7,
+   "skirt_hem_minus_waist_cx_px": -13.3,
+   "bbox_a128": [
+    13,
+    6,
+    180,
+    187
+   ],
+   "clearance_LTRB": [
+    13,
+    6,
+    12,
+    21
+   ],
+   "border_px": 0,
+   "hidden_rgb_px_alpha0": 0,
+   "interior_alpha_median": 253.0
+  },
+  {
+   "index": 4,
+   "leg_phase_codex": "left contact",
+   "arms": "near/right arm forward (bare fist, ~horizontal), far/left arm (darker, watch) back behind torso, forearm hanging down",
+   "arms_opposed_forward_vs_behind": true,
+   "both_hands_in_front_of_chest": false,
+   "watch_red_components": 1,
+   "watch_wrist": "left/far",
+   "watch_position": "behind torso (screen left)",
+   "watch_src_centroid_xy": [
+    230,
+    247
+   ],
+   "watch_src_px": 135,
+   "double_wrist_red": false,
+   "right_wrist_bare": true,
+   "arm_leg_opposition_visual": "same-side likely: near arm forward, near leg forward (legs identical to 00)",
+   "facing_right": true,
+   "both_shoes_visible": true,
+   "hair_cx_minus_dress_cx_px": -3.3,
+   "skirt_hem_minus_waist_cx_px": -10.1,
+   "bbox_a128": [
+    26,
+    8,
+    159,
+    201
+   ],
+   "clearance_LTRB": [
+    26,
+    8,
+    33,
+    7
+   ],
+   "border_px": 0,
+   "hidden_rgb_px_alpha0": 0,
+   "interior_alpha_median": 253.0
+  },
+  {
+   "index": 5,
+   "leg_phase_codex": "left absorption",
+   "arms": "near/right arm forward (bare fist, ~horizontal), far/left arm (darker, watch) back behind torso, forearm hanging down",
+   "arms_opposed_forward_vs_behind": true,
+   "both_hands_in_front_of_chest": false,
+   "watch_red_components": 1,
+   "watch_wrist": "left/far",
+   "watch_position": "behind torso (screen left)",
+   "watch_src_centroid_xy": [
+    229,
+    255
+   ],
+   "watch_src_px": 137,
+   "double_wrist_red": false,
+   "right_wrist_bare": true,
+   "arm_leg_opposition_visual": "same-side likely",
+   "facing_right": true,
+   "both_shoes_visible": true,
+   "hair_cx_minus_dress_cx_px": -1.9,
+   "skirt_hem_minus_waist_cx_px": -12.0,
+   "bbox_a128": [
+    32,
+    11,
+    149,
+    203
+   ],
+   "clearance_LTRB": [
+    32,
+    11,
+    43,
+    5
+   ],
+   "border_px": 0,
+   "hidden_rgb_px_alpha0": 0,
+   "interior_alpha_median": 253.0
+  },
+  {
+   "index": 6,
+   "leg_phase_codex": "left push-off",
+   "arms": "far/left arm (watch) forward at chest/chin height, near/right arm bare fist back behind torso at waist",
+   "arms_opposed_forward_vs_behind": true,
+   "both_hands_in_front_of_chest": false,
+   "watch_red_components": 1,
+   "watch_wrist": "left/far",
+   "watch_position": "forward (screen right)",
+   "watch_src_centroid_xy": [
+    359,
+    223
+   ],
+   "watch_src_px": 131,
+   "double_wrist_red": false,
+   "right_wrist_bare": true,
+   "arm_leg_opposition_visual": "opposed (near arm back, near knee forward)",
+   "facing_right": true,
+   "both_shoes_visible": true,
+   "hair_cx_minus_dress_cx_px": -3.0,
+   "skirt_hem_minus_waist_cx_px": -11.2,
+   "bbox_a128": [
+    34,
+    8,
+    142,
+    203
+   ],
+   "clearance_LTRB": [
+    34,
+    8,
+    50,
+    5
+   ],
+   "border_px": 0,
+   "hidden_rgb_px_alpha0": 0,
+   "interior_alpha_median": 253.0
+  },
+  {
+   "index": 7,
+   "leg_phase_codex": "airborne -> right contact",
+   "arms": "far/left arm (watch) forward at chest/chin height, near/right arm bare fist back behind torso at waist",
+   "arms_opposed_forward_vs_behind": true,
+   "both_hands_in_front_of_chest": false,
+   "watch_red_components": 1,
+   "watch_wrist": "left/far",
+   "watch_position": "forward (screen right)",
+   "watch_src_centroid_xy": [
+    371,
+    220
+   ],
+   "watch_src_px": 129,
+   "double_wrist_red": false,
+   "right_wrist_bare": true,
+   "arm_leg_opposition_visual": "opposed (leg ownership ambiguous)",
+   "facing_right": true,
+   "both_shoes_visible": true,
+   "hair_cx_minus_dress_cx_px": -1.4,
+   "skirt_hem_minus_waist_cx_px": -13.0,
+   "bbox_a128": [
+    16,
+    8,
+    174,
+    183
+   ],
+   "clearance_LTRB": [
+    16,
+    8,
+    18,
+    25
+   ],
+   "border_px": 0,
+   "hidden_rgb_px_alpha0": 0,
+   "interior_alpha_median": 253.0
+  }
+ ],
+ "issues": [
+  "Arm swing is now opposed in all 8 frames, and watch is on far/left wrist only in all 8 frames (1 red component each, no double band incl. frame 02, right wrist bare).",
+  "Arm swap is a one-frame hard flip at 1->2 and 5->6; the two arm styles differ (00/01/06/07 bent fist at chin/chest height vs 02-05 near arm extended ~horizontal, fist forward) so the loop will likely 'pop' there.",
+  "Legs: lower-body silhouettes/shading of 00 and 04, 01 and 05, 02 and 06, 03 and 07 are nearly the same pose (legs from v4 crop), so near/far leg alternation is not visually expressed. Visually the near/front leg leads in both 00 and 04, but arms flip -> arm/leg opposition looks right for 00,01,06,07 and likely same-side for 02-05. Cannot be confirmed from art (dress hides hip join).",
+  "Contact-frame soles differ by 4 source px (519 vs 515 -> out rows 202/200 last-solid-row); frame 02 toe goes ~2 px below the contact line (bottom row 204).",
+  "Red watch is clearly readable in all 8 wrist crops; frame 07 forward-wrist watch is partly turned toward camera, still red.",
+  "Source alpha is generator alpha (interior 253), not native/binary; hidden RGB only exists in raw PNGs, not delivered frames."
+ ],
+ "no_pass_claims": "This report states measurements and visual observations only. Art/runtime approval is the user's.",
+ "human_approval": {
+  "date": "2026-11-28",
+  "timezone": "America/Tijuana",
+  "approver": "Cheng Guo",
+  "source_commit_running_right_v7": "a188b6ddf7e60322147d5237952e478ddd7a5bff",
+  "running_right_comment": "可以过，没问题",
+  "follow_up": "推送并且开始下一批",
+  "wording": "user approved batch 1 and requested next batch",
+  "scope": "T4 batch 1: idle 6 frames (idle-v1, normalized) + running-right v7 8 frames (contact-aligned, s=0.3976, contact sole line y=202)",
+  "runtime_pass": false,
+  "asset_rights_verified": false,
+  "known_remaining_notes": [
+   "arm switch is a one-frame hard flip at 1->2 and 5->6; arm styles differ between the two four-frame source sheets",
+   "legs reused from v4 crop, so pairs 00/04, 01/05, 02/06, 03/07 are nearly identical"
+  ]
+ },
+ "archived_previews_in_this_folder": [
+  "previews/v4_vs_v7_contact_2x.png",
+  "previews/v7_wrist_watch_crops_4x.png",
+  "previews/v7_running-right_loop_100ms_3x.gif",
+  "previews/v7_strip_vs_master_idle_2x.png"
+ ],
+ "skipped_large_previews": [
+  "v7_arms_upperbody_crops.png",
+  "v7_head_proportion_compare_4x.png",
+  "v7_legs_pairs_0-4_1-5_2-6_3-7.png",
+  "v4_vs_v7_loop_100ms_2x.gif"
+ ]
+}

@@ -16,3 +16,7 @@ python3 variants/asuka-summer/tools/t4_batch1_qa.py --root variants/asuka-summer
 ```
 
 详见 [docs/T4_BATCH1_INTAKE.md](../docs/T4_BATCH1_INTAKE.md)。
+
+## 当前入库（2026-11-28）
+
+T4 首批规范化验收格已写入 `idle/`（6）与 `running-right/`（v7，8）。用户（Cheng Guo）于 2026-11-28 批准本批并要求开始下一批。记录见 [qa/T4_BATCH1_V7/](../qa/T4_BATCH1_V7/)。已验收帧不再重做。其余状态本批仍不接收。不是运行时 PASS；权利仍未核实。

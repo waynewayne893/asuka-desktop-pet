@@ -1,0 +1,31 @@
+{
+ "commit": "a188b6ddf7e60322147d5237952e478ddd7a5bff",
+ "dir": "variants/asuka-summer/delivery/ASUKA-SUMMER-T4-A/running-right-arm-revision/",
+ "sha256": {
+  "FRAME_SOURCES.json": "ccaac1b9b34d97496fcd7e19fc9e76dc78a7b4598e7f6bf12b8cd6f768e0b1de",
+  "REVISION.md": "0119f441cdecd872d202f9813172c7289f729a9d897f836802ff14a13d64d3f8",
+  "frames/running-right_00.png": "7b7974a65d8c735b1d5dee62c12cb9b01e8716fe1d7f50e491a9964c4d5a7670",
+  "frames/running-right_01.png": "3b15f85749524cf0e99b31a9b05b31a22266ae813ce343a5d04c7b4f682be0b0",
+  "frames/running-right_02.png": "2a4b60e295f33dee4c49beb0085fa292a708ba7b46a1b77dc8dbaeb19b5b89f6",
+  "frames/running-right_03.png": "f253e57e67afc86d75a29325f968d2f5976cf2585cd55c57a24a90a831ac7c5e",
+  "frames/running-right_04.png": "bb43a9459750531fb141609ea141f5854e04965a5f2070281cdee9f2b792dbe4",
+  "frames/running-right_05.png": "36cdc171022fe8ae71ef6a2f6f5411f33a0b7e5f6385edabdf3fdd49ece9161b",
+  "frames/running-right_06.png": "ffdad965a9a61800ba13907c6bbc2664b270bc31a431107b4828fbcbb61683ac",
+  "frames/running-right_07.png": "e0cc0214c8b0ed47ed728b93a0c8522501578ed834ec67f5b7dd5d82d6e7ca4c",
+  "previews/dark.apng": "7e736c3bb9cefb7e5c32e55c12faa930ed081ff8f89bb0a6fe84bf90e54634c3",
+  "previews/dark.png": "df7a74d7c3357c07c882426bd424b8c25c99cbd353225c0d4d7e347c8d8785d7",
+  "previews/light.apng": "cf7b660fe0c0a3d1124456c50f15d7e0afe7122f569f71ec40f86b6cd125f760",
+  "previews/light.png": "3fcf665ccd3609b1ad0ca5c14c666f050e9aca106fb0a3acaa91703d83ade042",
+  "raw/forward-four-prompt.txt": "4f3c4c9a18fcfa1e73901553fbfddf4729210de2ad0e5766a6dcf5707f9efb6e",
+  "raw/forward-four.png": "2de868316905b5876fd53e41ba266b7a7381bed2f4bb401d986fe1facc6853c2",
+  "raw/reverse-four-elbow-prompt.txt": "9f5c15377d77591301a652b014f74c2445cc46007cd8e47855e70523cb7c739d",
+  "raw/reverse-four-elbow.png": "b2c4b77d3aa94b6c2453869c68060131d89fa283f8b55fc25f4f224f6752c347",
+  "raw/reverse-four-prompt.txt": "3c9859dc53b9a8787ccbd30e1fbf21c961f94be176b7f0e946c86c33fa6f40f6",
+  "raw/reverse-four.png": "02d0da1b8d0bcfe8b93d6b3f50846d1c571048cdc231fa7c971d157e26db4d5e",
+  "reference/forward-four-guide.png": "e1ad9f25cb465d2babf9509c9db9367f2053ec09f9ade6a5549047055e4e2a5a",
+  "reference/forward-four-legs.png": "f9ca69932f7e1571a39a2a3290e71ed63c73ca8ab8840f2797c440647877ffb7",
+  "reference/reverse-four-guide.png": "d7183be259f722b01e951fc1b8ccb21e9073f66959e2cf8d8196def1100f0bc4",
+  "reference/reverse-four-legs.png": "dcf53340a8839db3c26b5eac80ead47f50c0cba24e4e029b2b4527acba6601ec",
+  "running-right-revised.png": "147f9b282a3601b9bbc18897988df60e6903c312ece234b12f642a601b2a5ade"
+ }
+}
