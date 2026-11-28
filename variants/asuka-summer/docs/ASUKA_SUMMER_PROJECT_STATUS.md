@@ -1,7 +1,8 @@
 # ASUKA_SUMMER_PROJECT_STATUS｜明日香·黄裙夏日版（Asuka Summer Dress V1.0）
 
 - 更新：2026-11-27（America/Tijuana，UTC-8）｜候选 Pet ID：`asuka-summer`｜平台：Codex Desktop Pets｜形态：单形态，全状态保持黄色连衣裙
-- 计划位置：Asuka 仓库 `variants/asuka-summer/`（本地分支 `variant/asuka-summer-init`，**未 push**）
+- 计划位置：Asuka 仓库 `variants/asuka-summer/`（工作分支 `variant/asuka-summer-init`，已推送到 GitHub）
+- 本项目是通用技能 **Desktop Pet Developer V1.0** 的首次实际验证案例。可移植技能说明见工程基线仓库 [docs/DESKTOP_PET_DEVELOPER_SKILL.md](https://github.com/waynewayne893/rei-desktop-pet/blob/main/docs/DESKTOP_PET_DEVELOPER_SKILL.md)（通用流程，不含本角色的专用参数）。
 - 总状态：**T3 静态母版已冻结。T4 首批（idle 6 + running-right 8）接收与验收框架已就绪，等待用户交付 14 帧；其余状态与 T5–T6 未开始。**
 
 ## 1. 阶段状态
