@@ -4,7 +4,7 @@
 
 - 日期：2026-10-26（Asia/Shanghai）
 - 执行者：DeepSeek Harness（DSH）会话，受用户第 2 轮指令委托执行 P2
-- 项目根：`D:\HuaweiMoveData\Users\86191\Desktop\Codex_Asuka_交付包_v2`
+- 项目根：`<LOCAL_PROJECT_ROOT>`
 - 上游：`HANDOFF_P1_Asuka_GitHub_20261026.md`、`TASK_P2`（`asuka_p2_task.md`）、`HANDOFF P2 BASELINE`（`asuka_p2_baseline.md`）
 - 未来远程（**本轮未创建**）：`waynewayne893/asuka-desktop-pet`（Private）
 
@@ -151,7 +151,7 @@ SUBJECT      chore: archive initial Asuka Codex Pets baseline
 |---|---|---|---|
 | `work/` 全部 | **1,098 文件 / 230.58 MB** | 过程素材、失败候选、QA、脚本、`mixed-test/`；用户指令「排除过程素材」 | `git check-ignore` 命中 `.gitignore:6:/work/` |
 | `references/source_refs/` | 11 文件 / 1.05 MB | `说明.md` 明示「未核实转授权，不要公开分发」 | `git check-ignore` 命中 `.gitignore:9:/references/source_refs/` |
-| `C:\Users\86191\.codex\**` | 不在项目内 | 用户私有数据（`auth.json`、sqlite、sessions） | 仓库根为项目根，非主目录；`.gitignore` 另设 `/.codex/`、`/auth.json`、`/installation_id` |
+| `C:\Users\<用户名>\.codex\**` | 不在项目内 | 用户私有数据（`auth.json`、sqlite、sessions） | 仓库根为项目根，非主目录；`.gitignore` 另设 `/.codex/`、`/auth.json`、`/installation_id` |
 | `mixed-test/` 测试包 | 67 文件 / 3.91 MB | 未验收素材不自动入库（TASK §1.3） | 位于 `work/` 下，被整体忽略 |
 
 `git status --porcelain --ignored=matching` 仅显示两条：`!! references/source_refs/`、`!! work/`。
@@ -172,7 +172,7 @@ SUBJECT      chore: archive initial Asuka Codex Pets baseline
 
 ### 7.2 个人绝对路径（按用户决定原样保留）
 
-| 文件 | `C:\Users\86191` 出现次数 | 是否可脱敏 | 处理 |
+| 文件 | `C:\Users\<用户名>` 出现次数 | 是否可脱敏 | 处理 |
 |---|---|---|---|
 | `HANDOFF_P1_Asuka_GitHub_20261026.md` | 14 | 可（未被哈希锁定） | **保留原样** |
 | `docs/07-最终接入与验收报告_工作稿.md` | 2 | 可 | **保留原样** |
@@ -274,7 +274,7 @@ f86bfb12d306a86597991ed122f3f5bb6a36495b04ffe21e0c2f988a241b1609  使用与切�
 | R2 | 20 处本机绝对路径（含用户名）已入库 | 隐私轻度暴露 | 改 Public 前必须清理并重建历史 |
 | R3 | 无 LICENSE 且未声明权利归属 | 可能被误认为开源 | README 已声明；后续不添加开源许可 |
 | R4 | 本交接文档未跟踪（§11） | `git status` 非全空 | P3 决定并入方式 |
-| R5 | 仓库位于 `D:\HuaweiMoveData\…`（中文 + 空格路径，疑同步目录） | 克隆/推送可能出现同步冲突或长路径问题 | P3 推送前确认目录未被同步工具占用；必要时在新路径克隆验证 |
+| R5 | 仓库位于 `<LOCAL_DATA_ROOT>\…`（中文 + 空格路径，疑同步目录） | 克隆/推送可能出现同步冲突或长路径问题 | P3 推送前确认目录未被同步工具占用；必要时在新路径克隆验证 |
 | R6 | `work/` 230 MB 仅存于单机 | 单点丢失风险 | 建议另行离线备份（不在本阶段范围） |
 | R7 | 尚无远程，未验证 GitHub 端可达性 | P3 可能遇账号/权限/配额问题 | P3 前确认 `waynewayne893` 登录状态与 Private 权限 |
 
@@ -313,7 +313,7 @@ f86bfb12d306a86597991ed122f3f5bb6a36495b04ffe21e0c2f988a241b1609  使用与切�
 ## 14. 复核方法（供审核方复算）
 
 ```powershell
-cd "D:\HuaweiMoveData\Users\86191\Desktop\Codex_Asuka_交付包_v2"
+cd "<LOCAL_PROJECT_ROOT>"
 
 git rev-parse HEAD                 # c4c075d2b7ae81329cf90310c8639cca2e881925
 git cat-file -p HEAD               # tree f62ea41… / author / subject

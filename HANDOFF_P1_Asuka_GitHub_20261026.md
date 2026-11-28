@@ -2,7 +2,7 @@
 
 - 阶段：**P1 只读审查（已完成）**，未进入 P2。
 - 执行时间：2026-10-26 14:17–14:22（Asia/Shanghai）。
-- 工作区（= 已确认项目根目录）：`D:\HuaweiMoveData\Users\86191\Desktop\Codex_Asuka_交付包_v2`。
+- 工作区（= 已确认项目根目录）：`<LOCAL_PROJECT_ROOT>`。
 - 本轮写入：仅本文件 `HANDOFF_P1_Asuka_GitHub_20261026.md`。未初始化 Git、未暂存、未提交、未创建远程、未推送、未构建、未安装依赖、未改动任何既有文件。
 
 ## 0. 结论摘要
@@ -14,7 +14,7 @@
 | 项目识别 | 已确认唯一根目录，但**它不是应用程序源码工程**，而是「官方 Pets 素材 + QA 记录 + 文档」资产工程 |
 | "已上线"的实测含义 | 官方 hatch-pet 本地宠物包已安装到 `%USERPROFILE%\.codex\pets\`，用户确认可选择并播放；**没有**网页/服务端部署、安装包或更新通道 |
 | Git 现状 | 工作区与所有祖先目录均**无 `.git`**，无历史、无远程、无子模块 |
-| 敏感凭据 | 未发现任何密钥/令牌/证书/`.env`/数据库/日志；`C:\Users\86191` 个人路径出现在 11 个文本文件中 |
+| 敏感凭据 | 未发现任何密钥/令牌/证书/`.env`/数据库/日志；`C:\Users\<用户名>` 个人路径出现在 11 个文本文件中 |
 | 硬阻断 | **B1 并发写入未冻结**、**B2 素材授权未决**、**B3 无 LICENSE**、**B4 Git 身份缺失**、**B5 上传范围未定** |
 | 建议仓库 | `waynewayne893/asuka-desktop-pet`，**Private**（角色 IP 未获授权前必须 Private） |
 
@@ -42,7 +42,7 @@
 | 运行平台 | 第三方桌面应用 Codex 的官方 Pets 能力；**未修改该应用任何安装文件** |
 | 打包工具 | 无。所谓"打包"= 复制官方 hatch-pet 本地包结构（`pet.json` + `spritesheet.webp`）到用户目录 |
 | 版本号 | 交付物命名 `asuka-v2_20261026`；图集声明 `spriteVersionNumber: 2`。无软件版本语义（无 commit/tag 体系） |
-| 上线/发布方式 | 本地安装到 `C:\Users\86191\.codex\pets\`，应用内 Refresh 后选择。**无发布流水线、无自动更新、无分发服务器** |
+| 上线/发布方式 | 本地安装到 `C:\Users\<用户名>\.codex\pets\`，应用内 Refresh 后选择。**无发布流水线、无自动更新、无分发服务器** |
 | 源码与发行物是否分离 | 逻辑上分离（`work/` 过程 → `delivery/` 发行），物理上同目录、无构建产物目录 |
 
 > 推论（影响 P2 范围）：把本项目上传 GitHub 属于**资产与档案的版本化归档**，不涉及 CI/CD、构建复现或自动更新发布。这降低了迁移风险，同时意味着仓库价值主要在"可追溯的验收证据"，而非"可运行的软件"。
@@ -66,9 +66,9 @@
 
 | 宠物 ID | 安装目录 | 大小 | SHA256（前 12 位） | 状态 |
 |---|---|---|---|---|
-| `asuka-school` | `C:\Users\86191\.codex\pets\asuka-school\` | 1,971,788 | `51ecce0097b0` | 已安装，用户确认可选择并播放 |
-| `asuka-work` | `C:\Users\86191\.codex\pets\asuka-work\` | 2,017,070 | `0d4024945ca4` | 已安装，用户确认可选择并播放 |
-| `asuka-mixed-test` | `C:\Users\86191\.codex\pets\asuka-mixed-test\` | 1,988,930 | `83aba6599245` | 已安装（2026-10-26 14:20:27），**待用户选择观察，未验收** |
+| `asuka-school` | `C:\Users\<用户名>\.codex\pets\asuka-school\` | 1,971,788 | `51ecce0097b0` | 已安装，用户确认可选择并播放 |
+| `asuka-work` | `C:\Users\<用户名>\.codex\pets\asuka-work\` | 2,017,070 | `0d4024945ca4` | 已安装，用户确认可选择并播放 |
+| `asuka-mixed-test` | `C:\Users\<用户名>\.codex\pets\asuka-mixed-test\` | 1,988,930 | `83aba6599245` | 已安装（2026-10-26 14:20:27），**待用户选择观察，未验收** |
 
 - 两套已验收包：安装副本与 `delivery/` 逐字节一致（`pet.json`、`spritesheet.webp` 共 4 文件全部 IDENTICAL）。
 - `delivery\asuka-v2_20261026\SHA256SUMS.txt` 自校验：**5/5 通过，0 失败**。
@@ -76,7 +76,7 @@
 
 ### 2.2 P2/P3 必须遵守的保护约束
 
-1. **禁止**任何 `git` 操作触及 `C:\Users\86191\.codex\`（该目录不在仓库范围，且含 `auth.json`、`installation_id`、多个 sqlite）。
+1. **禁止**任何 `git` 操作触及 `C:\Users\<用户名>\.codex\`（该目录不在仓库范围，且含 `auth.json`、`installation_id`、多个 sqlite）。
 2. **禁止**重跑安装/复制脚本；安装目录哈希当前与交付包一致，任何写入都会破坏"安装=交付"的可验证性。
 3. **禁止**修改 `references/approved_baselines/` 两张母版（已被 `preservation-final.json` 以哈希锁定）。
 4. **禁止**以"清理仓库"为由删除 `work/` 内的失败候选或被拒版本——它们是验收证据链的一部分。
@@ -93,7 +93,7 @@
 | 14:17:37 | 审查开始，全量盘点 | 1,059 文件 / 247,052,339 字节 |
 | 14:19:48 | 新增脚本 `work\phase3_20261025\mix_rows_test.py` | 文件 CreationTime = 14:19:48 |
 | 14:19:50–14:19:54 | 生成 `work\phase3_20261025\mixed-test\` 全套（67 文件，3.91 MB，含 `final/spritesheet.webp` 与 8 份 QA JSON） | 目录与文件 mtime |
-| 14:20:27 | 第三只宠物被安装到 `C:\Users\86191\.codex\pets\asuka-mixed-test\` | 安装目录 mtime + 哈希与工作区一致 |
+| 14:20:27 | 第三只宠物被安装到 `C:\Users\<用户名>\.codex\pets\asuka-mixed-test\` | 安装目录 mtime + 哈希与工作区一致 |
 | 14:21:38 | `AGENTS.md`、`docs\06`、新增 `docs\08` 被更新 | mtime |
 | 14:21:43 | 审查再次盘点 | 1,128 文件 / 251,165,108 字节（+69 文件 / +4.11 MB） |
 
@@ -134,7 +134,7 @@
 |---|---|
 | 内容正则（密钥/密码/令牌/私钥） | 全部 `.md,.txt,.json,.py,.cjs,.js`，模式含 `api[_-]?key`、`secret`、`passw`、`bearer`、`sk-…`、`ghp_`、`github_pat_`、`AKIA…`、`BEGIN … PRIVATE KEY`、`token[:=]` |
 | 扩展名/文件名白名单 | `.env*`、`.pem`、`.key`、`.pfx`、`.p12`、`.crt`、`.cer`、`.jks`、`.zip/.7z/.rar/.tar/.gz`、`.exe/.dll/.msi`、`.db/.sqlite`、`.log`、`.csv/.xlsx/.docx`、`.ttf/.otf/.woff*` |
-| 个人标识 | `C:\Users\86191`、邮箱正则、`waynewayne893`、`github.com`、`installation_id/device_id/machine_id` |
+| 个人标识 | `C:\Users\<用户名>`、邮箱正则、`waynewayne893`、`github.com`、`installation_id/device_id/machine_id` |
 | 图像元数据 | 对 `references/`、`delivery/` 全部图像读取 PNG chunk / EXIF / WebP 容器信息 |
 
 ### 5.2 结果
@@ -145,9 +145,9 @@
 | `.env`、证书、签名密钥 | **0** |
 | 数据库、日志、崩溃转储、用户数据、设备标识 | **0** |
 | 邮箱、GitHub 账号名、远程 URL | **0**（注意：`waynewayne893` 仅由用户口头提供，**磁盘上无任何证据**） |
-| 个人绝对路径 `C:\Users\86191` | **11 个文件命中**（见下表） |
+| 个人绝对路径 `C:\Users\<用户名>` | **11 个文件命中**（见下表） |
 | 图像隐写风险 | 两张母版 PNG `info` 为空（无 `tEXt/iTXt/EXIF`）；`source_refs` 的 JPEG 仅 `JFIF` + 456 字节 ICC；两张交付 WebP 仅 `loop`/`background` 容器字段。**未发现提示词、生成软件署名、作者、GPS 或 C2PA 清单** |
-| 工作区外的敏感物 | `C:\Users\86191\.codex\auth.json`、`installation_id`、`*.sqlite`、`sessions/`、`computer-use/` 等**均在仓库范围之外**，但一旦把仓库根误设为 `C:\Users\86191` 或桌面根目录就会纳入——P2 必须显式在项目根 `git init` |
+| 工作区外的敏感物 | `C:\Users\<用户名>\.codex\auth.json`、`installation_id`、`*.sqlite`、`sessions/`、`computer-use/` 等**均在仓库范围之外**，但一旦把仓库根误设为 `C:\Users\<用户名>` 或桌面根目录就会纳入——P2 必须显式在项目根 `git init` |
 
 命中个人路径的文件（供 P2 决定是否脱敏）：
 
@@ -192,7 +192,7 @@ work/phase3_20261025/work/qa/register-cardinals-recovered-v2.py (1)
 | 7 | 文档 | `README.md`、`AGENTS.md`、`docs/00–08`、`docs/04*.txt` | 12 · 约 0.3 MB | 用户自写；`docs/03` 台词为原创风格句（「我可没在等你。」等），**非逐字引用原作台词** | **可上传**（Private） |
 | 8 | QA 证据 | `work/**/qa/*.json` 等 | 233 JSON（全仓）· 0.73 MB | 官方工具输出 + 人工审阅记录；含绝对路径 | **待确认**（建议脱敏后随仓库归档，是最有价值的可追溯部分） |
 | 9 | 字体 / 语音 / 音乐 / Live2D·Spine / 第三方库 | — | **0** | 全量扩展名扫描：无 `.ttf/.otf/.woff`、无 `.mp3/.wav/.ogg`、无 `.moc3/.skel/.atlas`、无 `node_modules/`、无 `vendor/` | **不适用**（本项目未引入任何第三方资产，故无附加许可义务） |
-| 10 | 官方工具链 | `C:\Users\86191\.codex\plugins\cache\openai-curated-remote\work-pets\0.1.6\skills\create-pet`（24 文件） | 不在工作区 | OpenAI 随应用分发的技能包 | **不得复制入库**（不属本项目资产，且未核实其再分发条款） |
+| 10 | 官方工具链 | `C:\Users\<用户名>\.codex\plugins\cache\openai-curated-remote\work-pets\0.1.6\skills\create-pet`（24 文件） | 不在工作区 | OpenAI 随应用分发的技能包 | **不得复制入库**（不属本项目资产，且未核实其再分发条款） |
 
 **授权小结**：项目**没有**任何可证明的授权文件（无 LICENSE、无授权书、无许可声明）。在角色 IP 与参考图两项未决前，唯一安全的默认动作是：**Private 仓库 + 排除第 3 类 + 其余类别逐项由用户书面确认**。
 
@@ -220,7 +220,7 @@ work/phase3_20261025/work/qa/register-cardinals-recovered-v2.py (1)
 | `references/source_refs/**` | 说明.md 明示不可公开分发；且含 4 组重复文件 |
 | `work/phase2_*/**`、`work/phase3_*/**` 的图像主体（约 230 MB） | 授权未定 + 体积 + 大量被拒候选，属"工作现场"而非交付物 |
 | `work/phase3_20261025/mixed-test/**` | 新增未验收测试包；是否归档由用户在 B5 中决定 |
-| 任何 `C:\Users\86191\.codex\**` | 应用私有数据，含凭据 |
+| 任何 `C:\Users\<用户名>\.codex\**` | 应用私有数据，含凭据 |
 | `*.tmp`、`Thumbs.db`、`.DS_Store`、编辑器目录 | 当前未发现，但 .gitignore 应预置 |
 
 ---
@@ -342,7 +342,7 @@ git ls-files -z | ForEach-Object { ... }        # 逐文件确认无 source_refs
 git count-objects -vH
 git diff --cached --numstat | Sort-Object -Descending | Select-Object -First 10
 ```
-- 断言：暂存区不含 `references/source_refs/`、不含 `work/`（若选最小集）、不含任何 `C:\Users\86191\.codex`。
+- 断言：暂存区不含 `references/source_refs/`、不含 `work/`（若选最小集）、不含任何 `C:\Users\<用户名>\.codex`。
 
 **Step 5 — 停止**
 - 仅创建本地首次提交，**不创建远程、不推送**，回到用户与审核 AI 处获取 P3 授权。
@@ -402,7 +402,7 @@ git diff --cached --numstat | Sort-Object -Descending | Select-Object -First 10
 2. **云端 Pets 记录未独立核验**：`docs/06` 提到的白龙司书记录 ID、Pets 服务状态，本轮仅沿用文档自述。
 3. **时点性**：所有数字为 14:21–14:22 快照；14:19–14:21 已发生两次变更，后续仍可能变化。
 4. **未做像素级/隐写级素材审查**：透明边缘、隐藏 RGB、方向语义等属 P0 已验收范围，本轮不重复判定，也不背书。
-5. **未验证 Git 在该路径的实际行为**：路径含中文与空格、位于 `D:\HuaweiMoveData`（疑为迁移/同步目录）。P2 首次 `git init` 后应确认无同步冲突与长路径问题。
+5. **未验证 Git 在该路径的实际行为**：路径含中文与空格、位于 `<LOCAL_DATA_ROOT>`（疑为迁移/同步目录）。P2 首次 `git init` 后应确认无同步冲突与长路径问题。
 6. **未评估 192 组重复的取舍**：属 P2 决策；本报告只做记录，不建议在 P1 去重。
 7. **第三方工具许可未逐条核对**：Pillow、Playwright、git-lfs 均作为**工具**使用而非打包分发，故未产生随仓库分发的许可义务；若日后 vendor 它们，需重新评估。
 

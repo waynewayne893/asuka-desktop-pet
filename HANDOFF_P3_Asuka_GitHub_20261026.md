@@ -7,7 +7,7 @@
 
 - 日期：2026-10-26（Asia/Shanghai），验收时点 15:00–15:01
 - 执行者：DeepSeek Harness（DSH）会话
-- 项目根：`D:\HuaweiMoveData\Users\86191\Desktop\Codex_Asuka_交付包_v2`
+- 项目根：`<LOCAL_PROJECT_ROOT>`
 - 远程：`origin = https://github.com/waynewayne893/asuka-desktop-pet.git`
 - 授权：用户在 14:49 批准 A1–A4；随后在本机 CMD 执行推送并回报成功
 
@@ -209,7 +209,7 @@ Remote 可见性 = Private —— 由用户在 GitHub 网页确认（2026-10-26 
 ## 9. 复核命令（任何一方可重跑）
 
 ```powershell
-cd "D:\HuaweiMoveData\Users\86191\Desktop\Codex_Asuka_交付包_v2"
+cd "<LOCAL_PROJECT_ROOT>"
 
 git rev-parse HEAD origin/main          # 两行相同：f453e759…
 git rev-list --left-right --count origin/main...main   # 0	0
@@ -235,7 +235,7 @@ Get-Content .git\logs\refs\remotes\origin\main      # … update by push
 
 | 项 | 值 |
 |---|---|
-| 源 | `D:\HuaweiMoveData\Users\86191\Desktop\Codex_Asuka_交付包_v2` |
+| 源 | `<LOCAL_PROJECT_ROOT>` |
 | 目标目录 | `D:\Asuka_Backup_20261026\`（工作区之外，D 盘独立目录） |
 | 压缩包 | `asuka-workspace_20261026.zip`，**246,648,568 字节** |
 | 内容 | **1,136 个文件 / 251,240,519 字节**（整个工作区，**排除 `.git`**） |
@@ -279,7 +279,7 @@ Get-Content .git\logs\refs\remotes\origin\main      # … update by push
 请在本机 CMD 执行：
 
 ```powershell
-cd "D:\HuaweiMoveData\Users\86191\Desktop\Codex_Asuka_交付包_v2"
+cd "<LOCAL_PROJECT_ROOT>"
 git push
 git ls-remote --heads origin
 ```
