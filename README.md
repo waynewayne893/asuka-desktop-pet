@@ -104,7 +104,7 @@ The [Rei Desktop Pet project](https://github.com/waynewayne893/rei-desktop-pet) 
 
 This is an unofficial fan project, not affiliated with or endorsed by the EVA rights holders or OpenAI. All underlying character, franchise and trademark rights remain with their respective owners.
 
-当前公开可见性不代表素材已获公开发布或再分发许可。仓库原有 [LICENSE](LICENSE) 为 All Rights Reserved，不授予第三方角色素材权利；[ASSET_RIGHTS.md](ASSET_RIGHTS.md) 与 [PUBLIC_RELEASE_CHECKLIST.md](PUBLIC_RELEASE_CHECKLIST.md) 仍记录未完成的权利与公开发布审查。其中 **明日香·黄裙夏日版 V1.0** 的 Release 是仓库所有者在知晓权利风险后于 2026-11-28 明确决定发布的，素材权利**仍未核实**，该 Release 不构成授权；如权利人提出异议，将下架相关素材。校服 / 战斗服历史版本仍不提供下载推广入口。
+当前公开可见性不代表素材已获公开发布或再分发许可。仓库原有 [LICENSE](LICENSE) 为 All Rights Reserved，不授予第三方角色素材权利；[ASSET_RIGHTS.md](ASSET_RIGHTS.md) 与 [PUBLIC_RELEASE_CHECKLIST.md](PUBLIC_RELEASE_CHECKLIST.md) 仍记录未完成的权利与公开发布审查。其中 **明日香·黄裙夏日版 V1.0** 的 Release 是仓库所有者在知晓权利风险后于 2026-11-28 明确决定发布的，素材权利**仍未核实**，该 Release 不构成授权；相关素材存在被权利人要求下架的风险。校服 / 战斗服历史版本仍不提供下载推广入口。
 
 ---
 
