@@ -1,0 +1,932 @@
+{
+  "target_preview_cell": [
+    192,
+    208
+  ],
+  "target_preview_anchor": [
+    96,
+    202
+  ],
+  "target_display_height_px": 196,
+  "duration_ms": {
+    "idle": [
+      280,
+      110,
+      110,
+      140,
+      140,
+      320
+    ],
+    "running-right": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      220
+    ]
+  },
+  "sources": [
+    {
+      "file": "raw/idle-v1.png",
+      "sha256": "2be93e02e258ccebc87366377ba5af916e17e22b7fb23df854e3f895c5889119",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha_zero": 736348,
+      "alpha_1_to_7": 155121,
+      "alpha_partial": 831523,
+      "alpha_opaque": 4657,
+      "solid_bounds": [
+        [
+          19,
+          21,
+          353,
+          687
+        ],
+        [
+          383,
+          21,
+          715,
+          687
+        ],
+        [
+          743,
+          21,
+          1082,
+          687
+        ],
+        [
+          1106,
+          21,
+          1440,
+          687
+        ],
+        [
+          1470,
+          21,
+          1800,
+          687
+        ],
+        [
+          1831,
+          21,
+          2163,
+          687
+        ]
+      ]
+    },
+    {
+      "file": "raw/running-right-v1.png",
+      "sha256": "2820c8c8c5a897e0dd60adc3aeff2cf6bbdefbbcf17da043e63eb04c95d2e24d",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha_zero": 934381,
+      "alpha_1_to_7": 204069,
+      "alpha_partial": 637223,
+      "alpha_opaque": 924,
+      "solid_bounds": [
+        [
+          11,
+          136,
+          313,
+          582
+        ],
+        [
+          303,
+          138,
+          548,
+          585
+        ],
+        [
+          569,
+          137,
+          820,
+          585
+        ],
+        [
+          837,
+          137,
+          1088,
+          550
+        ],
+        [
+          1109,
+          137,
+          1362,
+          584
+        ],
+        [
+          1381,
+          137,
+          1631,
+          586
+        ],
+        [
+          1642,
+          137,
+          1907,
+          582
+        ],
+        [
+          1924,
+          137,
+          2172,
+          566
+        ]
+      ]
+    },
+    {
+      "file": "raw/running-right-v2.png",
+      "sha256": "8a336e5f2341480847a29963b26eea4032437fc0cec2f894a5a9d722b528a07e",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha_zero": 1198776,
+      "alpha_1_to_7": 61106,
+      "alpha_partial": 371873,
+      "alpha_opaque": 1879,
+      "solid_bounds": [
+        [
+          29,
+          166,
+          291,
+          552
+        ],
+        [
+          311,
+          166,
+          518,
+          556
+        ],
+        [
+          573,
+          166,
+          782,
+          555
+        ],
+        [
+          832,
+          166,
+          1047,
+          525
+        ],
+        [
+          1101,
+          166,
+          1331,
+          556
+        ],
+        [
+          1370,
+          168,
+          1577,
+          555
+        ],
+        [
+          1622,
+          168,
+          1851,
+          555
+        ],
+        [
+          1908,
+          166,
+          2122,
+          527
+        ]
+      ]
+    },
+    {
+      "file": "raw/running-right-v3.png",
+      "sha256": "8c61b102ac2c1c2b9571d669167a99f5168f91e7294209be5db52d5fa0db5ad9",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha_zero": 1044053,
+      "alpha_1_to_7": 210207,
+      "alpha_partial": 527916,
+      "alpha_opaque": 559,
+      "solid_bounds": [
+        [
+          15,
+          186,
+          264,
+          549
+        ],
+        [
+          302,
+          194,
+          535,
+          560
+        ],
+        [
+          582,
+          185,
+          802,
+          556
+        ],
+        [
+          819,
+          171,
+          1099,
+          526
+        ],
+        [
+          1113,
+          189,
+          1349,
+          555
+        ],
+        [
+          1388,
+          198,
+          1611,
+          561
+        ],
+        [
+          1656,
+          189,
+          1873,
+          563
+        ],
+        [
+          1895,
+          175,
+          2162,
+          530
+        ]
+      ]
+    },
+    {
+      "file": "raw/running-right-v4.png",
+      "sha256": "0d0d54b5926402522bde27bb1a316ef96af1ec9a442211e1dcebf438c12406dc",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha_zero": 1313493,
+      "alpha_1_to_7": 42560,
+      "alpha_partial": 257212,
+      "alpha_opaque": 1823,
+      "solid_bounds": [
+        [
+          65,
+          213,
+          265,
+          513
+        ],
+        [
+          333,
+          219,
+          523,
+          523
+        ],
+        [
+          599,
+          211,
+          782,
+          519
+        ],
+        [
+          839,
+          203,
+          1075,
+          495
+        ],
+        [
+          1127,
+          216,
+          1319,
+          517
+        ],
+        [
+          1385,
+          223,
+          1568,
+          522
+        ],
+        [
+          1640,
+          219,
+          1818,
+          522
+        ],
+        [
+          1872,
+          211,
+          2100,
+          496
+        ]
+      ]
+    },
+    {
+      "file": "raw/running-right-v5.png",
+      "sha256": "e49178a5fcc710ebb5911e9828eb182009694d40e09d48297913cf8b94ad2be9",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha_zero": 1209449,
+      "alpha_1_to_7": 139556,
+      "alpha_partial": 362704,
+      "alpha_opaque": 375,
+      "solid_bounds": [
+        [
+          65,
+          213,
+          265,
+          512
+        ],
+        [
+          332,
+          219,
+          524,
+          521
+        ],
+        [
+          598,
+          212,
+          782,
+          518
+        ],
+        [
+          839,
+          203,
+          1077,
+          495
+        ],
+        [
+          1128,
+          217,
+          1320,
+          516
+        ],
+        [
+          1385,
+          224,
+          1571,
+          522
+        ],
+        [
+          1641,
+          220,
+          1819,
+          521
+        ],
+        [
+          1875,
+          212,
+          2104,
+          495
+        ]
+      ]
+    },
+    {
+      "file": "raw/running-right-v6.png",
+      "sha256": "02339f59d0ab0daa9c5598bfb8ce2df849839ee8675fb4d46fa1ed98e294e6e4",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha_zero": 1001441,
+      "alpha_1_to_7": 228701,
+      "alpha_partial": 570146,
+      "alpha_opaque": 941,
+      "solid_bounds": [
+        [
+          16,
+          174,
+          308,
+          573
+        ],
+        [
+          299,
+          174,
+          520,
+          579
+        ],
+        [
+          555,
+          170,
+          778,
+          579
+        ],
+        [
+          787,
+          160,
+          1092,
+          527
+        ],
+        [
+          1096,
+          173,
+          1352,
+          574
+        ],
+        [
+          1357,
+          175,
+          1572,
+          579
+        ],
+        [
+          1622,
+          168,
+          1834,
+          579
+        ],
+        [
+          1857,
+          167,
+          2168,
+          532
+        ]
+      ]
+    }
+  ],
+  "candidates": {
+    "idle": {
+      "raw": "raw/idle-v1.png",
+      "preview_scale": 0.29429429429429427,
+      "frames": [
+        {
+          "file": "frames/idle/idle_00.png",
+          "sha256": "cdb1a6caa4fc20f8ed2dca39b92642d7bacc99d9ae98f9118040d36e0d8667f3",
+          "source_crop_xyxy": [
+            0,
+            11,
+            362,
+            696
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            18,
+            20,
+            354,
+            687
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            19,
+            21,
+            353,
+            687
+          ],
+          "preview_anchor_source_xy": [
+            187,
+            687
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            46,
+            6,
+            145,
+            202
+          ]
+        },
+        {
+          "file": "frames/idle/idle_01.png",
+          "sha256": "2e4e6c2bd309e3feec901199c8239e18dd550fd0fe9484b883031334778b8aee",
+          "source_crop_xyxy": [
+            362,
+            11,
+            724,
+            696
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            381,
+            20,
+            718,
+            687
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            383,
+            21,
+            715,
+            687
+          ],
+          "preview_anchor_source_xy": [
+            549,
+            687
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            47,
+            6,
+            145,
+            202
+          ]
+        },
+        {
+          "file": "frames/idle/idle_02.png",
+          "sha256": "9def0fd6239c8bae1b45349bcac2b46a6a1fdd649b239220e278cdeedd2ae216",
+          "source_crop_xyxy": [
+            724,
+            11,
+            1086,
+            696
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            742,
+            20,
+            1083,
+            688
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            743,
+            21,
+            1082,
+            687
+          ],
+          "preview_anchor_source_xy": [
+            911,
+            687
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            47,
+            6,
+            146,
+            202
+          ]
+        },
+        {
+          "file": "frames/idle/idle_03.png",
+          "sha256": "b40897ba523c23ecb2245117d96e88fb7802810a75cdf3b4617e2a1b7e10f5d7",
+          "source_crop_xyxy": [
+            1086,
+            11,
+            1448,
+            696
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            1105,
+            19,
+            1442,
+            687
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            1106,
+            21,
+            1440,
+            687
+          ],
+          "preview_anchor_source_xy": [
+            1273,
+            687
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            47,
+            6,
+            145,
+            202
+          ]
+        },
+        {
+          "file": "frames/idle/idle_04.png",
+          "sha256": "ce04aeb4f0d359ad1c42fae15ce27e3584092f03efcd8fc8dc4b28c57b150a2f",
+          "source_crop_xyxy": [
+            1448,
+            11,
+            1810,
+            696
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            1468,
+            20,
+            1801,
+            687
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            1470,
+            21,
+            1800,
+            687
+          ],
+          "preview_anchor_source_xy": [
+            1635,
+            687
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            48,
+            6,
+            144,
+            202
+          ]
+        },
+        {
+          "file": "frames/idle/idle_05.png",
+          "sha256": "e3fe497a635bed283af6fd92adb3b61b378f5c90ecf1be48812846b802e0dddb",
+          "source_crop_xyxy": [
+            1810,
+            11,
+            2172,
+            696
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            1829,
+            20,
+            2164,
+            687
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            1831,
+            21,
+            2163,
+            687
+          ],
+          "preview_anchor_source_xy": [
+            1997,
+            687
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            47,
+            6,
+            145,
+            202
+          ]
+        }
+      ]
+    },
+    "running-right": {
+      "raw": "raw/running-right-v4.png",
+      "preview_scale": 0.6125,
+      "frames": [
+        {
+          "file": "frames/running-right/running-right_00.png",
+          "sha256": "c9039f95e7c59e020114965f5e06cac4ed07c403714bccc69473033012208700",
+          "source_crop_xyxy": [
+            0,
+            194,
+            299,
+            532
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            64,
+            212,
+            266,
+            513
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            65,
+            213,
+            265,
+            513
+          ],
+          "preview_anchor_source_xy": [
+            176.0,
+            523.0
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            28,
+            12,
+            150,
+            196
+          ]
+        },
+        {
+          "file": "frames/running-right/running-right_01.png",
+          "sha256": "6538dd222707222b14579785837ebb714846060ff204d8d3e4448addac7132c6",
+          "source_crop_xyxy": [
+            299,
+            194,
+            561,
+            532
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            332,
+            218,
+            525,
+            524
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            333,
+            219,
+            523,
+            523
+          ],
+          "preview_anchor_source_xy": [
+            435.0,
+            523.0
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            34,
+            16,
+            150,
+            202
+          ]
+        },
+        {
+          "file": "frames/running-right/running-right_02.png",
+          "sha256": "4ed62af21da05beb05e16edaa2e01deeae4bb8778943ceb2ffcb3a4381f1604d",
+          "source_crop_xyxy": [
+            561,
+            194,
+            811,
+            532
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            597,
+            211,
+            784,
+            520
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            599,
+            211,
+            782,
+            519
+          ],
+          "preview_anchor_source_xy": [
+            689.0,
+            523.0
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            41,
+            11,
+            153,
+            200
+          ]
+        },
+        {
+          "file": "frames/running-right/running-right_03.png",
+          "sha256": "f2d9d78b00c8722edd7b4c8e79cc3184ba1bcc5f1e43ff4a0781bfdac11aec28",
+          "source_crop_xyxy": [
+            811,
+            194,
+            1101,
+            532
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            838,
+            202,
+            1076,
+            497
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            839,
+            203,
+            1075,
+            495
+          ],
+          "preview_anchor_source_xy": [
+            951.0,
+            523.0
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            28,
+            6,
+            172,
+            185
+          ]
+        },
+        {
+          "file": "frames/running-right/running-right_04.png",
+          "sha256": "981c20be9e3d3e70aa2a21cf4a87e20f16250511d36f8fb5d2bfaf67a48907f0",
+          "source_crop_xyxy": [
+            1101,
+            194,
+            1352,
+            532
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            1126,
+            215,
+            1320,
+            517
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            1127,
+            216,
+            1319,
+            517
+          ],
+          "preview_anchor_source_xy": [
+            1226.0,
+            523.0
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            35,
+            14,
+            153,
+            198
+          ]
+        },
+        {
+          "file": "frames/running-right/running-right_05.png",
+          "sha256": "58bd49780eb949fdc4cc227e33df48c87c86c8f7a7bda7d6f03fc6573fc96b10",
+          "source_crop_xyxy": [
+            1352,
+            194,
+            1604,
+            532
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            1384,
+            223,
+            1570,
+            523
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            1385,
+            223,
+            1568,
+            522
+          ],
+          "preview_anchor_source_xy": [
+            1483.0,
+            523.0
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            36,
+            18,
+            148,
+            202
+          ]
+        },
+        {
+          "file": "frames/running-right/running-right_06.png",
+          "sha256": "6411a7e6e2a21eddec9d5ca86655c9ba6c7a7d226aca42893d08a2bdfa0e8856",
+          "source_crop_xyxy": [
+            1604,
+            194,
+            1845,
+            532
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            1639,
+            219,
+            1819,
+            523
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            1640,
+            219,
+            1818,
+            522
+          ],
+          "preview_anchor_source_xy": [
+            1725.0,
+            523.0
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            44,
+            16,
+            153,
+            201
+          ]
+        },
+        {
+          "file": "frames/running-right/running-right_07.png",
+          "sha256": "a7831709431e4be613d5304e61589375244c9fbe0dc587f8289cdf8343edd4fc",
+          "source_crop_xyxy": [
+            1845,
+            194,
+            2172,
+            532
+          ],
+          "source_pose_bounds_alpha_ge_8": [
+            1871,
+            210,
+            2101,
+            496
+          ],
+          "source_pose_bounds_alpha_ge_128": [
+            1872,
+            211,
+            2100,
+            496
+          ],
+          "preview_anchor_source_xy": [
+            1973.0,
+            523.0
+          ],
+          "preview_visible_bbox_alpha_ge_128": [
+            34,
+            11,
+            174,
+            185
+          ]
+        }
+      ]
+    }
+  },
+  "previews": [
+    "previews/idle-light.apng",
+    "previews/running-right-light.apng",
+    "previews/contact-light.png",
+    "previews/idle-dark.apng",
+    "previews/running-right-dark.apng",
+    "previews/contact-dark.png"
+  ]
+}
