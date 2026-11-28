@@ -1,5 +1,7 @@
 # Asuka Desktop Pet | 明日香桌面宠物
 
+**EVA Desktop Pets Series** · [Asuka](https://github.com/waynewayne893/asuka-desktop-pet) · [Rei](https://github.com/waynewayne893/rei-desktop-pet)
+
 **An EVA-inspired, unofficial desktop pet design and animation project for Codex Desktop Pets.**
 
 以《新世纪福音战士》明日香为灵感的非官方桌宠设计实践，探索统一角色美术、状态动画图集与桌面端宠物接入。
