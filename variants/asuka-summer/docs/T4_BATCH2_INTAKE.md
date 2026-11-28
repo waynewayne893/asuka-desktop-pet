@@ -67,3 +67,9 @@ python3 tools/t4_batch2_qa.py --root . --selftest
 - running-left：**建议让 Codex 再改**（戴表近臂仅第 4、5 帧在前，2→3 / 4→5 硬翻；远侧右腕第 1、4、6 帧有淡红褶痕）。可粘贴修订说明：`delivery/ASUKA-SUMMER-T4-B/prompts/running-left_revision_v13_note.txt`。
 - waving / running / jumping：**待用户人工验收**。待确认：jumping 站立等效高度约 170 px（目标 166–172，比 idle 小约 13%），头像素与 idle 接近故相对略大；waving 前 3 帧张嘴笑；思考态动作很轻。
 - 证据：`qa/T4_BATCH2_3534F1D/`。未将规范化格写入 `frames/`。
+
+## 8. 用户验收与入库（2026-11-28 更新）
+
+- waving v1、jumping v6、running（思考）v1：用户「都能过」，已验收。running-left：未采用 T4-B v9，改用 T4-C 的 **v21**（提交 `4db66b5`），用户「running-left v21 也直接过」（接受领先腿未换侧、腾空浅、单发夹等已知问题）。
+- 批次 3（failed v2、waiting v1、review v1、16 个注视方向，均在 `delivery/ASUKA-SUMMER-T4-C/`）同时获验收。
+- 规范化格已写入 `frames/`；T5 已装配。记录：[T5_ASSEMBLY_AND_BATCH3_RECORD.md](T5_ASSEMBLY_AND_BATCH3_RECORD.md)。上文“待验收”“未写入 frames/”为历史状态。

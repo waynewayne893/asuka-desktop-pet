@@ -1,0 +1,498 @@
+{
+ "pet_id": "asuka-summer",
+ "version": "1.0",
+ "cell": [
+  192,
+  208
+ ],
+ "foot_anchor": [
+  96,
+  202
+ ],
+ "visible_height_px": 196,
+ "art_approval": {
+  "by": "Cheng Guo (user)",
+  "date": "2026-11-28",
+  "batch1": "\"可以过，没问题\" + \"推送并且开始下一批\"",
+  "batch2_3": "\"都能过\" (waving, running, jumping, failed, waiting, review, gaze 16) + \"running-left v21 也直接过\"",
+  "scope": "art of the listed normalized cells only; NOT runtime acceptance; asset redistribution rights NOT verified"
+ },
+ "normalization_rule": "scale + translate only (Lanczos), alpha<8 cleared, one scale per state; planted: median sole row -> y202, foot-band centre -> x96; locomotion/jump: contact frames -> y202 (real lift kept)",
+ "states": {
+  "idle": {
+   "batch": 1,
+   "delivery": "delivery/ASUKA-SUMMER-T4-A",
+   "version": "idle-v1",
+   "source_commit": "a188b6d (batch-1 record)",
+   "normalize": "see qa/T4_BATCH1_V7/idle_normalize_params.json (planted, s≈0.2943)",
+   "frames": [
+    {
+     "file": "frames/idle/idle_00.png",
+     "sha256": "b9244f0fdc372fbbb027fa166997af5fa78a6297f5ddb2e902fb006fecf8e3b9"
+    },
+    {
+     "file": "frames/idle/idle_01.png",
+     "sha256": "612f97e323de6507ad6727b6101057964070d1f2b858a7438b65c2ff46433a35"
+    },
+    {
+     "file": "frames/idle/idle_02.png",
+     "sha256": "8d7d2275c6b26ac61912d26f7a4cee7b2b34bb9ce4952b2001eeff4a71768d6e"
+    },
+    {
+     "file": "frames/idle/idle_03.png",
+     "sha256": "5ef88a53cae408286bb715edef49106159c8ca8e908a76047f925f0c0f46369c"
+    },
+    {
+     "file": "frames/idle/idle_04.png",
+     "sha256": "c197dffd8722960d9608328431dca949dde5bec2f8c1cd6ce1e135e13fa857ce"
+    },
+    {
+     "file": "frames/idle/idle_05.png",
+     "sha256": "cb25df2d6228b791c9f62f35f481560200687b1bca15a1a40c49a4d91f15dc93"
+    }
+   ]
+  },
+  "running-right": {
+   "batch": 1,
+   "delivery": "delivery/ASUKA-SUMMER-T4-A/running-right-arm-revision",
+   "version": "v7",
+   "source_commit": "a188b6ddf7e60322147d5237952e478ddd7a5bff",
+   "normalize": "contact, s≈0.3976 (qa/T4_BATCH1_V7)",
+   "frames": [
+    {
+     "file": "frames/running-right/running-right_00.png",
+     "sha256": "6254014c527b83e5731600d1af7ff2d7da5b8162fdc382623837d8a2db169d87"
+    },
+    {
+     "file": "frames/running-right/running-right_01.png",
+     "sha256": "b8ae4a69d274ecceb1d07f406fc6df68389d56ed3131333fefdef897f304ce8e"
+    },
+    {
+     "file": "frames/running-right/running-right_02.png",
+     "sha256": "5526dd2f226fc3ecd08cae994c45abe68a180f5a457edd56c39461d0dac8fe74"
+    },
+    {
+     "file": "frames/running-right/running-right_03.png",
+     "sha256": "ad911ff99c08381cc62341ef436d6c204aeb503906065069af68c2ca8d10fbea"
+    },
+    {
+     "file": "frames/running-right/running-right_04.png",
+     "sha256": "6cb3ddafe8f8ec5e96069bff42965e7e8857521f434e0266c66177d4e149fa22"
+    },
+    {
+     "file": "frames/running-right/running-right_05.png",
+     "sha256": "d7d4139143ce2e2e1c36022d11ae27767e7e316b83126079561541dff2f29cc8"
+    },
+    {
+     "file": "frames/running-right/running-right_06.png",
+     "sha256": "80808439b575c4462a113da0c5513b8557130ba8d5fd85d48320b791ce70498c"
+    },
+    {
+     "file": "frames/running-right/running-right_07.png",
+     "sha256": "6360622738edf0e9330a249c46274da5253cbd27a32e4aaa6ea4b0d6d8c1ead7"
+    }
+   ]
+  },
+  "running-left": {
+   "batch": 2,
+   "delivery": "delivery/ASUKA-SUMMER-T4-C/frames/running-left",
+   "version": "v21",
+   "source_commit": "4db66b5bca51109a092463c9744057f77168d26e",
+   "normalize": {
+    "recipe": "contact",
+    "scale": 0.5254691689008043,
+    "contact_frames": [
+     0,
+     4
+    ],
+    "contact_row_src": 567.0,
+    "src_bottoms_all": [
+     566,
+     568,
+     570,
+     544,
+     568,
+     568,
+     570,
+     549
+    ],
+    "limiting_frame": 0,
+    "X0_out": 95.8944643085448,
+    "common_up_shift_px": 0,
+    "contact_anchor_y_used": 202
+   },
+   "tool": "tools/t4_batch2_qa.py (unmodified)",
+   "frames": [
+    {
+     "file": "frames/running-left/running-left_00.png",
+     "sha256": "8023dbefad9ac4ef7177128a63ecc49ec1e70b322e7c5580f68deacfcaeb6f65"
+    },
+    {
+     "file": "frames/running-left/running-left_01.png",
+     "sha256": "dc6cf8dda2ab297c41ac3d0f7e5e06531b6bc24f09e1cc4573319a3f92a0f0bc"
+    },
+    {
+     "file": "frames/running-left/running-left_02.png",
+     "sha256": "dc1e04d96244d17db60997114b4627e5a9e55216fe4e9007bc56741c29eeda0a"
+    },
+    {
+     "file": "frames/running-left/running-left_03.png",
+     "sha256": "fcf2f92464fd754c2aae018c57539607098b7da25dcb3851494042c1395346c0"
+    },
+    {
+     "file": "frames/running-left/running-left_04.png",
+     "sha256": "e58a8229864cc35b524bc94db720674bd9aee45da7dd1e846cc18408f929e097"
+    },
+    {
+     "file": "frames/running-left/running-left_05.png",
+     "sha256": "a3398336486d7ae7ceefee465c0a597c40ea93e8f19d16df89688fa095b2dcd2"
+    },
+    {
+     "file": "frames/running-left/running-left_06.png",
+     "sha256": "1a318a90e835b19f911a45feaa57126ddfc25e4bb5dee84639578d9f65c343ea"
+    },
+    {
+     "file": "frames/running-left/running-left_07.png",
+     "sha256": "80ad612174bb900861388ebb8c7cfd7b7201731afa39c9c62961f3b83b0b0951"
+    }
+   ]
+  },
+  "waving": {
+   "batch": 2,
+   "delivery": "delivery/ASUKA-SUMMER-T4-B/waving",
+   "version": "v1",
+   "source_commit": "3534f1d1503baa6e050c199bbab5e42d2f504afa",
+   "normalize": {
+    "recipe": "planted",
+    "scale": 0.2940735183795949,
+    "vertical_ref_src_row": 686.0
+   },
+   "tool": "tools/t4_batch2_qa.py (unmodified)",
+   "frames": [
+    {
+     "file": "frames/waving/waving_00.png",
+     "sha256": "a84601c3bf802ddf0249ad630fd440c0e4ea12eff3455c27e036d5ee833d53ab"
+    },
+    {
+     "file": "frames/waving/waving_01.png",
+     "sha256": "0c3b3c6df32f4be91cf9c25b1e95a17e8d8462fe63dba13b2e8e259e369da9ff"
+    },
+    {
+     "file": "frames/waving/waving_02.png",
+     "sha256": "ba683fb3796681dba991e50cf24fd9d8435f80d22e3474cb43a343e4a7663f69"
+    },
+    {
+     "file": "frames/waving/waving_03.png",
+     "sha256": "c6b7aec7053fe16dfc8a2f5d9c7dc044e23e8f5a1c6dd09333a8073f37d8eb0a"
+    }
+   ]
+  },
+  "jumping": {
+   "batch": 2,
+   "delivery": "delivery/ASUKA-SUMMER-T4-B/jumping",
+   "version": "v6",
+   "source_commit": "3534f1d1503baa6e050c199bbab5e42d2f504afa",
+   "normalize": {
+    "recipe": "contact",
+    "scale": 0.3072100313479624,
+    "contact_frames": [
+     0,
+     4
+    ],
+    "contact_row_src": 690.0,
+    "src_bottoms_all": [
+     690,
+     690,
+     607,
+     656,
+     690
+    ],
+    "limiting_frame": 2,
+    "X0_out": 96.40354249496349,
+    "common_up_shift_px": 0,
+    "contact_anchor_y_used": 202
+   },
+   "tool": "tools/t4_batch2_qa.py (unmodified)",
+   "frames": [
+    {
+     "file": "frames/jumping/jumping_00.png",
+     "sha256": "e03c6a8fdc0c697089ecfce4d742cd8a8b81bb53692787f249690cf9aa0bb095"
+    },
+    {
+     "file": "frames/jumping/jumping_01.png",
+     "sha256": "41646dba3704a9df3b7929924bcd641ca54be554452c1c8c55308b1b3265ac55"
+    },
+    {
+     "file": "frames/jumping/jumping_02.png",
+     "sha256": "4f91370faf41a44a4281c392f130ee65783bbf2be562e313861b657f20cdbbd6"
+    },
+    {
+     "file": "frames/jumping/jumping_03.png",
+     "sha256": "d392d596f72841892193a4a464405529f2813c0dddf867d815904afe55096f7c"
+    },
+    {
+     "file": "frames/jumping/jumping_04.png",
+     "sha256": "998d6034a2508eecb7e5e87771b5aa32449ecd5e90f9cc77cda4a292bff87f44"
+    }
+   ]
+  },
+  "running": {
+   "batch": 2,
+   "delivery": "delivery/ASUKA-SUMMER-T4-B/running",
+   "version": "v1",
+   "source_commit": "3534f1d1503baa6e050c199bbab5e42d2f504afa",
+   "normalize": {
+    "recipe": "planted",
+    "scale": 0.29451540195341847,
+    "vertical_ref_src_row": 686.0
+   },
+   "tool": "tools/t4_batch2_qa.py (unmodified)",
+   "frames": [
+    {
+     "file": "frames/running/running_00.png",
+     "sha256": "5154210889436dd6d675395a3c7a7d3129feafb2ade7ca6504d62522463cbbc0"
+    },
+    {
+     "file": "frames/running/running_01.png",
+     "sha256": "169b704fa0925d651c30dc79b1c308a96168d6009713913ca70c8d5e2e1acf6e"
+    },
+    {
+     "file": "frames/running/running_02.png",
+     "sha256": "15f1d838a35df271683ce7e9beb03022a5a9bfb44a6cf1b364ffaa966ef1a7e6"
+    },
+    {
+     "file": "frames/running/running_03.png",
+     "sha256": "d50f6d6f4bc82853a28a6a6d0b0677c47ef1ccc7135bf93142128dfb60e08597"
+    },
+    {
+     "file": "frames/running/running_04.png",
+     "sha256": "a1b2e7c5a578673e694c721d764ec6706af00726362115f22873e7c7396a7357"
+    },
+    {
+     "file": "frames/running/running_05.png",
+     "sha256": "47114ef67b367e0fec2fe260257efca88fb905be140e8412a39d8857c403f3ef"
+    }
+   ]
+  },
+  "failed": {
+   "batch": 3,
+   "delivery": "delivery/ASUKA-SUMMER-T4-C/frames/failed",
+   "version": "v2",
+   "source_commit": "4db66b5bca51109a092463c9744057f77168d26e",
+   "normalize": {
+    "recipe": "planted",
+    "scale": 0.3432574430823117,
+    "vertical_ref_src_row": 640.0
+   },
+   "tool": "tools/t4_batch2_qa.py (unmodified)",
+   "frames": [
+    {
+     "file": "frames/failed/failed_00.png",
+     "sha256": "cfa58fc961806bba2d2ebe5e0dd52d3d9d3e6d71eb1c9fd8ba3a8bc255fde820"
+    },
+    {
+     "file": "frames/failed/failed_01.png",
+     "sha256": "bdd4e3f3b931b1d5e382faf5d564209ad34ee57bfa4b3b49a15068a60b385d3a"
+    },
+    {
+     "file": "frames/failed/failed_02.png",
+     "sha256": "f95e39faaeb65c14b5f03428951ddfcd1594ad7b1d80a871037d4ba1bdaa1ec5"
+    },
+    {
+     "file": "frames/failed/failed_03.png",
+     "sha256": "1e140f3f111ff8bead14f25d7238f52fc915c28d680bc44b55253289429ffabd"
+    },
+    {
+     "file": "frames/failed/failed_04.png",
+     "sha256": "f245d725f664ea29268eafd83529d0dd2ed86c89a5a08e654eeddedef6541824"
+    },
+    {
+     "file": "frames/failed/failed_05.png",
+     "sha256": "da4806afbc0b3b65c605ba6f74586a97e5cacf76b765486d36ff0079ad9025f0"
+    },
+    {
+     "file": "frames/failed/failed_06.png",
+     "sha256": "7ccc73bd62b9644f0b29e03788ad335899454a6023d93f12f9ef6d8abe030361"
+    },
+    {
+     "file": "frames/failed/failed_07.png",
+     "sha256": "40a13e499d3960812b2759ce80f355c622391d86e812686ba5449399ab1c0b13"
+    }
+   ]
+  },
+  "waiting": {
+   "batch": 3,
+   "delivery": "delivery/ASUKA-SUMMER-T4-C/frames/waiting",
+   "version": "v1",
+   "source_commit": "4db66b5bca51109a092463c9744057f77168d26e",
+   "normalize": {
+    "recipe": "planted",
+    "scale": 0.29473684210526313,
+    "vertical_ref_src_row": 688.0
+   },
+   "tool": "tools/t4_batch2_qa.py (unmodified)",
+   "frames": [
+    {
+     "file": "frames/waiting/waiting_00.png",
+     "sha256": "29929df140f519bb0701315e2c7e3467938776a3052b0c87c3f238d4074a84cb"
+    },
+    {
+     "file": "frames/waiting/waiting_01.png",
+     "sha256": "eccd9a5a41694b7ad903b3880b2e88002b57ab42c2a7f48166c5502bff4cf50d"
+    },
+    {
+     "file": "frames/waiting/waiting_02.png",
+     "sha256": "6cbe5bc9fc3ad2c737a0e6809e9adab4edddc543c4204e7fcb1b6eba4cfaa097"
+    },
+    {
+     "file": "frames/waiting/waiting_03.png",
+     "sha256": "e5013d70e7a71fec9c6e17e3165cc52a5c3c443d9cb1d4ce937ac867a6c5b3cd"
+    },
+    {
+     "file": "frames/waiting/waiting_04.png",
+     "sha256": "6e6fd9305e5098c8c737ff55ac1e5a593d53972ae9b93881a8f1580ace199e2e"
+    },
+    {
+     "file": "frames/waiting/waiting_05.png",
+     "sha256": "56ba9c6ec41d35f001bc4269a00d79e8784ab25bbdfcdcc9d20367eae43a4dd1"
+    }
+   ]
+  },
+  "review": {
+   "batch": 3,
+   "delivery": "delivery/ASUKA-SUMMER-T4-C/frames/review",
+   "version": "v1",
+   "source_commit": "4db66b5bca51109a092463c9744057f77168d26e",
+   "normalize": {
+    "recipe": "planted",
+    "scale": 0.2916666666666667,
+    "vertical_ref_src_row": 688.0
+   },
+   "tool": "tools/t4_batch2_qa.py (unmodified)",
+   "frames": [
+    {
+     "file": "frames/review/review_00.png",
+     "sha256": "ca42b10e5576ac5ab67e189d8ae088f6fd1132164362a0f07d31a96ab5226547"
+    },
+    {
+     "file": "frames/review/review_01.png",
+     "sha256": "e3bd801e91bfc26363996684dc5a2ead840cfa34d2a6e27e687ea4e76115c3de"
+    },
+    {
+     "file": "frames/review/review_02.png",
+     "sha256": "203d40304145eb1a68700c6d4e4d203bce518baa8fb7fdb166344bb9c6f557ee"
+    },
+    {
+     "file": "frames/review/review_03.png",
+     "sha256": "2c32e8e66befcfe8645481b808b9c1dbf338c544dd870f03d3de0ffd0cc1b3b5"
+    },
+    {
+     "file": "frames/review/review_04.png",
+     "sha256": "b8bb22efc1ac54471f435a8671aca6a2160a10b8e5833e9818a6e4b0bde048ec"
+    },
+    {
+     "file": "frames/review/review_05.png",
+     "sha256": "2dcb99b770dd326a47f15236a5b00964c89a558f9f8d0de16e288980576380d5"
+    }
+   ]
+  },
+  "look": {
+   "batch": 3,
+   "delivery": "delivery/ASUKA-SUMMER-T4-C/frames/gaze",
+   "version": "gaze-a0/a1/b0/b1-v1",
+   "source_commit": "4db66b5bca51109a092463c9744057f77168d26e",
+   "normalize": {
+    "recipe": "gaze one-scale (tools/t5_gaze_normalize.py)",
+    "scale": 0.28426395939086296,
+    "ground_rows_src": {
+     "raw/gaze-a0-v1.png": 705.0,
+     "raw/gaze-a1-v1.png": 700.0,
+     "raw/gaze-b0-v1.png": 701.0,
+     "raw/gaze-b1-v1.png": 702.0
+    }
+   },
+   "frames": [
+    {
+     "file": "frames/look/look_000.png",
+     "deg": "000",
+     "sha256": "306d8737c4b7b6af736d318af2144dc29de51f51f00e5400a70b0d959d9c3935"
+    },
+    {
+     "file": "frames/look/look_022.5.png",
+     "deg": "022.5",
+     "sha256": "a908c2ed3fe71482ea659ed0d40cb10115997299a1951fe4f436c2900fa7ea0a"
+    },
+    {
+     "file": "frames/look/look_045.png",
+     "deg": "045",
+     "sha256": "bb4039aaa137248ad232a770e9c13b30e4c1adb76758c131365346ca679daef2"
+    },
+    {
+     "file": "frames/look/look_067.5.png",
+     "deg": "067.5",
+     "sha256": "2cfe6e2000aa27cb224ccf9734845c6359d06dbb3871ab0d082a3ef97a6039f4"
+    },
+    {
+     "file": "frames/look/look_090.png",
+     "deg": "090",
+     "sha256": "a58e739b912af170119cf7d553a58bb0fb34fd46fb16ffda1067235665712a4d"
+    },
+    {
+     "file": "frames/look/look_112.5.png",
+     "deg": "112.5",
+     "sha256": "8a94a8b4446725da4fe3fbd3c976f5ee6778ec40dd70181ba9ba083aebaaf0df"
+    },
+    {
+     "file": "frames/look/look_135.png",
+     "deg": "135",
+     "sha256": "4e34f6f598cb695bed62e7fe3229705720135a806365bdfd825a6e06303741b8"
+    },
+    {
+     "file": "frames/look/look_157.5.png",
+     "deg": "157.5",
+     "sha256": "b35bb55db5cf2d8b03258db0ac96b4c7f52034098a6f6f5580f64efe7bddecf2"
+    },
+    {
+     "file": "frames/look/look_180.png",
+     "deg": "180",
+     "sha256": "ddf5dafa3de9dbe7f15917c5e396770e82ad937fc46cff51abe241699ab2c323"
+    },
+    {
+     "file": "frames/look/look_202.5.png",
+     "deg": "202.5",
+     "sha256": "c7cae6eada90e1c3f49a25df65975ce8444afe2bed2a2dcce8b411ea5df1f132"
+    },
+    {
+     "file": "frames/look/look_225.png",
+     "deg": "225",
+     "sha256": "67c0c3c343ce6688a8c16fff46f2ae6ac069e3773d71649a8ec5daea41019606"
+    },
+    {
+     "file": "frames/look/look_247.5.png",
+     "deg": "247.5",
+     "sha256": "039311245874870eb41586292d895b37d73e3d9ad7e998c839744c77dfdacc30"
+    },
+    {
+     "file": "frames/look/look_270.png",
+     "deg": "270",
+     "sha256": "57289d47b4df71c996f1d83d550338aad54c3004dc647fdfbb0dca109a1ff2c4"
+    },
+    {
+     "file": "frames/look/look_292.5.png",
+     "deg": "292.5",
+     "sha256": "fdd15a1a53e45639384c2afb21358c6baec33b3c5b06eedad935768aca704ad6"
+    },
+    {
+     "file": "frames/look/look_315.png",
+     "deg": "315",
+     "sha256": "216155fd31a5201a1bccbe75146f359c4ec0a338202921c0d3fb9d0521fe5b16"
+    },
+    {
+     "file": "frames/look/look_337.5.png",
+     "deg": "337.5",
+     "sha256": "dde424412c91ae3dbad19328cbb0f166e21ddd87c5e8e74e965eb59f3a140aa3"
+    }
+   ]
+  }
+ }
+}

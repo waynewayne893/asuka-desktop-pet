@@ -1,0 +1,118 @@
+{
+ "schema": "V_T4B_R2_QA_REPORT/1",
+ "generated": "2026-11-28 America/Tijuana",
+ "commit": "4db66b5bca51109a092463c9744057f77168d26e",
+ "parent": "0bd9e6089feff5d9dd2c4ffdcbbdcd10e046fc0d",
+ "branch": "variant/asuka-summer-init",
+ "disclaimer": "script/visual-inspection only; no art PASS, no runtime PASS; nothing pushed",
+ "t4b_untouched": true,
+ "delivery": "variants/asuka-summer/delivery/ASUKA-SUMMER-T4-C/",
+ "running_left": {
+  "selected": "v21",
+  "attempts": [
+   "v13",
+   "v14",
+   "v15",
+   "v16",
+   "v17",
+   "v18",
+   "v19",
+   "v20",
+   "v21",
+   "v22"
+  ],
+  "canvas": [
+   269,
+   724
+  ],
+  "y_origin": 0,
+  "raw_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+  "hashes_and_crops_match": true,
+  "tool": "PASS_AUTOMATED",
+  "normalize_scale": 0.5255,
+  "heights": [
+   196,
+   196,
+   197,
+   184,
+   197,
+   197,
+   198,
+   186
+  ],
+  "contact_bottoms": [
+   202,
+   202,
+   203,
+   190,
+   203,
+   203,
+   204,
+   192
+  ],
+  "airborne_lift_px": [
+   12.5,
+   10.5
+  ],
+  "near_arm_phase_observed": [
+   "BACK",
+   "back\u2192mid",
+   "mid",
+   "FWD",
+   "FWD",
+   "fwd\u2192mid",
+   "mid",
+   "BACK"
+  ],
+  "arm_cycle_vs_required": "substantially_fixed",
+  "one_watch_on_near_left_all_8": true,
+  "far_wrist_red_creases": "not observed; frames 3 and 5 occluded",
+  "not_a_mirror": {
+   "best_iou_vs_flipped_v7": 0.652
+  },
+  "lead_leg_swap": "not_done; near/light leg leads both halves",
+  "leg_pair_iou_0_4_1_5_2_6_3_7": [
+   0.818,
+   0.861,
+   0.748,
+   0.683
+  ],
+  "head_heuristic_px": 69,
+  "idle_head_heuristic_px": 59,
+  "clips_visible": 1
+ },
+ "batch3_inventory_only": {
+  "failed": {
+   "n": 8,
+   "selected": "v2",
+   "canvas": [
+    273,
+    724
+   ]
+  },
+  "waiting": {
+   "n": 6,
+   "selected": "v1",
+   "canvas": [
+    341,
+    724
+   ]
+  },
+  "review": {
+   "n": 6,
+   "selected": "v1",
+   "canvas": [
+    359,
+    724
+   ]
+  },
+  "gaze": {
+   "n": 16,
+   "selected": "a0+a1+b0+b1",
+   "canvases_vary": true
+  },
+  "qa_in_this_pass": false
+ },
+ "verdict": "needs_codex_revision_for_lead_leg_swap",
+ "arm_and_watch": "improved_ready_for_user_to_look"
+}
