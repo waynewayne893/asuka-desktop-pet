@@ -5,9 +5,9 @@
   "name_zh": "明日香·黄裙夏日版",
   "name_en": "Asuka Summer Dress",
   "target_version": "V1.0",
-  "stage": "T3 static master standardization (size decision applied 2026-11-27)",
-  "status": "pending user art approval (size decision approved by user; overall static art approval still pending)",
-  "art_approved_by_user": false,
+  "stage": "T3 static master FROZEN (user art approval 2026-11-27)",
+  "status": "FROZEN",
+  "art_approved_by_user": true,
   "review_date": "2026-11-27",
   "timezone": "America/Tijuana (UTC-8)",
   "rights_status": "third-party character fan art; redistribution rights NOT verified; do not push to a public remote until cleared",
@@ -320,7 +320,7 @@
     "No animation frames (T4), no atlas/pet.json/ZIP (T5).",
     "No official Codex hatch-pet validator run (not available on this Linux box); only the Rei clean-room checker."
   ],
-  "next_gate": "User art approval of the static master itself (size already decided). No full-motion production until approved.",
+  "next_gate": "T4 first-batch core actions: idle (6 frames) and running-right (8 frames). Frames must come from the user's own or authorized production pipeline. This assistant does not generate new artwork of the copyrighted character. After user acceptance of those 14 frames, remaining standard states and 16 gaze frames may proceed.",
   "size_decision": {
     "decision": "Asuka-consistent size: ~196 px visible height, foot anchor (96,202)",
     "approved_by_user": true,
@@ -328,5 +328,12 @@
     "user_message": "t2u: \"1，跟Asuka一致\"",
     "superseded_candidate": "Rei 188 px / (96,195), kept as preview-only qa/_alt_rei188_cell-192x208_PREVIEW_ONLY.png",
     "note": "Approval covers the size choice only; overall static master art acceptance is not recorded as given."
+  },
+  "art_approval": {
+    "approved_by_user": true,
+    "approved_on": "2026-11-27 (America/Tijuana)",
+    "user_message": "t3u: \"4，这个可以，这个表情很自信，很有那个感觉\"",
+    "scope": "Static master art (yellow-dress Asuka chibi, Asuka-consistent size 196 px / foot anchor (96, 202)). Covers the standardized 192x208 cell derived from the user-provided master. Does not approve animation frames (T4 not started).",
+    "size_decision_previously_approved": true
   }
 }
