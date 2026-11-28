@@ -10,6 +10,7 @@ underlying character, likeness, trademarks, or original artwork rights.
 |---|---|---|
 | `delivery/asuka-v2_20261026/asuka-school/spritesheet.webp` | School-uniform sprite sheet | Third-party fan art; no redistribution permission recorded |
 | `delivery/asuka-v2_20261026/asuka-work/spritesheet.webp` | White-plugsuit sprite sheet | Third-party fan art; no redistribution permission recorded |
+| `variants/asuka-summer/` (frames, `package/`, `masters/`, `delivery/`, Release `asuka-summer-v1.0`) | Yellow summer-dress sprite sheet, install package and source frames | Third-party fan art; no redistribution permission recorded. Published as a public Release at the owner's explicit decision (2026-11-28) with the rights risk acknowledged; this is **not** a license or a rights clearance |
 | `references/approved_baselines/asuka_school_mode_baseline_v2.png` | Approved school-mode baseline | Third-party fan art; no redistribution permission recorded |
 | `references/approved_baselines/asuka_white_plugsuit_baseline_v2.png` | Approved work-mode baseline | Third-party fan art; no redistribution permission recorded |
 
