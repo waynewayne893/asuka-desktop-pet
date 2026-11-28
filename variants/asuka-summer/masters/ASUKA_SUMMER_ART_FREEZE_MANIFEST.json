@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "project": "asuka-desktop-pet / variants/asuka-summer",
+  "pet_id_candidate": "asuka-summer",
+  "name_zh": "明日香·黄裙夏日版",
+  "name_en": "Asuka Summer Dress",
+  "target_version": "V1.0",
+  "stage": "T3 static master standardization (first-round candidate)",
+  "status": "pending user art approval",
+  "art_approved_by_user": false,
+  "review_date": "2026-11-27",
+  "timezone": "America/Tijuana (UTC-8)",
+  "rights_status": "third-party character fan art; redistribution rights NOT verified; do not push to a public remote until cleared",
+  "source": {
+    "description": "User-provided yellow-dress Asuka chibi master (visually approved by user as candidate production master per task brief; formal art freeze still pending)",
+    "original_copy_path": "references/asuka-summer-user-master_original.png",
+    "original_provenance": "Chat attachment on the Grok Bot box (filename is an opaque hash); upstream download path/generator unknown; not recorded",
+    "sha256": "7ab5ddfd6075ec6b77cd934748fc9b4f2452599865bcbdf39ee05659fd1c2998",
+    "bytes": 1255524,
+    "format": "PNG",
+    "size": [
+      1086,
+      1448
+    ],
+    "mode": "RGBA",
+    "metadata_info_keys": [],
+    "icc_profile": false,
+    "exif": false,
+    "original_modified": false
+  },
+  "alpha_findings": {
+    "has_real_alpha_channel": true,
+    "mode": "RGBA (not an opaque image; no background removal was needed or performed)",
+    "alpha_provenance": "UNVERIFIED. The file has a real alpha channel, but whether it is native generator alpha or an upstream matte/cutout cannot be determined from the file. Interior alpha is mostly 253 (not 255) and RGB under alpha=0 is scrubbed, which is typical of a post-processed matte. Do NOT describe it as native-alpha generation.",
+    "pixels_total": 1572528,
+    "alpha_0": 965960,
+    "alpha_1_to_7": 40309,
+    "alpha_8_to_127": 9657,
+    "alpha_128_to_254": 555532,
+    "alpha_255": 1070,
+    "dominant_alpha_values": {
+      "1": 25463,
+      "252": 28556,
+      "253": 401581,
+      "254": 86470,
+      "255": 1070
+    },
+    "interior_body_alpha": "~253/255 (≈99.2%); not fully opaque. Option (not applied): snap alpha>=250 to 255.",
+    "hidden_rgb_under_alpha0_px": 0,
+    "alpha_nonzero_bbox": [
+      17,
+      21,
+      1054,
+      1436
+    ],
+    "alpha128_bbox": [
+      150,
+      33,
+      944,
+      1433
+    ],
+    "alpha128_visible_height_px": 1400,
+    "detached_components_alpha>=128": "3 in the 1086x1448 source (main body + 2 isolated single pixels); the 192x208 cell has exactly 1 solid component",
+    "edge_fringe": "No systematic light/white halo: of 26,321 semi-transparent pixels within 3 px of solid, only 173 are near-white (min channel>225). Low-alpha (1–7) pixels (40,309) carry hair-orange RGB and are cleared in the derived master.",
+    "verdict": "Usable as RGBA input; derived master = alpha<8 cleared, nothing else changed."
+  },
+  "derived_master": {
+    "path": "masters/asuka-summer-derived-rgba_master.png",
+    "sha256": "a6804880179d51545d8a3ffaf57253219385ddab46c217c7f728321acd418ec7",
+    "label": "RGBA derived master of the user-provided image (original already had alpha). NOT a cutout of an opaque image and NOT a re-draw.",
+    "operation": "alpha<8 → (0,0,0,0) (40,309 px); all other pixels byte-identical to the original",
+    "verified_identical_outside_cleared_px": true
+  },
+  "native_cell": {
+    "path": "masters/asuka-summer-cell-192x208.png",
+    "sha256": "c3f35536bcb6eeb5b1f6186a532d40f532d633b1414113d98e90bf5955b399ee",
+    "size": [
+      192,
+      208
+    ],
+    "mode": "RGBA",
+    "params": {
+      "source_alpha128_bbox": [
+        150,
+        33,
+        944,
+        1433
+      ],
+      "source_foot_axis_x": 541.0,
+      "scale": 0.13428571428571429,
+      "target_visible_height_px": 188,
+      "foot_anchor_xy": [
+        96,
+        195
+      ],
+      "filter": "Pillow RGBA Lanczos (premultiplied), uniform float source box, alpha<8 cleared",
+      "output_alpha128_bbox": [
+        43,
+        7,
+        150,
+        195
+      ],
+      "output_nonzero_alpha_bbox": [
+        43,
+        6,
+        151,
+        196
+      ]
+    },
+    "checks": {
+      "solid_components_alpha>=128": 1,
+      "hidden_rgb_px": 0,
+      "border_non_transparent_px": 0,
+      "alpha_bbox": [
+        43,
+        6,
+        151,
+        196
+      ],
+      "margins": {
+        "left": 43,
+        "top": 6,
+        "right": 41,
+        "bottom": 12
+      },
+      "rei_atlas_tools.analyze_cell_errors": [],
+      "checker_source": "rei-desktop-pet fix/p4d-package-integrity@58e9fe1 06_共用工具/rei_atlas_tools.py (analyze_cell)"
+    }
+  },
+  "size_comparison": {
+    "summer_candidate": {
+      "visible_height": 188,
+      "bottom_y": 195,
+      "foot_anchor": [
+        96,
+        195
+      ],
+      "visible_width": 107
+    },
+    "rei_school_frozen_protocol": {
+      "visible_height_median": 188,
+      "bottom_median": 195,
+      "source": "measured from rei fix/p4d-package-integrity rei-school spritesheet.webp, standard rows"
+    },
+    "asuka_school_delivery": {
+      "idle_R0C0_height": 198,
+      "idle_R0C0_bottom_y": 203,
+      "std_cells_height_median": 193,
+      "std_cells_bottom_median": 201,
+      "width_median": 112
+    },
+    "asuka_work_delivery": {
+      "idle_R0C0_height": 194,
+      "idle_R0C0_bottom_y": 201,
+      "std_cells_height_median": 193,
+      "std_cells_bottom_median": 201,
+      "width_median": 116
+    },
+    "finding": "Existing Asuka renders ~193–198 px tall with feet at y≈201–203; the Rei 188/(96,195) candidate would make Summer ~5% smaller and stand ~6–8 px higher in the cell than the existing Asuka pets. A preview-only alternative (196 px / bottom y=202) is in qa/. DECISION NEEDED from user.",
+    "alt_preview_only": {
+      "source_alpha128_bbox": [
+        150,
+        33,
+        944,
+        1433
+      ],
+      "source_foot_axis_x": 541.0,
+      "scale": 0.14,
+      "target_visible_height_px": 196,
+      "foot_anchor_xy": [
+        96,
+        202
+      ],
+      "filter": "Pillow RGBA Lanczos (premultiplied), uniform float source box, alpha<8 cleared",
+      "output_alpha128_bbox": [
+        41,
+        6,
+        152,
+        202
+      ],
+      "output_nonzero_alpha_bbox": [
+        41,
+        5,
+        153,
+        203
+      ]
+    }
+  },
+  "proportion_observation": "Visual only (not measured): relative to the existing Asuka baselines, this master has longer legs / smaller head share and a much longer, more voluminous hair mass; hair covers the hip line. At 188 px the choker, shoulder bows and watch are only ~2–4 px. User should judge consistency with the \"~3.5 head, exquisite chibi\" spec.",
+  "environment": {
+    "python": "3.13.5",
+    "pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  "tool": {
+    "path": "tools/build_static_master.py",
+    "sha256": "e4f5d779e7e5b58a8c3b24cbbcac535b2769795edfef87c6eeddb31107070877"
+  },
+  "files": {
+    "masters/asuka-summer-cell-192x208.png": {
+      "sha256": "c3f35536bcb6eeb5b1f6186a532d40f532d633b1414113d98e90bf5955b399ee",
+      "bytes": 33604,
+      "size": [
+        192,
+        208
+      ],
+      "mode": "RGBA"
+    },
+    "masters/asuka-summer-derived-rgba_master.png": {
+      "sha256": "a6804880179d51545d8a3ffaf57253219385ddab46c217c7f728321acd418ec7",
+      "bytes": 955282,
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA"
+    },
+    "qa/_alt_asuka_matched_cell-192x208_PREVIEW_ONLY.png": {
+      "sha256": "57d25f5f290c5e9ebb80ad88671055a23dd7158d0f76525c9ccc17501df53b71",
+      "bytes": 36001,
+      "size": [
+        192,
+        208
+      ],
+      "mode": "RGBA"
+    },
+    "qa/compare_vs_asuka_4x_nearest_dark.png": {
+      "sha256": "1692e6a1075cf6cf6de267aa48746de37e7e49aed086dbed7b549914f37f6171",
+      "bytes": 205134,
+      "size": [
+        3112,
+        888
+      ],
+      "mode": "RGB"
+    },
+    "qa/compare_vs_asuka_4x_nearest_light.png": {
+      "sha256": "57ebc43e30de04a6afd70acf66b464fd54fbd3681ffcfa250e2683aa3f067852",
+      "bytes": 206798,
+      "size": [
+        3112,
+        888
+      ],
+      "mode": "RGB"
+    },
+    "qa/compare_vs_asuka_native_dark.png": {
+      "sha256": "0b7400ad5e1b99e51e96cf0b667478ad37c876bfa807de74caedcbf8bbdb27b3",
+      "bytes": 126859,
+      "size": [
+        808,
+        264
+      ],
+      "mode": "RGB"
+    },
+    "qa/compare_vs_asuka_native_light.png": {
+      "sha256": "1ba706e5a5fba708b8fa567fde07189baa811426f6a12165b103f545612ae366",
+      "bytes": 129052,
+      "size": [
+        808,
+        264
+      ],
+      "mode": "RGB"
+    },
+    "qa/fit_params.json": {
+      "sha256": "1165b941bc0473179583d83e0143934a4d63073c64aa2bd44bb5bba6bd8795a8",
+      "bytes": 1014
+    },
+    "qa/summer_4x_nearest_dark.png": {
+      "sha256": "0acbdbab35ae6903db23b274aa9f93f90042a4a0a2c8681062c484973aaa387e",
+      "bytes": 46647,
+      "size": [
+        768,
+        832
+      ],
+      "mode": "RGB"
+    },
+    "qa/summer_4x_nearest_light.png": {
+      "sha256": "633adb943ce25fbb58dd8c1c3acf3111885801ab641da88a91bcfb73c4449dd2",
+      "bytes": 47008,
+      "size": [
+        768,
+        832
+      ],
+      "mode": "RGB"
+    },
+    "qa/summer_native_192x208_dark.png": {
+      "sha256": "df84725eb24275b8048e2eb3bbccbc828871b95f4fbf216b849a89b7e9c1acbc",
+      "bytes": 27197,
+      "size": [
+        192,
+        208
+      ],
+      "mode": "RGB"
+    },
+    "qa/summer_native_192x208_light.png": {
+      "sha256": "4c131353ecd01f55f4541eed5611ace24d3bdb994eb20be63c895136a3a9cc24",
+      "bytes": 27904,
+      "size": [
+        192,
+        208
+      ],
+      "mode": "RGB"
+    },
+    "references/asuka-summer-user-master_original.png": {
+      "sha256": "7ab5ddfd6075ec6b77cd934748fc9b4f2452599865bcbdf39ee05659fd1c2998",
+      "bytes": 1255524,
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA"
+    },
+    "tools/build_static_master.py": {
+      "sha256": "e4f5d779e7e5b58a8c3b24cbbcac535b2769795edfef87c6eeddb31107070877",
+      "bytes": 6625
+    }
+  },
+  "not_done": [
+    "No new artwork was generated or redrawn.",
+    "No animation frames (T4), no atlas/pet.json/ZIP (T5).",
+    "No official Codex hatch-pet validator run (not available on this Linux box); only the Rei clean-room checker."
+  ],
+  "next_gate": "User art approval of the static master and of the 188px vs Asuka-matched size decision. No full-motion production until approved."
+}
