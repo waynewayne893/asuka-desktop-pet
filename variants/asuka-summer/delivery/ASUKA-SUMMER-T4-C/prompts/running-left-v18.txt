@@ -1,0 +1,17 @@
+Revise running-left only (waving, jumping, running are fine; keep their files untouched). Keep v9 as the base look (left-facing profile, scale, hair/skirt streaming to screen-right) but fix the arm cycle and the far wrist.
+
+1) Arm cycle: the watch (near, anatomical LEFT) arm must swing as a continuous, evenly paced pendulum over the 8 frames, not stay back for 6 frames. Required near-arm positions by frame (1-based): 1 BACK (contact), 2 back->mid, 3 mid (passing, hand at waist), 4 FORWARD ~70%, 5 FORWARD (contact, fist at chest), 6 forward->mid, 7 mid (passing, hand at waist), 8 BACK ~70%. The far (right) arm is always the exact opposite phase of the near arm. In the current v9 the watch arm is BACK in frames 1,2,3,6,7,8 and FORWARD only in frames 4,5 (abrupt flips 3->4 and 5->6); frames 2/6 and 3/7 currently share the same arm assignment and must not. Adjacent frames should differ by a small step only.
+2) Consistent arm drawing: elbow ~90 degrees on both arms in every frame, loosely fisted hands, no fist-at-belly pose in frames 2 and 6, and the far arm always the same slightly darker shade (not pale in one frame and dark in the others).
+3) Far/right wrist: plain skin only. No red crease, tint, shadow band or cuff line on the right wrist in any frame (currently faint red creases at frames 1, 4 and 6, 1-based). Exactly one red watch (near wrist) per frame.
+4) Keep the lead-leg change clear: frames 1-4 left leg leads, 5-8 right leg leads, with the far leg visibly darker/overlapped so the swap reads at 192x208.
+
+Keep all previous rules (transparent background, no props/text, same head size as master, one shared canvas and y origin, contact soles on the same ground line, keep every raw version and log every attempt). Commit as new versions (v13+), update FRAME_SOURCES.json and GENERATION_LOG.md, push to variant/asuka-summer-init and report the commit SHA.
+
+
+Retry note: Use the third attachment as the precise edit target. It has the desired arm rhythm, one watched left arm moving progressively forward in 4–6 and then to the waist in 7. Preserve that exact animation timing, each pose, head scale, and foot placement. The darker far arm is unadorned: draw continuous warm skin from elbow into knuckles, paying special attention to the small part visible beside the skirt in pose 6. The lighter near arm alone carries the single watch already in the reference. Add clean breathing room horizontally in the gaps and at the ends by placing all eight pose silhouettes a little smaller at the same uniform scale within the canvas. Keep real transparent alpha all the way through the gutters.
+
+--- References (in attachment order) ---
+masters/asuka-summer-cell-192x208.png
+references/asuka-summer-user-master_original.png
+raw/running-left-v16.png
+ImageGen transparent_background=true
