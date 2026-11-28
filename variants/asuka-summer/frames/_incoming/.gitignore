@@ -1,0 +1,8 @@
+# Raw, unnormalized drops. Keep this folder's structure in git; do not commit large or unverified artwork.
+*
+!.gitignore
+!README.md
+!idle/
+!running-right/
+!idle/.gitkeep
+!running-right/.gitkeep

@@ -2,7 +2,7 @@
 
 - 更新：2026-11-27（America/Tijuana，UTC-8）｜候选 Pet ID：`asuka-summer`｜平台：Codex Desktop Pets｜形态：单形态，全状态保持黄色连衣裙
 - 计划位置：Asuka 仓库 `variants/asuka-summer/`（本地分支 `variant/asuka-summer-init`，**未 push**）
-- 总状态：**首轮（T1 审计、T2 复用初始化、T3 静态母版标准化）已产出，等待主控与用户验收；T4–T6 未开始。**
+- 总状态：**T3 静态母版已冻结。T4 首批（idle 6 + running-right 8）接收与验收框架已就绪，等待用户交付 14 帧；其余状态与 T5–T6 未开始。**
 
 ## 1. 阶段状态
 
@@ -11,7 +11,7 @@
 | T1 公开展示与安全审计 | **已完成（只读）** | `docs/PUBLIC_SHOWCASE_REPORT.md`；PR #1/#2 均 OPEN、clean、无冲突；未合并、未改任何设置 |
 | T2 工程复用初始化 | **已完成（文档）** | `docs/ASUKA_SUMMER_REUSE_MATRIX.md`；Rei v2 协议已实测核验（88 格 = 57+16+1+14） |
 | T3 静态母版标准化 | **静态母版已冻结（FROZEN）**：用户于 2026-11-27 批准尺寸（与 Asuka 一致：约 196 px / 脚底 (96,202)）及整体美术（评语：表情很自信，很有那个感觉） | `masters/ASUKA_SUMMER_ART_FREEZE_MANIFEST.json`；原图 SHA-256 `7ab5ddfd…2998`；192×208 单格；明暗背景原生尺寸与 4× 预览见 `qa/` |
-| T4 动画资产生产 | **未开始；静态母版已冻结，可进入首批核心动作（idle 6 + running-right 8）**。动作帧须来自用户自有/已授权管线，本助手不生成新的角色美术 | 见 §3 |
+| T4 动画资产生产 | **首批接收框架已就绪，等待 14 帧**（idle 6 + running-right 8）。目录、命名规范、QA 脚本与预览入口已就位；尚未收到动作帧。帧须来自用户自有/已授权管线，本助手不生成新的角色美术 | `docs/T4_BATCH1_INTAKE.md` · `tools/t4_batch1_qa.py` · `qa/T4_BATCH1_QA_TEMPLATE.md` |
 | T5 最终装配与运行验收 | **未开始** | 无 spritesheet.webp / pet.json / ZIP / SHA256SUMS；无任何实机测试，**不得标 PASS** |
 | T6 GitHub 持久化与归档 | **未开始**（仅建立了目录骨架并本地提交） | 未 push；未做独立下载恢复测试；未提出任何本地清理 |
 
