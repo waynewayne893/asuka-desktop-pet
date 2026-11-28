@@ -1,5 +1,7 @@
 # ASUKA-SUMMER-T4-A 动作生成记录
 
+向右跑动作的新版条带与逐帧说明见 [摆臂修订](running-right-arm-revision/REVISION.md)。
+
 ## 冻结输入
 
 - Asuka 工作分支 `variant/asuka-summer-init`，提交 [`18ac38db01c9c05d20c2b933d7a5511400d93b95`](https://github.com/waynewayne893/asuka-desktop-pet/commit/18ac38db01c9c05d20c2b933d7a5511400d93b95)。
