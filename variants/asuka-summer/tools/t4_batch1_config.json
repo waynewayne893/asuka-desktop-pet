@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "pet_id": "asuka-summer",
+  "batch": "T4-batch1",
+  "states": {
+    "idle": { "count": 6, "prefix": "idle", "durations_ms": [280, 110, 110, 140, 140, 320] },
+    "running-right": { "count": 8, "prefix": "running-right", "durations_ms": [120, 120, 120, 120, 120, 120, 120, 220] }
+  },
+  "cell": [192, 208],
+  "visible_height_px": 196,
+  "foot_anchor_xy": [96, 202],
+  "alpha_clear_below": 8,
+  "alpha_visible": 128,
+  "master_cell": "masters/asuka-summer-cell-192x208.png",
+  "colors": {
+    "hair_orange": {
+      "h_range": [0.02, 0.12], "s_min": 0.35, "v_min": 0.35,
+      "y_range": [0, 120], "x_range": [0, 191],
+      "master_mean_rgb": [190, 96, 56], "min_pixels": 2500, "warn_delta": 18, "hard_delta": 40
+    },
+    "dress_yellow": {
+      "h_range": [0.10, 0.20], "s_min": 0.25, "v_min": 0.60,
+      "y_range": [70, 155], "x_range": [0, 191],
+      "master_mean_rgb": [239, 217, 147], "min_pixels": 800, "warn_delta": 18, "hard_delta": 40
+    },
+    "hair_ornaments_red": {
+      "h_range_wrap": [0.04, 0.95], "s_min": 0.45, "v_min": 0.40,
+      "y_range": [0, 55], "x_range": [0, 191],
+      "master_mean_rgb": [159, 47, 36], "min_pixels": 80, "warn_delta": 25, "hard_delta": 50
+    },
+    "shoes_red": {
+      "h_range_wrap": [0.04, 0.95], "s_min": 0.45, "v_min": 0.35,
+      "y_range": [175, 207], "x_range": [0, 191],
+      "master_mean_rgb": [180, 37, 42], "min_pixels": 80, "warn_delta": 22, "hard_delta": 45
+    },
+    "choker_blueviolet": {
+      "h_range": [0.55, 0.80], "s_min": 0.15, "v_min": 0.35,
+      "y_range": [62, 78], "x_range": [88, 112],
+      "master_mean_rgb": [126, 119, 167], "min_pixels": 3, "warn_delta": 35, "hard_delta": 60
+    },
+    "watch_red": {
+      "h_range_wrap": [0.06, 0.95], "s_min": 0.40, "v_min": 0.35,
+      "y_range": [108, 136], "x_range": [114, 146],
+      "master_mean_rgb": [173, 78, 54], "min_pixels": 4, "warn_delta": 35, "hard_delta": 60
+    }
+  },
+  "tolerances": {
+    "idle": {
+      "height_warn_px": 2, "height_hard_px": 4,
+      "foot_x_warn_px": 2, "foot_x_hard_px": 4,
+      "foot_y_warn_px": 1, "foot_y_hard_px": 3,
+      "vs_master_height_warn_px": 3, "vs_master_height_hard_px": 6
+    },
+    "running-right": {
+      "height_warn_px": 3, "height_hard_px": 6,
+      "foot_x_warn_px": 6, "foot_x_hard_px": 12,
+      "foot_y_warn_px": 3, "foot_y_hard_px": 6,
+      "vs_master_height_warn_px": 4, "vs_master_height_hard_px": 8
+    },
+    "near_white_halo_warn": 400,
+    "near_white_halo_hard": 2000
+  },
+  "hard_fail_on_multi_component": false,
+  "notes": "solid_components!=1 is a warning by default: existing Asuka sheets fail Rei's 1-component rule on long hair wisps. Border overflow and hidden RGB remain hard failures."
+}

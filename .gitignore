@@ -23,3 +23,6 @@ desktop.ini
 __pycache__/
 .venv/
 node_modules/
+
+# Asuka Summer T4: local self-test output only (never commit). Raw incoming drops are ignored by frames/_incoming/.gitignore.
+/variants/asuka-summer/qa/_selftest/

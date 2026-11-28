@@ -1,0 +1,58 @@
+{
+  "primary": {
+    "source_alpha128_bbox": [
+      150,
+      33,
+      944,
+      1433
+    ],
+    "source_foot_axis_x": 541.0,
+    "scale": 0.14,
+    "target_visible_height_px": 196,
+    "foot_anchor_xy": [
+      96,
+      202
+    ],
+    "filter": "Pillow RGBA Lanczos (premultiplied), uniform float source box, alpha<8 cleared",
+    "output_alpha128_bbox": [
+      41,
+      6,
+      152,
+      202
+    ],
+    "output_nonzero_alpha_bbox": [
+      41,
+      5,
+      153,
+      203
+    ]
+  },
+  "alt_preview_only": {
+    "source_alpha128_bbox": [
+      150,
+      33,
+      944,
+      1433
+    ],
+    "source_foot_axis_x": 541.0,
+    "scale": 0.13428571428571429,
+    "target_visible_height_px": 188,
+    "foot_anchor_xy": [
+      96,
+      195
+    ],
+    "filter": "Pillow RGBA Lanczos (premultiplied), uniform float source box, alpha<8 cleared",
+    "output_alpha128_bbox": [
+      43,
+      7,
+      150,
+      195
+    ],
+    "output_nonzero_alpha_bbox": [
+      43,
+      6,
+      151,
+      196
+    ]
+  }
+}

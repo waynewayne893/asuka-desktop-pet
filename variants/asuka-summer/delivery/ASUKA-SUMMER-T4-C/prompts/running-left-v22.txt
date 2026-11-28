@@ -1,0 +1,17 @@
+Revise running-left only (waving, jumping, running are fine; keep their files untouched). Keep v9 as the base look (left-facing profile, scale, hair/skirt streaming to screen-right) but fix the arm cycle and the far wrist.
+
+1) Arm cycle: the watch (near, anatomical LEFT) arm must swing as a continuous, evenly paced pendulum over the 8 frames, not stay back for 6 frames. Required near-arm positions by frame (1-based): 1 BACK (contact), 2 back->mid, 3 mid (passing, hand at waist), 4 FORWARD ~70%, 5 FORWARD (contact, fist at chest), 6 forward->mid, 7 mid (passing, hand at waist), 8 BACK ~70%. The far (right) arm is always the exact opposite phase of the near arm. In the current v9 the watch arm is BACK in frames 1,2,3,6,7,8 and FORWARD only in frames 4,5 (abrupt flips 3->4 and 5->6); frames 2/6 and 3/7 currently share the same arm assignment and must not. Adjacent frames should differ by a small step only.
+2) Consistent arm drawing: elbow ~90 degrees on both arms in every frame, loosely fisted hands, no fist-at-belly pose in frames 2 and 6, and the far arm always the same slightly darker shade (not pale in one frame and dark in the others).
+3) Far/right wrist: plain skin only. No red crease, tint, shadow band or cuff line on the right wrist in any frame (currently faint red creases at frames 1, 4 and 6, 1-based). Exactly one red watch (near wrist) per frame.
+4) Keep the lead-leg change clear: frames 1-4 left leg leads, 5-8 right leg leads, with the far leg visibly darker/overlapped so the swap reads at 192x208.
+
+Keep all previous rules (transparent background, no props/text, same head size as master, one shared canvas and y origin, contact soles on the same ground line, keep every raw version and log every attempt). Commit as new versions (v13+), update FRAME_SOURCES.json and GENERATION_LOG.md, push to variant/asuka-summer-init and report the commit SHA.
+
+
+Retry note: The third attachment has a clean arm/wrist cycle and good gutters. Keep its eight upper-body poses almost pixel-for-pixel in the same order. The main retake is below the hems in the second half. In slot 5 the DARKER far right thigh must visibly come from behind its near partner and reach forward to screen LEFT for contact. The LIGHTER near left calf folds behind to screen RIGHT. In slot 6 keep the darker right sole grounded under her hip, light left shin tucked up behind. In slot 7 the darker right leg extends screen-right in toe-off while the light left knee passes it. In slot 8 extend the LIGHTER near left leg ahead for the next contact with both soles visibly off the ground. Keep limbs distinct and keep slot 1 contact as the clear reverse of slot 5. Preserve the uninterrupted brown skin of the far wrist and the existing small watch on the single near wrist. Keep the neutral stylized smaller frozen head, the wardrobe and gaze unchanged, and show a sliver of both red hair clips as the angle allows. Keep the eight generous margins, separated alpha silhouettes, and one contact ground line.
+
+--- References (in attachment order) ---
+masters/asuka-summer-cell-192x208.png
+references/asuka-summer-user-master_original.png
+raw/running-left-v21.png
+ImageGen transparent_background=true

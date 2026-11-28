@@ -1,0 +1,197 @@
+{
+  "strip_size": [
+    4480,
+    544
+  ],
+  "strip_sha256": "147f9b282a3601b9bbc18897988df60e6903c312ece234b12f642a601b2a5ade",
+  "cell_size": [
+    560,
+    544
+  ],
+  "frames": [
+    {
+      "frame": "running-right_00.png",
+      "artwork_source": "forward-four.png",
+      "artwork_source_sha256": "2de868316905b5876fd53e41ba266b7a7381bed2f4bb401d986fe1facc6853c2",
+      "source_position_1_based": 1,
+      "phase": "right contact",
+      "anatomical_left_watch_position": "forward",
+      "source_crop_x": [
+        0,
+        546
+      ],
+      "source_registration_xy": [
+        304,
+        643
+      ],
+      "uniform_scale": 0.79,
+      "alpha_bounds": [
+        92,
+        26,
+        424,
+        519
+      ]
+    },
+    {
+      "frame": "running-right_01.png",
+      "artwork_source": "forward-four.png",
+      "artwork_source_sha256": "2de868316905b5876fd53e41ba266b7a7381bed2f4bb401d986fe1facc6853c2",
+      "source_position_1_based": 2,
+      "phase": "right absorption",
+      "anatomical_left_watch_position": "forward",
+      "source_crop_x": [
+        546,
+        1052
+      ],
+      "source_registration_xy": [
+        855,
+        643
+      ],
+      "uniform_scale": 0.79,
+      "alpha_bounds": [
+        92,
+        40,
+        375,
+        518
+      ]
+    },
+    {
+      "frame": "running-right_02.png",
+      "artwork_source": "reverse-four-elbow.png",
+      "artwork_source_sha256": "b2c4b77d3aa94b6c2453869c68060131d89fa283f8b55fc25f4f224f6752c347",
+      "source_position_1_based": 1,
+      "phase": "right push-off",
+      "anatomical_left_watch_position": "rear",
+      "source_crop_x": [
+        0,
+        487
+      ],
+      "source_registration_xy": [
+        292,
+        678
+      ],
+      "uniform_scale": 0.766,
+      "alpha_bounds": [
+        123,
+        22,
+        406,
+        525
+      ]
+    },
+    {
+      "frame": "running-right_03.png",
+      "artwork_source": "reverse-four-elbow.png",
+      "artwork_source_sha256": "b2c4b77d3aa94b6c2453869c68060131d89fa283f8b55fc25f4f224f6752c347",
+      "source_position_1_based": 2,
+      "phase": "flight into left contact",
+      "anatomical_left_watch_position": "rear",
+      "source_crop_x": [
+        487,
+        1102
+      ],
+      "source_registration_xy": [
+        834,
+        678
+      ],
+      "uniform_scale": 0.766,
+      "alpha_bounds": [
+        47,
+        23,
+        468,
+        479
+      ]
+    },
+    {
+      "frame": "running-right_04.png",
+      "artwork_source": "reverse-four-elbow.png",
+      "artwork_source_sha256": "b2c4b77d3aa94b6c2453869c68060131d89fa283f8b55fc25f4f224f6752c347",
+      "source_position_1_based": 3,
+      "phase": "left contact",
+      "anatomical_left_watch_position": "rear",
+      "source_crop_x": [
+        1102,
+        1626
+      ],
+      "source_registration_xy": [
+        1348,
+        678
+      ],
+      "uniform_scale": 0.766,
+      "alpha_bounds": [
+        118,
+        27,
+        454,
+        516
+      ]
+    },
+    {
+      "frame": "running-right_05.png",
+      "artwork_source": "reverse-four-elbow.png",
+      "artwork_source_sha256": "b2c4b77d3aa94b6c2453869c68060131d89fa283f8b55fc25f4f224f6752c347",
+      "source_position_1_based": 4,
+      "phase": "left absorption",
+      "anatomical_left_watch_position": "rear",
+      "source_crop_x": [
+        1626,
+        2172
+      ],
+      "source_registration_xy": [
+        1892,
+        678
+      ],
+      "uniform_scale": 0.766,
+      "alpha_bounds": [
+        124,
+        37,
+        421,
+        520
+      ]
+    },
+    {
+      "frame": "running-right_06.png",
+      "artwork_source": "forward-four.png",
+      "artwork_source_sha256": "2de868316905b5876fd53e41ba266b7a7381bed2f4bb401d986fe1facc6853c2",
+      "source_position_1_based": 3,
+      "phase": "left push-off",
+      "anatomical_left_watch_position": "forward",
+      "source_crop_x": [
+        1052,
+        1552
+      ],
+      "source_registration_xy": [
+        1351,
+        643
+      ],
+      "uniform_scale": 0.79,
+      "alpha_bounds": [
+        113,
+        28,
+        391,
+        521
+      ]
+    },
+    {
+      "frame": "running-right_07.png",
+      "artwork_source": "forward-four.png",
+      "artwork_source_sha256": "2de868316905b5876fd53e41ba266b7a7381bed2f4bb401d986fe1facc6853c2",
+      "source_position_1_based": 4,
+      "phase": "flight into right contact",
+      "anatomical_left_watch_position": "forward",
+      "source_crop_x": [
+        1552,
+        2164
+      ],
+      "source_registration_xy": [
+        1900,
+        643
+      ],
+      "uniform_scale": 0.79,
+      "alpha_bounds": [
+        61,
+        28,
+        460,
+        470
+      ]
+    }
+  ]
+}

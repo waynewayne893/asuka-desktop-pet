@@ -1,0 +1,1904 @@
+{
+  "base_commit": "0bd9e6089feff5d9dd2c4ffdcbbdcd10e046fc0d",
+  "rei_protocol_commit": "58e9fe1aff810dd4e64b4605f4f29b32c6b24b14",
+  "native_preview_cell": [
+    192,
+    208
+  ],
+  "target_visible_height": 196,
+  "target_foot_anchor_xy": [
+    96,
+    202
+  ],
+  "raw_frame_policy": "Source-resolution RGBA crops; all y origins are zero. No resize, recolor, retouch or matte applied to the source crops. Preview normalization uses the repository intake recipes.",
+  "states": {
+    "failed": {
+      "frames": [
+        {
+          "file": "frames/failed/failed_00.png",
+          "source_file": "raw/failed-v2.png",
+          "source_png_sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+          "frame_sha256": "6d05539ee6d33f3eee48440fa87aacfaca44996b3b187451881c1bc54bfe2d2b",
+          "source_index": 0,
+          "crop_box_xyxy": [
+            27,
+            0,
+            300,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            32,
+            68,
+            294,
+            639
+          ],
+          "requested_label": "00",
+          "prompt_file": "prompts/failed-v2.txt",
+          "source_border_alpha_peak": 3,
+          "appearance_check": "正视，左腕（画面右）一块红表，右手搭髋且裸腕。",
+          "normalized_preview_solid_bbox": [
+            51,
+            6,
+            141,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/failed/failed_01.png",
+          "source_file": "raw/failed-v2.png",
+          "source_png_sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+          "frame_sha256": "d8ee8c396cbf6fa1fa567668b16a89127bbea6da5db00e0bde1837866a55fd78",
+          "source_index": 1,
+          "crop_box_xyxy": [
+            298,
+            0,
+            571,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            310,
+            69,
+            559,
+            639
+          ],
+          "requested_label": "01",
+          "prompt_file": "prompts/failed-v2.txt",
+          "source_border_alpha_peak": 4,
+          "appearance_check": "正视，左腕（画面右）一块红表，右手搭髋且裸腕。",
+          "normalized_preview_solid_bbox": [
+            55,
+            6,
+            140,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/failed/failed_02.png",
+          "source_file": "raw/failed-v2.png",
+          "source_png_sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+          "frame_sha256": "96e530a1f444827d58bbd5c43bf479e0650ad1c8c094151e62370fb0a3c8a3f6",
+          "source_index": 2,
+          "crop_box_xyxy": [
+            565,
+            0,
+            838,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            580,
+            70,
+            823,
+            640
+          ],
+          "requested_label": "02",
+          "prompt_file": "prompts/failed-v2.txt",
+          "source_border_alpha_peak": 2,
+          "appearance_check": "正视，左腕（画面右）一块红表，右手搭髋且裸腕。",
+          "normalized_preview_solid_bbox": [
+            56,
+            7,
+            139,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/failed/failed_03.png",
+          "source_file": "raw/failed-v2.png",
+          "source_png_sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+          "frame_sha256": "35e53692f2ef6952935615d99ac6e58ffba621c6a806ba9a72d3d8c7d558f652",
+          "source_index": 3,
+          "crop_box_xyxy": [
+            829,
+            0,
+            1102,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            843,
+            70,
+            1086,
+            640
+          ],
+          "requested_label": "03",
+          "prompt_file": "prompts/failed-v2.txt",
+          "source_border_alpha_peak": 3,
+          "appearance_check": "正视，左腕（画面右）一块红表，右手搭髋且裸腕。",
+          "normalized_preview_solid_bbox": [
+            55,
+            7,
+            139,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/failed/failed_04.png",
+          "source_file": "raw/failed-v2.png",
+          "source_png_sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+          "frame_sha256": "eff7878baf90d3dc7cba9f2fa71f06d498fdf337582f470aa5a0524c2573fe9c",
+          "source_index": 4,
+          "crop_box_xyxy": [
+            1092,
+            0,
+            1365,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1107,
+            68,
+            1350,
+            640
+          ],
+          "requested_label": "04",
+          "prompt_file": "prompts/failed-v2.txt",
+          "source_border_alpha_peak": 4,
+          "appearance_check": "正视，左腕（画面右）一块红表，右手搭髋且裸腕。",
+          "normalized_preview_solid_bbox": [
+            55,
+            6,
+            139,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/failed/failed_05.png",
+          "source_file": "raw/failed-v2.png",
+          "source_png_sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+          "frame_sha256": "90f0192d00d766f81d822bf3119f2d5eb50c815c76109fa3a50439a1c1dcbcbb",
+          "source_index": 5,
+          "crop_box_xyxy": [
+            1357,
+            0,
+            1630,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1371,
+            68,
+            1615,
+            640
+          ],
+          "requested_label": "05",
+          "prompt_file": "prompts/failed-v2.txt",
+          "source_border_alpha_peak": 2,
+          "appearance_check": "正视，左腕（画面右）一块红表，右手搭髋且裸腕。",
+          "normalized_preview_solid_bbox": [
+            55,
+            6,
+            139,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/failed/failed_06.png",
+          "source_file": "raw/failed-v2.png",
+          "source_png_sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+          "frame_sha256": "3b01ed4417f2d8c1b2c312e9105f6e8a7ae0ebdd03dd7aa8099c29186a1ee825",
+          "source_index": 6,
+          "crop_box_xyxy": [
+            1621,
+            0,
+            1894,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1636,
+            69,
+            1879,
+            640
+          ],
+          "requested_label": "06",
+          "prompt_file": "prompts/failed-v2.txt",
+          "source_border_alpha_peak": 4,
+          "appearance_check": "正视，左腕（画面右）一块红表，右手搭髋且裸腕。",
+          "normalized_preview_solid_bbox": [
+            55,
+            6,
+            138,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/failed/failed_07.png",
+          "source_file": "raw/failed-v2.png",
+          "source_png_sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+          "frame_sha256": "4d034df2e7804b9027b5d9846f6a0130ab4bdc4e9337c8bba25e60ace6a84fde",
+          "source_index": 7,
+          "crop_box_xyxy": [
+            1887,
+            0,
+            2160,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1900,
+            68,
+            2146,
+            640
+          ],
+          "requested_label": "07",
+          "prompt_file": "prompts/failed-v2.txt",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "正视，左腕（画面右）一块红表，右手搭髋且裸腕。",
+          "normalized_preview_solid_bbox": [
+            54,
+            6,
+            138,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        }
+      ],
+      "normalization_for_preview_only": {
+        "recipe": "planted",
+        "scale": 0.3432574430823117,
+        "vertical_ref_src_row": 640.0,
+        "frames": [
+          {
+            "index": 0,
+            "src_bbox_a128": [
+              5,
+              68,
+              267,
+              639
+            ],
+            "src_foot_x": 135.0,
+            "alpha_cleared_px": 13764
+          },
+          {
+            "index": 1,
+            "src_bbox_a128": [
+              12,
+              69,
+              261,
+              639
+            ],
+            "src_foot_x": 131.5,
+            "alpha_cleared_px": 15753
+          },
+          {
+            "index": 2,
+            "src_bbox_a128": [
+              15,
+              70,
+              258,
+              640
+            ],
+            "src_foot_x": 131.0,
+            "alpha_cleared_px": 15392
+          },
+          {
+            "index": 3,
+            "src_bbox_a128": [
+              14,
+              70,
+              257,
+              640
+            ],
+            "src_foot_x": 132.0,
+            "alpha_cleared_px": 15611
+          },
+          {
+            "index": 4,
+            "src_bbox_a128": [
+              15,
+              68,
+              258,
+              640
+            ],
+            "src_foot_x": 134.0,
+            "alpha_cleared_px": 15527
+          },
+          {
+            "index": 5,
+            "src_bbox_a128": [
+              14,
+              68,
+              258,
+              640
+            ],
+            "src_foot_x": 134.0,
+            "alpha_cleared_px": 15808
+          },
+          {
+            "index": 6,
+            "src_bbox_a128": [
+              15,
+              69,
+              258,
+              640
+            ],
+            "src_foot_x": 135.5,
+            "alpha_cleared_px": 15850
+          },
+          {
+            "index": 7,
+            "src_bbox_a128": [
+              13,
+              68,
+              259,
+              640
+            ],
+            "src_foot_x": 135.5,
+            "alpha_cleared_px": 15704
+          }
+        ]
+      },
+      "status": "候选，待美术和工程 QA",
+      "contact_frames": null,
+      "airborne_frames": null,
+      "art_leading_leg_notes": null
+    },
+    "waiting": {
+      "frames": [
+        {
+          "file": "frames/waiting/waiting_00.png",
+          "source_file": "raw/waiting-v1.png",
+          "source_png_sha256": "a5b76451ee9cd25b9294b3d26f1c0b7a52bb4bdb1d82ce3739fe44dc4c9114c9",
+          "frame_sha256": "bb00001c676d830fa6b4dd6e2c01c322dfc89e64e326a5e41bb7f930550e1fc0",
+          "source_index": 0,
+          "crop_box_xyxy": [
+            21,
+            0,
+            362,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            32,
+            23,
+            351,
+            688
+          ],
+          "requested_label": "00",
+          "prompt_file": "prompts/waiting-v1.txt",
+          "source_border_alpha_peak": 0,
+          "appearance_check": "一块红表在下垂左腕；右手询问手势，裸腕。",
+          "normalized_preview_solid_bbox": [
+            50,
+            6,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/waiting/waiting_01.png",
+          "source_file": "raw/waiting-v1.png",
+          "source_png_sha256": "a5b76451ee9cd25b9294b3d26f1c0b7a52bb4bdb1d82ce3739fe44dc4c9114c9",
+          "frame_sha256": "cb04c57b3cd4bd968daf1638d876bd921f597745e2bc16544bce7180709831dd",
+          "source_index": 1,
+          "crop_box_xyxy": [
+            383,
+            0,
+            724,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            395,
+            23,
+            712,
+            688
+          ],
+          "requested_label": "01",
+          "prompt_file": "prompts/waiting-v1.txt",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "一块红表在下垂左腕；右手询问手势，裸腕。",
+          "normalized_preview_solid_bbox": [
+            51,
+            6,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/waiting/waiting_02.png",
+          "source_file": "raw/waiting-v1.png",
+          "source_png_sha256": "a5b76451ee9cd25b9294b3d26f1c0b7a52bb4bdb1d82ce3739fe44dc4c9114c9",
+          "frame_sha256": "ab659f0b1805b4e12732b64c74689dab671dcf0e43132d42ff2f7ace2698293d",
+          "source_index": 2,
+          "crop_box_xyxy": [
+            746,
+            0,
+            1087,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            757,
+            23,
+            1075,
+            688
+          ],
+          "requested_label": "02",
+          "prompt_file": "prompts/waiting-v1.txt",
+          "source_border_alpha_peak": 0,
+          "appearance_check": "一块红表在下垂左腕；右手询问手势，裸腕。",
+          "normalized_preview_solid_bbox": [
+            51,
+            6,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/waiting/waiting_03.png",
+          "source_file": "raw/waiting-v1.png",
+          "source_png_sha256": "a5b76451ee9cd25b9294b3d26f1c0b7a52bb4bdb1d82ce3739fe44dc4c9114c9",
+          "frame_sha256": "0bc86a5f81395cd8aa3274ebc31a5d679a8d0a851d82a887b35ca918068304ba",
+          "source_index": 3,
+          "crop_box_xyxy": [
+            1107,
+            0,
+            1448,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1119,
+            23,
+            1437,
+            688
+          ],
+          "requested_label": "03",
+          "prompt_file": "prompts/waiting-v1.txt",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "一块红表在下垂左腕；右手询问手势，裸腕。",
+          "normalized_preview_solid_bbox": [
+            51,
+            6,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/waiting/waiting_04.png",
+          "source_file": "raw/waiting-v1.png",
+          "source_png_sha256": "a5b76451ee9cd25b9294b3d26f1c0b7a52bb4bdb1d82ce3739fe44dc4c9114c9",
+          "frame_sha256": "ff6eee1ecae0ed889acc13731ab35ba2f89634d9414d1a40c1546e8485449128",
+          "source_index": 4,
+          "crop_box_xyxy": [
+            1469,
+            0,
+            1810,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1481,
+            23,
+            1799,
+            688
+          ],
+          "requested_label": "04",
+          "prompt_file": "prompts/waiting-v1.txt",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "一块红表在下垂左腕；右手询问手势，裸腕。",
+          "normalized_preview_solid_bbox": [
+            51,
+            6,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/waiting/waiting_05.png",
+          "source_file": "raw/waiting-v1.png",
+          "source_png_sha256": "a5b76451ee9cd25b9294b3d26f1c0b7a52bb4bdb1d82ce3739fe44dc4c9114c9",
+          "frame_sha256": "f1dc15bd59b6782324fe9dc016faf462617390fcf8a7805b4fa8d90fb24401af",
+          "source_index": 5,
+          "crop_box_xyxy": [
+            1831,
+            0,
+            2172,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1843,
+            23,
+            2161,
+            688
+          ],
+          "requested_label": "05",
+          "prompt_file": "prompts/waiting-v1.txt",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "一块红表在下垂左腕；右手询问手势，裸腕。",
+          "normalized_preview_solid_bbox": [
+            51,
+            6,
+            145,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        }
+      ],
+      "normalization_for_preview_only": {
+        "recipe": "planted",
+        "scale": 0.29473684210526313,
+        "vertical_ref_src_row": 688.0,
+        "frames": [
+          {
+            "index": 0,
+            "src_bbox_a128": [
+              11,
+              23,
+              330,
+              688
+            ],
+            "src_foot_x": 165.5,
+            "alpha_cleared_px": 10419
+          },
+          {
+            "index": 1,
+            "src_bbox_a128": [
+              12,
+              23,
+              329,
+              688
+            ],
+            "src_foot_x": 165.5,
+            "alpha_cleared_px": 10307
+          },
+          {
+            "index": 2,
+            "src_bbox_a128": [
+              11,
+              23,
+              329,
+              688
+            ],
+            "src_foot_x": 164.5,
+            "alpha_cleared_px": 10432
+          },
+          {
+            "index": 3,
+            "src_bbox_a128": [
+              12,
+              23,
+              330,
+              688
+            ],
+            "src_foot_x": 165.5,
+            "alpha_cleared_px": 10477
+          },
+          {
+            "index": 4,
+            "src_bbox_a128": [
+              12,
+              23,
+              330,
+              688
+            ],
+            "src_foot_x": 165.5,
+            "alpha_cleared_px": 10103
+          },
+          {
+            "index": 5,
+            "src_bbox_a128": [
+              12,
+              23,
+              330,
+              688
+            ],
+            "src_foot_x": 165.0,
+            "alpha_cleared_px": 10669
+          }
+        ]
+      },
+      "status": "候选，待美术和工程 QA",
+      "contact_frames": null,
+      "airborne_frames": null,
+      "art_leading_leg_notes": null
+    },
+    "review": {
+      "frames": [
+        {
+          "file": "frames/review/review_00.png",
+          "source_file": "raw/review-v1.png",
+          "source_png_sha256": "624ff55369dac6c6d4c80cca39093e3514b662c123da26d1458ca5ba46bdb51b",
+          "frame_sha256": "65dd0d1f9b214b8b00b6a320ea05ddb9ed5f2d13766ca5ff849ec2bf9fd385da",
+          "source_index": 0,
+          "crop_box_xyxy": [
+            7,
+            0,
+            366,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            20,
+            17,
+            353,
+            688
+          ],
+          "requested_label": "00",
+          "prompt_file": "prompts/review-v1.txt",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "一块红表在下垂左腕；搭髋右腕裸露。",
+          "normalized_preview_solid_bbox": [
+            47,
+            6,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/review/review_01.png",
+          "source_file": "raw/review-v1.png",
+          "source_png_sha256": "624ff55369dac6c6d4c80cca39093e3514b662c123da26d1458ca5ba46bdb51b",
+          "frame_sha256": "2e080ff954bd512db8cdd3fb701d4d3702191757a3f620f7b89556a2a394fbd4",
+          "source_index": 1,
+          "crop_box_xyxy": [
+            371,
+            0,
+            730,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            381,
+            18,
+            717,
+            688
+          ],
+          "requested_label": "01",
+          "prompt_file": "prompts/review-v1.txt",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "一块红表在下垂左腕；搭髋右腕裸露。",
+          "normalized_preview_solid_bbox": [
+            47,
+            7,
+            145,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/review/review_02.png",
+          "source_file": "raw/review-v1.png",
+          "source_png_sha256": "624ff55369dac6c6d4c80cca39093e3514b662c123da26d1458ca5ba46bdb51b",
+          "frame_sha256": "89c27d2803abbd6645dbfc8fa0861c57c8e3edc25c66b9985269405b9c7627ac",
+          "source_index": 2,
+          "crop_box_xyxy": [
+            732,
+            0,
+            1091,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            747,
+            14,
+            1078,
+            688
+          ],
+          "requested_label": "02",
+          "prompt_file": "prompts/review-v1.txt",
+          "source_border_alpha_peak": 0,
+          "appearance_check": "一块红表在下垂左腕；搭髋右腕裸露。",
+          "normalized_preview_solid_bbox": [
+            48,
+            6,
+            145,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/review/review_03.png",
+          "source_file": "raw/review-v1.png",
+          "source_png_sha256": "624ff55369dac6c6d4c80cca39093e3514b662c123da26d1458ca5ba46bdb51b",
+          "frame_sha256": "b7559b56492b79491d32b982d413e70dd832fd47368300fc0d9292114900d330",
+          "source_index": 3,
+          "crop_box_xyxy": [
+            1098,
+            0,
+            1457,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1114,
+            19,
+            1440,
+            688
+          ],
+          "requested_label": "03",
+          "prompt_file": "prompts/review-v1.txt",
+          "source_border_alpha_peak": 0,
+          "appearance_check": "一块红表在下垂左腕；搭髋右腕裸露。",
+          "normalized_preview_solid_bbox": [
+            50,
+            7,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/review/review_04.png",
+          "source_file": "raw/review-v1.png",
+          "source_png_sha256": "624ff55369dac6c6d4c80cca39093e3514b662c123da26d1458ca5ba46bdb51b",
+          "frame_sha256": "89ad88518cf7e0e5987030f2b781967c0136906dbaa96d56e1e38657ce32a449",
+          "source_index": 4,
+          "crop_box_xyxy": [
+            1458,
+            0,
+            1817,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1475,
+            14,
+            1800,
+            688
+          ],
+          "requested_label": "04",
+          "prompt_file": "prompts/review-v1.txt",
+          "source_border_alpha_peak": 0,
+          "appearance_check": "一块红表在下垂左腕；搭髋右腕裸露。",
+          "normalized_preview_solid_bbox": [
+            49,
+            6,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/review/review_05.png",
+          "source_file": "raw/review-v1.png",
+          "source_png_sha256": "624ff55369dac6c6d4c80cca39093e3514b662c123da26d1458ca5ba46bdb51b",
+          "frame_sha256": "d403134335f3ce8d24ce15093abfaf1c97b9fc90161626def218ab08c15ab284",
+          "source_index": 5,
+          "crop_box_xyxy": [
+            1813,
+            0,
+            2172,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1837,
+            15,
+            2162,
+            688
+          ],
+          "requested_label": "05",
+          "prompt_file": "prompts/review-v1.txt",
+          "source_border_alpha_peak": 3,
+          "appearance_check": "一块红表在下垂左腕；搭髋右腕裸露。",
+          "normalized_preview_solid_bbox": [
+            49,
+            6,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        }
+      ],
+      "normalization_for_preview_only": {
+        "recipe": "planted",
+        "scale": 0.2916666666666667,
+        "vertical_ref_src_row": 688.0,
+        "frames": [
+          {
+            "index": 0,
+            "src_bbox_a128": [
+              13,
+              17,
+              346,
+              688
+            ],
+            "src_foot_x": 180.0,
+            "alpha_cleared_px": 13953
+          },
+          {
+            "index": 1,
+            "src_bbox_a128": [
+              10,
+              18,
+              346,
+              688
+            ],
+            "src_foot_x": 178.5,
+            "alpha_cleared_px": 17188
+          },
+          {
+            "index": 2,
+            "src_bbox_a128": [
+              15,
+              14,
+              346,
+              688
+            ],
+            "src_foot_x": 179.0,
+            "alpha_cleared_px": 14817
+          },
+          {
+            "index": 3,
+            "src_bbox_a128": [
+              16,
+              19,
+              342,
+              688
+            ],
+            "src_foot_x": 175.5,
+            "alpha_cleared_px": 15969
+          },
+          {
+            "index": 4,
+            "src_bbox_a128": [
+              17,
+              14,
+              342,
+              688
+            ],
+            "src_foot_x": 177.5,
+            "alpha_cleared_px": 15572
+          },
+          {
+            "index": 5,
+            "src_bbox_a128": [
+              24,
+              15,
+              349,
+              688
+            ],
+            "src_foot_x": 185.5,
+            "alpha_cleared_px": 16023
+          }
+        ]
+      },
+      "status": "候选，待美术和工程 QA",
+      "contact_frames": null,
+      "airborne_frames": null,
+      "art_leading_leg_notes": null
+    },
+    "gaze": {
+      "frames": [
+        {
+          "file": "frames/gaze/gaze_000.png",
+          "source_file": "raw/gaze-a0-v1.png",
+          "source_png_sha256": "43725c7a24c085566fd224408251c3d23fd03f53d0f71c61b081dd392779cad7",
+          "frame_sha256": "b785d13242c7ca3a408ce2bc302ca97021a6fd7dce2d3c6c49a87ccd98651598",
+          "source_index": 0,
+          "crop_box_xyxy": [
+            226,
+            0,
+            611,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            250,
+            10,
+            587,
+            706
+          ],
+          "requested_label": "000",
+          "prompt_file": "prompts/gaze-a0-v1.txt",
+          "observation": "下巴抬起、两眼瞳孔偏上，直上。",
+          "source_border_alpha_peak": 2,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            48,
+            4,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_022.5.png",
+          "source_file": "raw/gaze-a0-v1.png",
+          "source_png_sha256": "43725c7a24c085566fd224408251c3d23fd03f53d0f71c61b081dd392779cad7",
+          "frame_sha256": "601e19731f082322f7ccfc55411e6a7f7405e7ff9e42809bf85d1c205a58d5d8",
+          "source_index": 1,
+          "crop_box_xyxy": [
+            662,
+            0,
+            1047,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            681,
+            12,
+            1028,
+            706
+          ],
+          "requested_label": "022.5",
+          "prompt_file": "prompts/gaze-a0-v1.txt",
+          "observation": "抬下巴且瞳孔偏右，水平分量与 045° 接近。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            45,
+            5,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_045.png",
+          "source_file": "raw/gaze-a0-v1.png",
+          "source_png_sha256": "43725c7a24c085566fd224408251c3d23fd03f53d0f71c61b081dd392779cad7",
+          "frame_sha256": "3cd3295be37582215647e7a3dd0563fd77f629c68271feb4284ff6ac28878c29",
+          "source_index": 2,
+          "crop_box_xyxy": [
+            1096,
+            0,
+            1481,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1113,
+            12,
+            1464,
+            706
+          ],
+          "requested_label": "045",
+          "prompt_file": "prompts/gaze-a0-v1.txt",
+          "observation": "头向画面右转、下巴仍高，双眼偏右上。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            43,
+            5,
+            143,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_067.5.png",
+          "source_file": "raw/gaze-a0-v1.png",
+          "source_png_sha256": "43725c7a24c085566fd224408251c3d23fd03f53d0f71c61b081dd392779cad7",
+          "frame_sha256": "b45b1553f5e84b69b1a929af27ba627722864af816b2719416a3340bb924c214",
+          "source_index": 3,
+          "crop_box_xyxy": [
+            1534,
+            0,
+            1919,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1549,
+            13,
+            1905,
+            705
+          ],
+          "requested_label": "067.5",
+          "prompt_file": "prompts/gaze-a0-v1.txt",
+          "observation": "头右转更明显，下巴接近水平略扬。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            40,
+            5,
+            142,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_090.png",
+          "source_file": "raw/gaze-a1-v1.png",
+          "source_png_sha256": "a96db49b0c9d64b3542a43d4e2f0f950ce61a4f8f0b05c0e7150ccc41c09894a",
+          "frame_sha256": "a0296ed100c151f2403127834a190b5e6b463169c5baa8ae17e8ce4eae06efbe",
+          "source_index": 0,
+          "crop_box_xyxy": [
+            188,
+            0,
+            562,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            206,
+            12,
+            544,
+            701
+          ],
+          "requested_label": "090",
+          "prompt_file": "prompts/gaze-a1-v1.txt",
+          "observation": "鼻尖偏右，下巴水平，瞳孔贴近右侧眼白边。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            45,
+            6,
+            141,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_112.5.png",
+          "source_file": "raw/gaze-a1-v1.png",
+          "source_png_sha256": "a96db49b0c9d64b3542a43d4e2f0f950ce61a4f8f0b05c0e7150ccc41c09894a",
+          "frame_sha256": "38b17c4a8e1dabb23989026730bef0ebfbf55a3c2ce0e35c65efe76ac246b708",
+          "source_index": 1,
+          "crop_box_xyxy": [
+            650,
+            0,
+            1024,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            666,
+            12,
+            1007,
+            701
+          ],
+          "requested_label": "112.5",
+          "prompt_file": "prompts/gaze-a1-v1.txt",
+          "observation": "仍向右，下巴开始下降，瞳孔偏右、稍低。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            44,
+            6,
+            141,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_135.png",
+          "source_file": "raw/gaze-a1-v1.png",
+          "source_png_sha256": "a96db49b0c9d64b3542a43d4e2f0f950ce61a4f8f0b05c0e7150ccc41c09894a",
+          "frame_sha256": "de15b504424de1509c63e07c04c88e385baeea300edcee105b5230ef6172a4af",
+          "source_index": 2,
+          "crop_box_xyxy": [
+            1112,
+            0,
+            1486,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1127,
+            16,
+            1471,
+            701
+          ],
+          "requested_label": "135",
+          "prompt_file": "prompts/gaze-a1-v1.txt",
+          "observation": "俯头右偏、眼睑下压，瞳孔右下。",
+          "source_border_alpha_peak": 0,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            43,
+            7,
+            141,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_157.5.png",
+          "source_file": "raw/gaze-a1-v1.png",
+          "source_png_sha256": "a96db49b0c9d64b3542a43d4e2f0f950ce61a4f8f0b05c0e7150ccc41c09894a",
+          "frame_sha256": "d79a97c566cfb37cb2be10bf331a953d932aef675ceb6534cc9eaf6f2b114056",
+          "source_index": 3,
+          "crop_box_xyxy": [
+            1578,
+            0,
+            1952,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1589,
+            17,
+            1939,
+            701
+          ],
+          "requested_label": "157.5",
+          "prompt_file": "prompts/gaze-a1-v1.txt",
+          "observation": "接近正面俯视，保留较轻的右偏。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            42,
+            8,
+            142,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_180.png",
+          "source_file": "raw/gaze-b0-v1.png",
+          "source_png_sha256": "f5343fde8d7f52831ba9ad2bbd94be29d6760e13ad188184f05c41d1273b0af2",
+          "frame_sha256": "225005d3f8d4d813137791984a059bc0604c800f58900c71650a3e13b1b4f91e",
+          "source_index": 0,
+          "crop_box_xyxy": [
+            232,
+            0,
+            598,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            249,
+            11,
+            581,
+            702
+          ],
+          "requested_label": "180",
+          "prompt_file": "prompts/gaze-b0-v1.txt",
+          "observation": "正面俯头，下巴压低，两眼视线下沉。",
+          "source_border_alpha_peak": 3,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            51,
+            6,
+            145,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_202.5.png",
+          "source_file": "raw/gaze-b0-v1.png",
+          "source_png_sha256": "f5343fde8d7f52831ba9ad2bbd94be29d6760e13ad188184f05c41d1273b0af2",
+          "frame_sha256": "30dd473180c505e425ee4cd70045671c5f1827ce6ddbb7d13cc6af3227cf99f7",
+          "source_index": 1,
+          "crop_box_xyxy": [
+            673,
+            0,
+            1039,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            689,
+            12,
+            1023,
+            702
+          ],
+          "requested_label": "202.5",
+          "prompt_file": "prompts/gaze-b0-v1.txt",
+          "observation": "仍俯头，两眼开始偏向画面左侧；与 180° 差异较细。",
+          "source_border_alpha_peak": 2,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            50,
+            6,
+            145,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_225.png",
+          "source_file": "raw/gaze-b0-v1.png",
+          "source_png_sha256": "f5343fde8d7f52831ba9ad2bbd94be29d6760e13ad188184f05c41d1273b0af2",
+          "frame_sha256": "fcd4976c2a3677c62bf6c5c8c5ecac29787fdb1d444b7248ae6601fd0640fb43",
+          "source_index": 2,
+          "crop_box_xyxy": [
+            1117,
+            0,
+            1483,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1130,
+            11,
+            1471,
+            702
+          ],
+          "requested_label": "225",
+          "prompt_file": "prompts/gaze-b0-v1.txt",
+          "observation": "头微左转、下巴仍压低，双眼偏左下。",
+          "source_border_alpha_peak": 3,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            49,
+            6,
+            146,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_247.5.png",
+          "source_file": "raw/gaze-b0-v1.png",
+          "source_png_sha256": "f5343fde8d7f52831ba9ad2bbd94be29d6760e13ad188184f05c41d1273b0af2",
+          "frame_sha256": "c86e817e6a2d9ef9bdd5cbd24a01ce5694e2314f4d6a6c1ee7a9349edd2f04f6",
+          "source_index": 3,
+          "crop_box_xyxy": [
+            1560,
+            0,
+            1926,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1571,
+            10,
+            1915,
+            701
+          ],
+          "requested_label": "247.5",
+          "prompt_file": "prompts/gaze-b0-v1.txt",
+          "observation": "鼻尖左移，低头幅度比 225° 小。",
+          "source_border_alpha_peak": 4,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            48,
+            5,
+            146,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_270.png",
+          "source_file": "raw/gaze-b1-v1.png",
+          "source_png_sha256": "9de0ae2d26637867c1ee434a280c454a67fb6b3637dfadea9aeb44174c58d1b6",
+          "frame_sha256": "139d5f7233590726b2bea639c60e9b8d08912db6b5da5e9822f6bf4a3006f6b7",
+          "source_index": 0,
+          "crop_box_xyxy": [
+            189,
+            0,
+            558,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            201,
+            18,
+            545,
+            703
+          ],
+          "requested_label": "270",
+          "prompt_file": "prompts/gaze-b1-v1.txt",
+          "observation": "头朝画面左，下巴接近水平，瞳孔接近眼眶左端。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            50,
+            7,
+            147,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_292.5.png",
+          "source_file": "raw/gaze-b1-v1.png",
+          "source_png_sha256": "9de0ae2d26637867c1ee434a280c454a67fb6b3637dfadea9aeb44174c58d1b6",
+          "frame_sha256": "6967f059e84b3bddd15205e1156d85fbb8d669ba06a3ba8700d265680923a72f",
+          "source_index": 1,
+          "crop_box_xyxy": [
+            663,
+            0,
+            1032,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            675,
+            18,
+            1020,
+            703
+          ],
+          "requested_label": "292.5",
+          "prompt_file": "prompts/gaze-b1-v1.txt",
+          "observation": "仍偏左，眼位及下巴较 270° 抬高。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            49,
+            7,
+            147,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_315.png",
+          "source_file": "raw/gaze-b1-v1.png",
+          "source_png_sha256": "9de0ae2d26637867c1ee434a280c454a67fb6b3637dfadea9aeb44174c58d1b6",
+          "frame_sha256": "6f038b5c4880874bc1f49797e1119fc4e44f9fb6bef0ede810af808d6c5529d9",
+          "source_index": 2,
+          "crop_box_xyxy": [
+            1138,
+            0,
+            1507,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1149,
+            18,
+            1496,
+            703
+          ],
+          "requested_label": "315",
+          "prompt_file": "prompts/gaze-b1-v1.txt",
+          "observation": "头偏左且明显抬高，下巴斜向左上。",
+          "source_border_alpha_peak": 0,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            47,
+            7,
+            145,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/gaze/gaze_337.5.png",
+          "source_file": "raw/gaze-b1-v1.png",
+          "source_png_sha256": "9de0ae2d26637867c1ee434a280c454a67fb6b3637dfadea9aeb44174c58d1b6",
+          "frame_sha256": "8ea175f0c7242340718fa6ae870a3c7c04fb92d1f27dd880938d6f7f721519c6",
+          "source_index": 3,
+          "crop_box_xyxy": [
+            1611,
+            0,
+            1980,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1623,
+            18,
+            1969,
+            703
+          ],
+          "requested_label": "337.5",
+          "prompt_file": "prompts/gaze-b1-v1.txt",
+          "observation": "抬头接近正面，双眼保留微弱左分量。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "左腕（画面右）单红表，右腕裸露，双脚站定。",
+          "normalized_preview_solid_bbox": [
+            46,
+            7,
+            144,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        }
+      ],
+      "normalization_for_preview_only": {
+        "recipe": "fixed scale across 16 directions, planted foot x, shared sole row per source strip",
+        "scale": 0.28426395939086296,
+        "ground_by_strip": {
+          "raw/gaze-b1-v1.png": 703.0,
+          "raw/gaze-b0-v1.png": 702.0,
+          "raw/gaze-a0-v1.png": 706.0,
+          "raw/gaze-a1-v1.png": 701.0
+        },
+        "target_anchor": [
+          96,
+          202
+        ]
+      },
+      "status": "16 方向候选，待原生尺寸盲检与工程 QA",
+      "contact_frames": null,
+      "airborne_frames": null,
+      "art_leading_leg_notes": null
+    },
+    "running-left": {
+      "frames": [
+        {
+          "file": "frames/running-left/running-left_00.png",
+          "source_file": "raw/running-left-v21.png",
+          "source_png_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+          "frame_sha256": "079912c06dd53a451f355dad1eff40a83af1aaa03cfbd79a4fac11c3a738281c",
+          "source_index": 0,
+          "crop_box_xyxy": [
+            9,
+            0,
+            278,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            27,
+            194,
+            258,
+            566
+          ],
+          "requested_label": "00",
+          "prompt_file": "prompts/running-left-v21.txt",
+          "observation": "左近臂后摆，远臂前摆；近侧浅腿向前接触。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "红表只在后摆的左近腕，前摆右远腕裸露。",
+          "normalized_preview_solid_bbox": [
+            40,
+            6,
+            161,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/running-left/running-left_01.png",
+          "source_file": "raw/running-left-v21.png",
+          "source_png_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+          "frame_sha256": "92c768a800ff53c16427e3a6c1dc10c13f8b1a03978bd66baf0aa8469dce49fe",
+          "source_index": 1,
+          "crop_box_xyxy": [
+            289,
+            0,
+            558,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            317,
+            194,
+            530,
+            568
+          ],
+          "requested_label": "01",
+          "prompt_file": "prompts/running-left-v21.txt",
+          "observation": "左近臂从后摆向腰侧收回；远拳略降低。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "红表只在回收中的左近腕，右远腕裸露。",
+          "normalized_preview_solid_bbox": [
+            49,
+            6,
+            161,
+            202
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/running-left/running-left_02.png",
+          "source_file": "raw/running-left-v21.png",
+          "source_png_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+          "frame_sha256": "5d15922b377b8dc4535ba4646e04ca55d47d430bdb64f40ab4de2054e61d9d73",
+          "source_index": 2,
+          "crop_box_xyxy": [
+            551,
+            0,
+            820,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            592,
+            194,
+            802,
+            570
+          ],
+          "requested_label": "02",
+          "prompt_file": "prompts/running-left-v21.txt",
+          "observation": "左近手与右远手都接近腰高，右手仍靠前、左手过中位。",
+          "source_border_alpha_peak": 4,
+          "appearance_check": "单表在腰侧左近腕；另一腕肤色连续。",
+          "normalized_preview_solid_bbox": [
+            50,
+            6,
+            161,
+            203
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/running-left/running-left_03.png",
+          "source_file": "raw/running-left-v21.png",
+          "source_png_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+          "frame_sha256": "88bab6aeea150cb6df12fd7521245af8b6d47d47834509247da0bcb0d0b27f23",
+          "source_index": 3,
+          "crop_box_xyxy": [
+            813,
+            0,
+            1082,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            821,
+            194,
+            1074,
+            544
+          ],
+          "requested_label": "03",
+          "prompt_file": "prompts/running-left-v21.txt",
+          "observation": "左近腕带表向前，右肘后移，远腕被衣缘遮挡；空中。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "单表在前摆左近腕；右远腕被裙/躯干遮挡。",
+          "normalized_preview_solid_bbox": [
+            29,
+            6,
+            162,
+            190
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/running-left/running-left_04.png",
+          "source_file": "raw/running-left-v21.png",
+          "source_png_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+          "frame_sha256": "753ad3c68c3325a25e8842283a0cdfb270db042a5495781b7d8fcaee35765d5d",
+          "source_index": 4,
+          "crop_box_xyxy": [
+            1095,
+            0,
+            1364,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1113,
+            194,
+            1346,
+            568
+          ],
+          "requested_label": "04",
+          "prompt_file": "prompts/running-left-v21.txt",
+          "observation": "左近臂前摆到顶，右远臂后摆；前接触腿仍画得较浅，换成远腿的证据不足。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "单表在前举左近腕；右远腕可见皮肤连续。",
+          "normalized_preview_solid_bbox": [
+            41,
+            6,
+            163,
+            203
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/running-left/running-left_05.png",
+          "source_file": "raw/running-left-v21.png",
+          "source_png_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+          "frame_sha256": "9f7802064ae52fcc6545cde6c9972c6269020bd045076c971e4bcc4e2f2d79ae",
+          "source_index": 5,
+          "crop_box_xyxy": [
+            1375,
+            0,
+            1644,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1403,
+            195,
+            1616,
+            568
+          ],
+          "requested_label": "05",
+          "prompt_file": "prompts/running-left-v21.txt",
+          "observation": "戴表左拳仍在身前、比 04 低；右腕被裙腰遮挡；支撑腿深浅与首半周期过于接近。",
+          "source_border_alpha_peak": 1,
+          "appearance_check": "单表在前摆左近腕；右远腕被裙/躯干遮挡。",
+          "normalized_preview_solid_bbox": [
+            48,
+            6,
+            160,
+            203
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/running-left/running-left_06.png",
+          "source_file": "raw/running-left-v21.png",
+          "source_png_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+          "frame_sha256": "b5adf6a7c3be270fb120b0d1ab6ba6e8b14fb4ab70084140719e9cf55fd94fa1",
+          "source_index": 6,
+          "crop_box_xyxy": [
+            1647,
+            0,
+            1916,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1676,
+            194,
+            1887,
+            570
+          ],
+          "requested_label": "06",
+          "prompt_file": "prompts/running-left-v21.txt",
+          "observation": "左近腕回到腰侧，右远手前移；远侧腿伸到身后。",
+          "source_border_alpha_peak": 2,
+          "appearance_check": "单表在向腰侧收回的左近腕；右远腕肤色连续。",
+          "normalized_preview_solid_bbox": [
+            50,
+            6,
+            161,
+            204
+          ],
+          "normalized_preview_border_pixels": 0
+        },
+        {
+          "file": "frames/running-left/running-left_07.png",
+          "source_file": "raw/running-left-v21.png",
+          "source_png_sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+          "frame_sha256": "609ff50364276dabc8b07d31f699a112d0591dc0158b059d71053700134eeced",
+          "source_index": 7,
+          "crop_box_xyxy": [
+            1903,
+            0,
+            2172,
+            724
+          ],
+          "solid_bbox_source_xyxy": [
+            1919,
+            194,
+            2160,
+            549
+          ],
+          "requested_label": "07",
+          "prompt_file": "prompts/running-left-v21.txt",
+          "observation": "左近腕回到后摆，右臂朝前；空中。",
+          "source_border_alpha_peak": 2,
+          "appearance_check": "单表在后摆左近腕，前摆右远腕裸露。",
+          "normalized_preview_solid_bbox": [
+            36,
+            6,
+            162,
+            192
+          ],
+          "normalized_preview_border_pixels": 0
+        }
+      ],
+      "normalization_for_preview_only": {
+        "recipe": "contact",
+        "scale": 0.5254691689008043,
+        "contact_frames": [
+          0,
+          4
+        ],
+        "contact_row_src": 567.0,
+        "src_bottoms_all": [
+          566,
+          568,
+          570,
+          544,
+          568,
+          568,
+          570,
+          549
+        ],
+        "limiting_frame": 0,
+        "X0_out": 95.8944643085448,
+        "common_up_shift_px": 0,
+        "contact_anchor_y_used": 202,
+        "frames": [
+          {
+            "index": 0,
+            "src_bbox_a128": [
+              18,
+              194,
+              249,
+              566
+            ],
+            "rise_above_contact_row": 373.0,
+            "dress_cx": 124.64276841171251,
+            "dress_px": 5635
+          },
+          {
+            "index": 1,
+            "src_bbox_a128": [
+              28,
+              194,
+              241,
+              568
+            ],
+            "rise_above_contact_row": 373.0,
+            "dress_cx": 117.01331285202252,
+            "dress_px": 5859
+          },
+          {
+            "index": 2,
+            "src_bbox_a128": [
+              41,
+              194,
+              251,
+              570
+            ],
+            "rise_above_contact_row": 373.0,
+            "dress_cx": 127.45661157024793,
+            "dress_px": 5324
+          },
+          {
+            "index": 3,
+            "src_bbox_a128": [
+              8,
+              194,
+              261,
+              544
+            ],
+            "rise_above_contact_row": 373.0,
+            "dress_cx": 135.35307928481126,
+            "dress_px": 5537
+          },
+          {
+            "index": 4,
+            "src_bbox_a128": [
+              18,
+              194,
+              251,
+              568
+            ],
+            "rise_above_contact_row": 373.0,
+            "dress_cx": 123.24523895077255,
+            "dress_px": 5566
+          },
+          {
+            "index": 5,
+            "src_bbox_a128": [
+              28,
+              195,
+              241,
+              568
+            ],
+            "rise_above_contact_row": 372.0,
+            "dress_cx": 118.48208113516463,
+            "dress_px": 5497
+          },
+          {
+            "index": 6,
+            "src_bbox_a128": [
+              29,
+              194,
+              240,
+              570
+            ],
+            "rise_above_contact_row": 373.0,
+            "dress_cx": 116.19809736989367,
+            "dress_px": 5361
+          },
+          {
+            "index": 7,
+            "src_bbox_a128": [
+              16,
+              194,
+              257,
+              549
+            ],
+            "rise_above_contact_row": 373.0,
+            "dress_cx": 130.76976395653804,
+            "dress_px": 5338
+          }
+        ]
+      },
+      "status": "返修候选 v21。摆臂节奏与单表较明确，接触腿换侧未通过目检，待返修后验收。",
+      "contact_frames": [
+        0,
+        4
+      ],
+      "airborne_frames": [
+        3,
+        7
+      ],
+      "art_leading_leg_notes": "设计要求 00–03 近侧左腿领先、04–07 远侧右腿领先。候选 04/05 的浅色近腿仍显得向前，换腿未证实。轮廓相似问题须修订。"
+    }
+  },
+  "raw_attempts": [
+    {
+      "file": "raw/failed-v1.png",
+      "sha256": "e2a6b0e2aa2f768a611a22a496f38f19d8fd7c272f4a5f9de1305a18b58e7e15",
+      "prompt_file": "prompts/failed-v1.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/failed-v2.png",
+      "sha256": "372f7d0419061b19f28724048fca8363c2c1c584eca6d4fc1e0704fda1054773",
+      "prompt_file": "prompts/failed-v2.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/gaze-a-v1.png",
+      "sha256": "1dd2037cb5c966d67d82f8fa12e5327e0b0425318d4b9cae6cc2b40b143a1df8",
+      "prompt_file": "prompts/gaze-a-v1.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/gaze-a0-v1.png",
+      "sha256": "43725c7a24c085566fd224408251c3d23fd03f53d0f71c61b081dd392779cad7",
+      "prompt_file": "prompts/gaze-a0-v1.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/gaze-a1-v1.png",
+      "sha256": "a96db49b0c9d64b3542a43d4e2f0f950ce61a4f8f0b05c0e7150ccc41c09894a",
+      "prompt_file": "prompts/gaze-a1-v1.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/gaze-b0-v1.png",
+      "sha256": "f5343fde8d7f52831ba9ad2bbd94be29d6760e13ad188184f05c41d1273b0af2",
+      "prompt_file": "prompts/gaze-b0-v1.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/gaze-b1-v1.png",
+      "sha256": "9de0ae2d26637867c1ee434a280c454a67fb6b3637dfadea9aeb44174c58d1b6",
+      "prompt_file": "prompts/gaze-b1-v1.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/gaze-cardinals-v1.png",
+      "sha256": "e7dba6dd9123334c1368950c5de867a716059343121355d0a1973136838bdeee",
+      "prompt_file": "prompts/gaze-cardinals-v1.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/review-v1.png",
+      "sha256": "624ff55369dac6c6d4c80cca39093e3514b662c123da26d1458ca5ba46bdb51b",
+      "prompt_file": "prompts/review-v1.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v13.png",
+      "sha256": "29dcfa6fa6d2e44cbd9e57f892f848f1ab13ea747b9a98c137b749c26f023ce1",
+      "prompt_file": "prompts/running-left-v13.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v14.png",
+      "sha256": "d70240076d5d196d1ca9276e9f42171de01d2d3877f91f5ee195c05448d6f7f4",
+      "prompt_file": "prompts/running-left-v14.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v15.png",
+      "sha256": "0b43f387829baeaea659f67cfda309c9cd3a7afe866b93e72d304c3ec837089a",
+      "prompt_file": "prompts/running-left-v15.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v16.png",
+      "sha256": "a884f8200df129c5bde8c777bd389a3ec712fa84c134e36e7c30dcbeb6e96b09",
+      "prompt_file": "prompts/running-left-v16.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v17.png",
+      "sha256": "611865e01ae225f15d303101eca61f1fe9c4de8a099a907a759a314a0fc1c84e",
+      "prompt_file": "prompts/running-left-v17.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v18.png",
+      "sha256": "605a460ecbfa1f5b66329878c33d13eb8ca7c81411e7f145999729ffe5a05159",
+      "prompt_file": "prompts/running-left-v18.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v19.png",
+      "sha256": "b7661202f8413908842eaf24a105222d424ab2fd8265a26a40f243c457feed8a",
+      "prompt_file": "prompts/running-left-v19.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v20.png",
+      "sha256": "3fdb84ff772669eaeb46aeee88a80bc5ee438026f894835ee596f6b99f7a27c8",
+      "prompt_file": "prompts/running-left-v20.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v21.png",
+      "sha256": "e4b9bf672fd64e009be40b34dca86e3c5a773b633f9902920933bcbf0e1a184b",
+      "prompt_file": "prompts/running-left-v21.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/running-left-v22.png",
+      "sha256": "912a4412c32f918b5a05891a16faece38f34758660b8d4281af86da4d4c7eebd",
+      "prompt_file": "prompts/running-left-v22.txt",
+      "image_mode": "RGBA"
+    },
+    {
+      "file": "raw/waiting-v1.png",
+      "sha256": "a5b76451ee9cd25b9294b3d26f1c0b7a52bb4bdb1d82ce3739fe44dc4c9114c9",
+      "prompt_file": "prompts/waiting-v1.txt",
+      "image_mode": "RGBA"
+    }
+  ]
+}

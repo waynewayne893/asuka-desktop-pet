@@ -1,0 +1,419 @@
+{
+ "schema_version": 2,
+ "pet_id": "asuka-summer",
+ "batch": "T4-batch2",
+ "protocol": {
+  "source": "rei-desktop-pet fix/p4d-package-integrity @58e9fe1 06_共用工具/rei_atlas_tools.py ROW_SPECS/ROW_DURATIONS",
+  "cell": [
+   192,
+   208
+  ],
+  "columns": 8,
+  "rows_extended": 11,
+  "rows_standard": 9
+ },
+ "cell": [
+  192,
+  208
+ ],
+ "visible_height_px": 196,
+ "foot_anchor_xy": [
+  96,
+  202
+ ],
+ "alpha_clear_below": 8,
+ "alpha_visible": 128,
+ "master_cell": "masters/asuka-summer-cell-192x208.png",
+ "approved_batch1": {
+  "idle": {
+   "count": 6
+  },
+  "running-right": {
+   "count": 8,
+   "commit": "a188b6d",
+   "contact_frames": [
+    0,
+    4
+   ]
+  }
+ },
+ "pose_classes": {
+  "planted": {
+   "normalize": "planted",
+   "desc": "feet planted; one scale=196/median height, common vertical ref=median sole row->y202, per-frame foot-band centre->x96"
+  },
+  "locomotion": {
+   "normalize": "contact",
+   "desc": "v7 recipe: contact frames->y202 (common offset), one scale=196/max rise, dress-centroid x with common X0"
+  },
+  "jump": {
+   "normalize": "contact",
+   "desc": "as locomotion, plus report resulting figure height; apex lift limits scale"
+  }
+ },
+ "states": {
+  "running-left": {
+   "batch": 2,
+   "row": 2,
+   "count": 8,
+   "prefix": "running-left",
+   "pose": "locomotion",
+   "durations_ms": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    220
+   ],
+   "contact_frames": [
+    0,
+    4
+   ],
+   "airborne_frames": [
+    3,
+    7
+   ],
+   "min_airborne_lift_px": 4,
+   "watch_expected": "near-arm-all-frames",
+   "watch_side": "anatomical-left (NEAR arm, screen-right side of torso when facing left)",
+   "mirror_from": "running-right",
+   "mirror_ok": false,
+   "mirror_note": "mirroring running-right moves the watch to the anatomical RIGHT wrist and swaps near/far arm; generate instead",
+   "leg_alternation": {
+    "first_half": "left leads (frames 0-3)",
+    "second_half": "right leads (frames 4-7)"
+   }
+  },
+  "waving": {
+   "batch": 2,
+   "row": 3,
+   "count": 4,
+   "prefix": "waving",
+   "pose": "planted",
+   "durations_ms": [
+    140,
+    140,
+    140,
+    280
+   ],
+   "watch_expected": "left-wrist-visible-relaxed-arm",
+   "height_spread_warn_px": 6,
+   "height_spread_hard_px": 14
+  },
+  "jumping": {
+   "batch": 2,
+   "row": 4,
+   "count": 5,
+   "prefix": "jumping",
+   "pose": "jump",
+   "durations_ms": [
+    140,
+    140,
+    140,
+    140,
+    280
+   ],
+   "contact_frames": [
+    0,
+    4
+   ],
+   "airborne_frames": [
+    2,
+    3
+   ],
+   "min_airborne_lift_px": 8,
+   "min_effective_height_px": 165,
+   "watch_expected": "when-left-wrist-visible"
+  },
+  "running": {
+   "batch": 2,
+   "row": 7,
+   "count": 6,
+   "prefix": "running",
+   "pose": "planted",
+   "durations_ms": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    220
+   ],
+   "semantic": "working/focused thinking, NOT locomotion",
+   "watch_expected": "left-forearm-across-waist-all-frames",
+   "height_spread_warn_px": 4,
+   "height_spread_hard_px": 10
+  },
+  "failed": {
+   "batch": 3,
+   "row": 5,
+   "count": 8,
+   "prefix": "failed",
+   "pose": "planted",
+   "durations_ms": [
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    240
+   ],
+   "height_spread_warn_px": 14,
+   "height_spread_hard_px": 30,
+   "watch_expected": "when-left-wrist-visible"
+  },
+  "waiting": {
+   "batch": 3,
+   "row": 6,
+   "count": 6,
+   "prefix": "waiting",
+   "pose": "planted",
+   "durations_ms": [
+    150,
+    150,
+    150,
+    150,
+    150,
+    260
+   ],
+   "height_spread_warn_px": 5,
+   "height_spread_hard_px": 12,
+   "watch_expected": "when-left-wrist-visible"
+  },
+  "review": {
+   "batch": 3,
+   "row": 8,
+   "count": 6,
+   "prefix": "review",
+   "pose": "planted",
+   "durations_ms": [
+    150,
+    150,
+    150,
+    150,
+    150,
+    280
+   ],
+   "height_spread_warn_px": 5,
+   "height_spread_hard_px": 12,
+   "watch_expected": "when-left-wrist-visible"
+  }
+ },
+ "non_state_cells": {
+  "look_directions": {
+   "batch": 3,
+   "rows": [
+    9,
+    10
+   ],
+   "frames": 16,
+   "angles_deg": [
+    0,
+    22.5,
+    45,
+    67.5,
+    90,
+    112.5,
+    135,
+    157.5,
+    180,
+    202.5,
+    225,
+    247.5,
+    270,
+    292.5,
+    315,
+    337.5
+   ]
+  },
+  "neutral_R0C6": {
+   "source": "approved idle_00 (no generation)"
+  }
+ },
+ "colors": {
+  "hair_orange": {
+   "h_range": [
+    0.02,
+    0.12
+   ],
+   "s_min": 0.35,
+   "v_min": 0.35,
+   "y_range": [
+    0,
+    120
+   ],
+   "x_range": [
+    0,
+    191
+   ],
+   "master_mean_rgb": [
+    190,
+    96,
+    56
+   ],
+   "min_pixels": 2500,
+   "warn_delta": 18,
+   "hard_delta": 40
+  },
+  "dress_yellow": {
+   "h_range": [
+    0.1,
+    0.2
+   ],
+   "s_min": 0.25,
+   "v_min": 0.6,
+   "y_range": [
+    70,
+    155
+   ],
+   "x_range": [
+    0,
+    191
+   ],
+   "master_mean_rgb": [
+    239,
+    217,
+    147
+   ],
+   "min_pixels": 800,
+   "warn_delta": 18,
+   "hard_delta": 40
+  },
+  "hair_ornaments_red": {
+   "h_range_wrap": [
+    0.04,
+    0.95
+   ],
+   "s_min": 0.45,
+   "v_min": 0.4,
+   "y_range": [
+    0,
+    55
+   ],
+   "x_range": [
+    0,
+    191
+   ],
+   "master_mean_rgb": [
+    159,
+    47,
+    36
+   ],
+   "min_pixels": 80,
+   "warn_delta": 25,
+   "hard_delta": 50
+  },
+  "shoes_red": {
+   "h_range_wrap": [
+    0.04,
+    0.95
+   ],
+   "s_min": 0.45,
+   "v_min": 0.35,
+   "y_range": [
+    175,
+    207
+   ],
+   "x_range": [
+    0,
+    191
+   ],
+   "master_mean_rgb": [
+    180,
+    37,
+    42
+   ],
+   "min_pixels": 80,
+   "warn_delta": 22,
+   "hard_delta": 45
+  },
+  "choker_blueviolet": {
+   "h_range": [
+    0.55,
+    0.8
+   ],
+   "s_min": 0.15,
+   "v_min": 0.35,
+   "y_range": [
+    62,
+    78
+   ],
+   "x_range": [
+    88,
+    112
+   ],
+   "master_mean_rgb": [
+    126,
+    119,
+    167
+   ],
+   "min_pixels": 3,
+   "warn_delta": 35,
+   "hard_delta": 60
+  },
+  "watch_red": {
+   "h_range_wrap": [
+    0.06,
+    0.95
+   ],
+   "s_min": 0.4,
+   "v_min": 0.35,
+   "y_range": [
+    108,
+    136
+   ],
+   "x_range": [
+    114,
+    146
+   ],
+   "master_mean_rgb": [
+    173,
+    78,
+    54
+   ],
+   "min_pixels": 4,
+   "warn_delta": 35,
+   "hard_delta": 60
+  }
+ },
+ "figure_relative_checks": {
+  "clip_zone_top_fraction": 0.3,
+  "shoe_min_component_px": 40,
+  "watch_candidate_px": [
+   5,
+   40
+  ],
+  "min_px_ratio_vs_master": {
+   "hair": 0.35,
+   "dress": 0.3,
+   "clips": 0.3,
+   "shoes": 0.4
+  },
+  "hard_px_ratio_vs_master": {
+   "hair": 0.12,
+   "dress": 0.1,
+   "clips": 0.0,
+   "shoes": 0.1
+  }
+ },
+ "tolerances": {
+  "planted": {
+   "foot_x_warn_px": 2,
+   "foot_x_hard_px": 5,
+   "foot_y_warn_px": 1,
+   "foot_y_hard_px": 3
+  },
+  "contact_bottom_diff_warn_px": 3,
+  "contact_bottom_diff_hard_px": 7,
+  "near_white_halo_warn": 400,
+  "near_white_halo_hard": 2000,
+  "border_clearance_warn_px": 2,
+  "loop_iou_warn": 0.3
+ },
+ "hard_fail_on_multi_component": false
+}
