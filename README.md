@@ -1,59 +1,69 @@
-# Codex 明日香双形态虚拟宠物交付包 v2
+# Asuka Desktop Pet | 明日香桌面宠物
 
-本交付包用于在 **Codex** 中继续推进“明日香双形态虚拟宠物”项目。
+**An EVA-inspired, unofficial desktop pet design and animation project for Codex Desktop Pets.**
 
-## 项目目标
-制作一个适用于 Codex 的内置/官方可支持的虚拟宠物，角色为 **明日香**，采用 **精致 Q 版（约 3.5 头身）** 风格，并具有两种主要形态：
+以《新世纪福音战士》明日香为灵感的非官方桌宠设计实践，探索统一角色美术、状态动画图集与桌面端宠物接入。
 
-1. **日常形态（校服）**
-2. **工作形态（《终》白色战斗服）**
+> **Project status / 项目状态：** 校服与白色战斗服两套历史版本已完成用户实机选择及播放验证。混合形态完成最小运行测试，非完整自动换装机制。公开展示不等于开源或获得素材再分发授权。
 
-## 当前结论（已经由用户确认）
-- 不采用过低头身比的幼态 Q 版。
-- 采用 **约 3.5 头身** 的精致小型角色风格。
-- **工作形态**必须特别保留原作中自然协调的 **腰—臀—腿连续曲线**，避免臀胯拥挤、尿布感、腿部过短或臃肿。
-- **校服形态**与工作形态必须共享同一套人物骨架、脸型、发型逻辑和气质，看起来像“同一个明日香换装”，而不是两个不同小人。
-- 用户已经认可本包 `references/approved_baselines/` 中的两张基准图，后续设计应优先以它们为母版。
+## Character variants / 角色版本
 
-## 建议给 Codex 的工作顺序
-1. 先阅读 `docs/` 里的全部说明。
-2. 核对当前 Codex 版本是否支持官方 Pets / 宠物 / hatch-pet / 自定义 sprite 工作流（**先核实，不要假设支持**）。
-3. 以 `references/approved_baselines/` 中的两张图为美术母版。
-4. 先做动作与状态规划，再决定 sprite sheet / 独立 PNG / 透明背景素材的产出方式。
-5. 若官方工作流可行，再推进动画素材生产与接入；若不可行，再提出替代方案，但不要擅自修改安装文件或走高风险注入方案。
+| Variant | 角色形态 | Recorded status |
+| --- | --- | --- |
+| `asuka-school` | 日常校服 | 本地选择、播放已验证 |
+| `asuka-work` | 白色战斗服（02） | 本地选择、播放已验证 |
+| `asuka-mixed-test` | 校服 / 战斗服状态混合 | 最小任务测试通过；完整产物未入库 |
 
-## 文件结构
-- `docs/README_项目综述.md`：项目综述与当前决策摘要
-- `docs/01-工程实施说明书.md`：工程/实现层要求
-- `docs/02-美术规格书.md`：角色与视觉规格
-- `docs/03-状态与台词设计表.md`：状态、动作、气泡与台词建议
-- `docs/04-交给Codex的首轮提示词.txt`：建议直接投喂 Codex 的第一轮提示
-- `references/approved_baselines/`：已确认通过的两张基准形象图
-- `references/source_refs/`：用户提供的历史参考图与早期参考资料
-- `LICENSE`：All Rights Reserved 声明（不覆盖第三方素材）
-- `ASSET_RIGHTS.md`：第三方素材权属与再分发限制
-- `PUBLIC_RELEASE_CHECKLIST.md`：公开发布前必须完成的检查清单
+### Design highlights / 美术特色
 
-## 交付重点
-最重要的是：
-- **人物比例正确**
-- **双形态统一**
-- **工作形态的臀腿线条自然**
-- **后续所有状态图沿用相同人物骨架**
+- 约 3.5 头身的精致 Q 版；保留橙红长发、蓝眼与红色发饰。
+- 两种服装共享人物比例、脸型及角色气质。
+- 以统一动作状态和透明图集适配桌宠显示，而非开发独立桌面应用。
+
+## Engineering / 工程实现
+
+| Specification | Recorded baseline |
+| --- | --- |
+| Target | Codex Desktop Pets |
+| Standard animation | 9 states, 57 frames per outfit |
+| Extended gaze | 16 directional frames per outfit |
+| Historical extended atlas | 1536 × 2288, 8 × 11 grid |
+| Asset format | Transparent WebP |
+| Validation | Structure, visual review, hash checks, local playback |
+
+```mermaid
+flowchart LR
+    A[Character baseline] --> B[Animation assets]
+    B --> C[Sprite atlas]
+    C --> D[Quality checks]
+    D --> E[Desktop validation]
+```
+
+The mixed prototype maps different outfit rows to existing pet states. It does not implement an independent outfit-switching API or guarantee outfit locking during every task.
+
+## Project documentation / 工程文档
+
+| Document | 内容 |
+| --- | --- |
+| [Project overview](docs/README_项目综述.md) | 项目目标与历史决策 |
+| [Art specification](docs/02-美术规格书.md) | 人物比例与视觉一致性 |
+| [Integration and validation](docs/07-最终接入与验收报告_工作稿.md) | 历史接入与运行证据 |
+| [Mixed-mode experiment](docs/08-混合双形态最小测试_工作稿.md) | 状态映射实验及限制 |
+| [Agent guidelines](AGENTS.md) | 工程保护与接续约束 |
+| [Historical README](https://github.com/waynewayne893/asuka-desktop-pet/blob/1e52fc5c20b947a2570695f94c968990c32fd025/README.md) | 原始归档说明与范围 |
+
+## Reuse and limitations / 复用与边界
+
+The [Rei Desktop Pet project](https://github.com/waynewayne893/rei-desktop-pet) extends the animation workflow into a more structured, cross-platform production and validation pipeline.
+
+本仓库是历史素材与工程记录归档，并非完整源码工程。部分制作脚本、过程资产、QA 原始记录及混合版产物未纳入 Git；不能承诺从干净克隆重建或重新安装全部版本。原生桌面端兼容性以实际安装版本的验证为准。
+
+## Rights and public visibility / 权利与公开范围
+
+This is an unofficial fan project, not affiliated with or endorsed by the EVA rights holders or OpenAI. All underlying character, franchise and trademark rights remain with their respective owners.
+
+当前公开可见性不代表素材已获公开发布或再分发许可。仓库原有 [LICENSE](LICENSE) 为 All Rights Reserved，不授予第三方角色素材权利；[ASSET_RIGHTS.md](ASSET_RIGHTS.md) 与 [PUBLIC_RELEASE_CHECKLIST.md](PUBLIC_RELEASE_CHECKLIST.md) 仍记录未完成的权利与公开发布审查。未获得必要授权前，不提供新的素材下载推广或正式公开发行入口。
 
 ---
 
-## 仓库说明（Git 私有归档）
-
-本节由 2026-10-26 的 GitHub 迁移 P2 阶段追加，上文原有内容未改动。
-
-- 本仓库是**个人维护的 Codex Pets 素材与记录归档**，不是独立桌面应用，也不包含应用源码；**不能通过 `git clone` 重建宠物图集或重新安装**。
-- 仓库保存：两套已验收的官方本地宠物包（校服 / 《终》白色战斗服）、两张已批准美术母版、实施与验收文档、Git 迁移交接记录。
-- 仓库**不保存**：`work/` 制作现场（过程图、失败候选、QA 报告、制作脚本）、`references/source_refs/` 原始参考图、Codex 用户私有数据。这些仅保留在本地，可用本文件末尾的说明定位。
-- 角色形象为第三方作品（EVA 系列）的同人衍生。**Private 不等于取得授权**：未获得权利人再分发许可，不得改为 Public，也不得对外分发素材。
-- 本仓库为私有归档；根目录 `LICENSE` 是 **All Rights Reserved** 声明，不授予再分发或商用许可，并明确排除第三方角色素材。第三方素材的权属与限制见 `ASSET_RIGHTS.md`。
-- 任何公开发布必须先通过 `PUBLIC_RELEASE_CHECKLIST.md`；该清单当前不满足，因此不得公开。
-- 文档中的本机绝对路径已脱敏为 `<LOCAL_WORKTREE>` / `<LOCAL_USER_CACHE>` / `<LOCAL_USER_PATH>` 等占位符，仅用于本机复现说明，不构成可移植配置。
-- 本机安装位置：`%USERPROFILE%\.codex\pets\asuka-school\`、`%USERPROFILE%\.codex\pets\asuka-work\`、`%USERPROFILE%\.codex\pets\asuka-mixed-test\`。验收状态见 `docs/07-最终接入与验收报告_工作稿.md` 与 `docs/08-混合双形态最小测试_工作稿.md`。
-- 第三只混合测试（`asuka-mixed-test`）的图集位于本地 `work/phase3_20261025/mixed-test/`，**按当前范围未纳入仓库**；如需归档，须另行确认。
-
+*Personal engineering portfolio · Character design · Sprite animation · Evidence-based validation*
