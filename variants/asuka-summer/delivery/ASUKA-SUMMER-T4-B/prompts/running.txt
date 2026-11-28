@@ -1,0 +1,16 @@
+Create one six-frame "working" source strip, the state that plays while an assistant is busy on a task: a single wide horizontal row of exactly six complete full-body figures in playback order, evenly spaced with generous transparent gutters and wide outer margins. This is concentrated thinking, not running. Reference 1 is the frozen appearance and body-proportion master: match its face, cel-painted linework, small slender head, long legs and body proportions exactly, and do not enlarge the head. Reference 2 is the approved idle strip: use it for the stance, scale and style only; same camera, same figure scale, same foot positions in every frame.
+
+Front-facing three-quarter view, both feet flat and planted at identical positions in all six frames, no stepping and no weight shift. The thinker pose: her anatomical RIGHT hand (screen left, bare wrist) is raised with a curled index finger resting at her chin or cheek. Her anatomical LEFT forearm (screen right) is held across her waist supporting the right elbow, so the red watch is clearly readable in every frame. Eyes focused with slightly lowered brows and a small concentrated smirk; she stays confident, not worried.
+1 settle into the pose: the right hand arrives at the chin, eyes forward and focused.
+2 head tilts a few degrees toward screen right, eyes glance up and to screen left as if reading or thinking.
+3 the finger taps the chin, head tilts the other way, eyes glance to screen right, brows lowered.
+4 blink: eyes fully closed, brows and smirk kept, pose otherwise unchanged.
+5 eyes open again, a tiny nod with the chin dipping toward the hand, the smirk lifting slightly as if she has an idea.
+6 almost identical to frame 1, so the loop repeats smoothly.
+Keep height, shoulders, hips and both leg drawings stable; only head angle, eyes, finger, and the hair and hem tips move by small amounts.
+
+Watch: exactly one red wristwatch, a thin cherry-red strap with a small case, the same cherry red as the hair clips and Mary Jane shoes, on her anatomical LEFT wrist only. Her anatomical RIGHT wrist is always bare. Never put a red band on both wrists, never move the watch to the right wrist.
+
+Keep the approved look: long copper-orange hair with the same asymmetric bangs and cowlick, both glossy cherry-red hair clips, blue eyes, pale butter-yellow flared sweetheart-neckline dress with two tied shoulder bows, blue-violet choker, red strapped Mary Jane shoes.
+
+Draw all six frames in one consistent hand and arm drawing style, with small continuous changes between neighbouring frames. Exactly six complete figures in one horizontal row, no pixel touching the image border or a neighbouring figure's space. True transparent background (real alpha). No text, numbers, guide marks, shadows, ground, props (no laptop, tablet, paper or pen), thought bubbles, motion lines or effects.

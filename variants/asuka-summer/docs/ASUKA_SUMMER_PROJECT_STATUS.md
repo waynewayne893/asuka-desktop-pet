@@ -3,7 +3,7 @@
 - 更新：2026-11-28（America/Tijuana，UTC-8）｜候选 Pet ID：`asuka-summer`｜平台：Codex Desktop Pets｜形态：单形态，全状态保持黄色连衣裙
 - 计划位置：Asuka 仓库 `variants/asuka-summer/`（工作分支 `variant/asuka-summer-init`，已推送到 GitHub）
 - 本项目是通用技能 **Desktop Pet Developer V1.0** 的首次实际验证案例。可移植技能说明见工程基线仓库 [docs/DESKTOP_PET_DEVELOPER_SKILL.md](https://github.com/waynewayne893/rei-desktop-pet/blob/main/docs/DESKTOP_PET_DEVELOPER_SKILL.md)（通用流程，不含本角色的专用参数）。
-- 总状态：**T3 静态母版已冻结。T4 首批（idle 6 帧 + running-right v7 8 帧）已于 2026-11-28 获用户人工美术验收；用户批准本批并要求开始下一批。其余标准状态与 T5 未开始；无运行时 PASS。权利仍未核实。**
+- 总状态：**T3 静态母版已冻结。T4 首批（idle 6 帧 + running-right v7 8 帧）已于 2026-11-28 获用户人工美术验收。T4 第二批已启动（脚手架与 Codex 提示词已入分支）：running-left 8、waving 4、jumping 5、running 6，共 23 帧，待 Codex 交付。批次 3（failed / waiting / review + 16 个方向注视帧）与 T5 未开始；无运行时 PASS。权利仍未核实。**
 
 ## 1. 阶段状态
 
@@ -12,9 +12,9 @@
 | T1 公开展示与安全审计 | **已完成（只读）** | `docs/PUBLIC_SHOWCASE_REPORT.md`；PR #1/#2 均 OPEN、clean、无冲突；未合并、未改任何设置 |
 | T2 工程复用初始化 | **已完成（文档）** | `docs/ASUKA_SUMMER_REUSE_MATRIX.md`；Rei v2 协议已实测核验（88 格 = 57+16+1+14） |
 | T3 静态母版标准化 | **静态母版已冻结（FROZEN）**：用户于 2026-11-27 批准尺寸（与 Asuka 一致：约 196 px / 脚底 (96,202)）及整体美术（评语：表情很自信，很有那个感觉） | `masters/ASUKA_SUMMER_ART_FREEZE_MANIFEST.json`；原图 SHA-256 `7ab5ddfd…2998`；192×208 单格；明暗背景原生尺寸与 4× 预览见 `qa/` |
-| T4 动画资产生产 | **首批已获人工美术验收（2026-11-28）**。仍采用外部美术资产输入模式：Codex 生成真实动作帧；本助手做接收、标准化、QA、预览与工作分支持久化。Cheng Guo 对 running-right v7（来源提交 [`a188b6d`](https://github.com/waynewayne893/asuka-desktop-pet/commit/a188b6ddf7e60322147d5237952e478ddd7a5bff)）评语「可以过，没问题」，随后说「推送并且开始下一批」。按此，**user approved batch 1 and requested next batch**：idle 6 帧与 running-right v7 8 帧一并视为本批通过。跑步锚点为接触帧对齐（接触帧 00/04 脚底线 y=202，统一缩放 s≈0.3976）。已验收帧不再重做。已知保留备注：1→2 / 5→6 换臂较硬；腿复用 v4，00/04、01/05、02/06、03/07 下半身几乎相同。**无运行时 PASS。** 其余标准状态未开始。 | `docs/T4_BATCH1_INTAKE.md` · `qa/T4_BATCH1_V7/` · `frames/idle/` · `frames/running-right/` |
+| T4 动画资产生产 | **首批已获人工美术验收（2026-11-28）**。仍采用外部美术资产输入模式：Codex 生成真实动作帧；本助手做接收、标准化、QA、预览与工作分支持久化。Cheng Guo 对 running-right v7（来源提交 [`a188b6d`](https://github.com/waynewayne893/asuka-desktop-pet/commit/a188b6ddf7e60322147d5237952e478ddd7a5bff)）评语「可以过，没问题」，随后说「推送并且开始下一批」。按此，**user approved batch 1 and requested next batch**：idle 6 帧与 running-right v7 8 帧一并视为本批通过。跑步锚点为接触帧对齐（接触帧 00/04 脚底线 y=202，统一缩放 s≈0.3976）。已验收帧不再重做。已知保留备注：1→2 / 5→6 换臂较硬；腿复用 v4，00/04、01/05、02/06、03/07 下半身几乎相同。**无运行时 PASS。** **第二批已启动（2026-11-28）**：`running-left` 8、`waving` 4、`jumping` 5、`running` 6（共 23 帧）。默认约定：`running-left` **重新生成、不得镜像** running-right（镜像会把红表翻到解剖右腕）；`jumping` 低跳约身高 12–15%，整行标准化后站立等效高度约比 idle 小 12%，**待用户确认该尺寸可接受**；状态名 `running` 在 Codex Pets 中是**工作/专注思考姿态**，不是横向跑步。脚手架与可粘贴提示词已入分支（`docs/T4_BATCH2_INTAKE.md`、`docs/T4_BATCH2_CODEX_PROMPTS.md`、`tools/t4_batch2_qa.py`、`delivery/ASUKA-SUMMER-T4-B/prompts/`）。尚无第二批帧。批次 3（failed 8、waiting 6、review 6、16 个方向注视帧；R0C6 取已验收 idle_00）未开始。 | `docs/T4_BATCH1_INTAKE.md` · `qa/T4_BATCH1_V7/` · `frames/idle/` · `frames/running-right/` · `docs/T4_BATCH2_INTAKE.md` · `delivery/ASUKA-SUMMER-T4-B/` |
 | T5 最终装配与运行验收 | **未开始** | 无 spritesheet.webp / pet.json / ZIP / SHA256SUMS；无任何实机测试，**不得标 PASS** |
-| T6 GitHub 持久化与归档 | **部分进行中** | 工作分支 `variant/asuka-summer-init` 已在 GitHub（含冻结母版与 T4 交付原图）。2026-11-28 经用户明确要求，将首批规范化验收格与 QA 记录推送到同一分支。未合并 `main`、未开 PR、未 force-push、未改写历史、未改 LICENSE/可见性。权利仍未核实。未做独立下载恢复测试；未提出本地清理。 |
+| T6 GitHub 持久化与归档 | **部分进行中** | 工作分支 `variant/asuka-summer-init` 已在 GitHub（含冻结母版与 T4 交付原图）。2026-11-28 经用户明确要求（「推送并且开始下一批」），先将首批规范化验收格与 QA 记录推送到同一分支，随后推入 T4 第二批脚手架（交接说明、Codex 提示词、姿态感知 QA 工具与空交付目录）。未合并 `main`、未开 PR、未 force-push、未改写历史、未改 LICENSE/可见性。权利仍未核实。未做独立下载恢复测试；未提出本地清理。 |
 
 ## 2. T3 关键事实与待用户决定
 
@@ -43,12 +43,12 @@
 2. 仓库可见性/素材公开处理（Asuka 与 Rei 的 R1/R2）、历史重写、LICENSE 选择。
 3. About、Topics、Secret scanning 等仓库设置变更。
 4. 将本工作分支合并到 `main`、开 PR、force-push、重写历史，或变更 LICENSE / 仓库可见性。`variant/asuka-summer-init` 已在公开远端；2026-11-28 的推送仅限该分支上的 QA 记录与规范化验收格，且经用户明确要求。权利仍未核实。
-5. ~~指定并交付 T4 首批动作帧~~ **已于 2026-11-28 完成并获人工验收**（idle 6 + running-right v7）。下一批状态与提示词尚未开做。本助手不生成新的角色美术。
+5. ~~指定并交付 T4 首批动作帧~~ **已于 2026-11-28 完成并获人工验收**（idle 6 + running-right v7）。T4 第二批脚手架与 Codex 提示词已入本分支，待 Codex 向 `delivery/ASUKA-SUMMER-T4-B/` 交付 23 帧后再做接收与标准化。本助手不生成新的角色美术。
 
 ## 5. 接续说明（给 T4–T6）
 
 - **只读**：`references/asuka-summer-user-master_original.png`（SHA-256 `7ab5ddfd6075ec6b77cd934748fc9b4f2452599865bcbdf39ee05659fd1c2998`）。不得改动、重生成或覆盖。
 - 重算静态母版与预览：`python3 tools/build_static_master.py --source references/asuka-summer-user-master_original.png --asuka-sheet <asuka>/delivery/asuka-v2_20261026/asuka-school/spritesheet.webp --asuka-sheet2 <…>/asuka-work/spritesheet.webp --out-root .`（Python 3.11+、Pillow、numpy；本箱 Pillow 13.0.0）。
-- T4 首批（idle 6 + running-right v7 8）已于 2026-11-28 获用户验收并入库 `frames/`。已验收帧禁止重复生成。其余标准状态与 16 个方向注视帧须等下一批交付后再做；本助手可做标准化、QA、预览与文档，不生成新的角色美术。
+- T4 首批（idle 6 + running-right v7 8）已于 2026-11-28 获用户验收并入库 `frames/`。已验收帧禁止重复生成。第二批（running-left 8、waving 4、jumping 5、running 6）提示词与接收工具已就绪，待 Codex 交付后再做标准化与 QA。批次 3 为 failed / waiting / review 与 16 个方向注视帧。本助手可做标准化、QA、预览与文档，不生成新的角色美术。
 - T5 装配：优先 Rei `fix/p4d-package-integrity` 的 `rei_atlas_tools.py`/`p4d_assemble.py`（参数化为单形态）；R0C6 取已验收 `idle/00`；新 ID `asuka-summer`，不覆盖 asuka-*/rei-*。
 - Rei 参考分支：`fix/p4d-package-integrity@58e9fe1aff810dd4e64b4605f4f29b32c6b24b14`；Asuka 参考：`main@1e52fc5c20b947a2570695f94c968990c32fd025`。

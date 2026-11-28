@@ -1,4 +1,4 @@
-# frames/｜T4 首批动作帧（仅 idle + running-right）
+# frames/｜T4 动作帧（已验收：idle + running-right；第二批待收）
 
 本目录只接收用户自有或已授权管线产出的动作帧。**禁止**用仿射变形或生图占位冒充动作。冻结母版不得改动。
 
@@ -7,16 +7,28 @@
 | `idle` | 6 | `idle/idle_00.png` … `idle_05.png` | `_incoming/idle/` |
 | `running-right` | 8 | `running-right/running-right_00.png` … `running-right_07.png` | `_incoming/running-right/` |
 
-其余状态（running-left、waving、jumping、failed、waiting、running、review、注视）**本批不接收**。
+已验收状态之外，第二批只先开放投放目录，规范化格要等 Codex 交付并验收后再写入：
+
+| 状态 | 帧数 | 批次 | 原始投放 / 交付目录 |
+| --- | ---: | :---: | --- |
+| `running-left` | 8 | 2 | `_incoming/running-left/` 或 `delivery/ASUKA-SUMMER-T4-B/running-left/` |
+| `waving` | 4 | 2 | `_incoming/waving/` 或 `delivery/ASUKA-SUMMER-T4-B/waving/` |
+| `jumping` | 5 | 2 | `_incoming/jumping/` 或 `delivery/ASUKA-SUMMER-T4-B/jumping/` |
+| `running` | 6 | 2 | `_incoming/running/` 或 `delivery/ASUKA-SUMMER-T4-B/running/`（工作/专注姿态，不是跑步） |
+
+`failed`、`waiting`、`review` 与 16 个方向注视帧属批次 3，本批仍不接收。`running-left` 必须重新生成，不得镜像 `running-right`。
 
 标准化与 QA：
 
 ```bash
+# 第一批（已验收，一般不必再跑）
 python3 variants/asuka-summer/tools/t4_batch1_qa.py --root variants/asuka-summer
+# 第二批
+python3 variants/asuka-summer/tools/t4_batch2_qa.py --root variants/asuka-summer --incoming variants/asuka-summer/delivery/ASUKA-SUMMER-T4-B --state batch2
 ```
 
-详见 [docs/T4_BATCH1_INTAKE.md](../docs/T4_BATCH1_INTAKE.md)。
+详见 [docs/T4_BATCH1_INTAKE.md](../docs/T4_BATCH1_INTAKE.md) 与 [docs/T4_BATCH2_INTAKE.md](../docs/T4_BATCH2_INTAKE.md)。
 
 ## 当前入库（2026-11-28）
 
-T4 首批规范化验收格已写入 `idle/`（6）与 `running-right/`（v7，8）。用户（Cheng Guo）于 2026-11-28 批准本批并要求开始下一批。记录见 [qa/T4_BATCH1_V7/](../qa/T4_BATCH1_V7/)。已验收帧不再重做。其余状态本批仍不接收。不是运行时 PASS；权利仍未核实。
+T4 首批规范化验收格已写入 `idle/`（6）与 `running-right/`（v7，8）。用户（Cheng Guo）于 2026-11-28 批准本批并要求开始下一批。记录见 [qa/T4_BATCH1_V7/](../qa/T4_BATCH1_V7/)。已验收帧不再重做。第二批投放目录已建好，尚无规范化格。不是运行时 PASS；权利仍未核实。

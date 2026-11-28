@@ -4,5 +4,13 @@
 !README.md
 !idle/
 !running-right/
+!running-left/
+!waving/
+!jumping/
+!running/
 !idle/.gitkeep
 !running-right/.gitkeep
+!running-left/.gitkeep
+!waving/.gitkeep
+!jumping/.gitkeep
+!running/.gitkeep
