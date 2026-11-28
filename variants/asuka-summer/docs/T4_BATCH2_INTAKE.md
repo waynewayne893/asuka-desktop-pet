@@ -1,6 +1,6 @@
 # T4 第二批动作交接说明｜running-left 8 + waving 4 + jumping 5 + running 6（共 23 帧）
 
-状态：**本地草案，未推送**。批次 1（idle 6 + running-right 8，v7，提交 `a188b6d`）已由用户验收，不再重做。冻结母版 196 px、脚底锚点 (96, 202) 不变。动作帧只来自用户的 Codex 生产管线；本仓库工具只做标准化（缩放+平移）、QA、预览、装配。
+状态：**Codex 已于提交 [`3534f1d`](https://github.com/waynewayne893/asuka-desktop-pet/commit/3534f1d1503baa6e050c199bbab5e42d2f504afa) 交付本批 23 帧**（2026-11-28）。批次 1（idle 6 + running-right 8，v7，提交 `a188b6d`）已由用户验收，不再重做。冻结母版 196 px、脚底锚点 (96, 202) 不变。动作帧只来自用户的 Codex 生产管线；本仓库工具只做标准化（缩放+平移）、QA、预览、装配。自动化 QA（`qa/T4_BATCH2_3534F1D/`）：四个状态均为 PASS_AUTOMATED，**不等于美术验收**。建议修订 running-left（摆臂节奏 + 远侧右腕淡红褶痕）；waving / running / jumping 待用户审图（jumping 整行约比 idle 小 13%、头相对略大；waving 张嘴笑；思考态动作很轻）。修订提示词：`delivery/ASUKA-SUMMER-T4-B/prompts/running-left_revision_v13_note.txt`。规范化格尚未写入 `frames/`。
 
 ## 1. 状态表（来源：Rei v2 `rei_atlas_tools.py` ROW_SPECS / ROW_DURATIONS @ `fix/p4d-package-integrity` 58e9fe1；`CODEX_PETS_COMPATIBILITY.md`）
 
@@ -59,3 +59,11 @@ python3 tools/t4_batch2_qa.py --root . --selftest
 ## 6. 人工验收
 
 见 `qa/T4_BATCH2_QA_TEMPLATE.md`。自动化 `PASS_AUTOMATED` 不等于验收。
+
+## 7. 本批交付与自动化 QA（2026-11-28）
+
+- 来源提交：[`3534f1d`](https://github.com/waynewayne893/asuka-desktop-pet/commit/3534f1d1503baa6e050c199bbab5e42d2f504afa)（`delivery/ASUKA-SUMMER-T4-B/`：running-left 选用 v9，12 版中选；jumping 选用 v6，6 版中选；waving / running 各 v1）。
+- 接收命令：`python3 tools/t4_batch2_qa.py --root . --incoming delivery/ASUKA-SUMMER-T4-B --out <dir> --state batch2`。四个状态均为 **PASS_AUTOMATED**（0 错误）。脚本通过 ≠ 美术验收。
+- running-left：**建议让 Codex 再改**（戴表近臂仅第 4、5 帧在前，2→3 / 4→5 硬翻；远侧右腕第 1、4、6 帧有淡红褶痕）。可粘贴修订说明：`delivery/ASUKA-SUMMER-T4-B/prompts/running-left_revision_v13_note.txt`。
+- waving / running / jumping：**待用户人工验收**。待确认：jumping 站立等效高度约 170 px（目标 166–172，比 idle 小约 13%），头像素与 idle 接近故相对略大；waving 前 3 帧张嘴笑；思考态动作很轻。
+- 证据：`qa/T4_BATCH2_3534F1D/`。未将规范化格写入 `frames/`。
