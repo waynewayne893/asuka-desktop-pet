@@ -53,7 +53,7 @@
 | **A** | **QA 分层方法**：结构 → 透明边缘/裁切 → 逐行运动 → 方向 → 盲检 → 编码 → 本机运行；`row-evidence.json` / `attempt-qa.json` 证据格式；人工验收台账 `ACCEPTANCE_LEDGER.json` 的“资产哈希绑定”做法。 | 沿用流程与 JSON 结构。 |
 | **A** | **`pet.json` 模板**：`id / displayName / description / spriteVersionNumber=2 / spritesheetPath`。 | 新 ID `asuka-summer`；安装前确认目标目录不存在，不覆盖 asuka-*/rei-*。 |
 | **B** | **静态母版适配** `02_标准化母版/build_static_masters.py` 的 `sample()`：Lanczos、统一浮点源框、脚底轴取最低 26 行 alpha≥128 的中点、alpha<8 清零。该脚本内 `HEIGHT=180`（P3 初版），P3-FIX 比较 180/188/194 后**冻结为 188 px**；脚本依赖 scipy、写死 `C:/Windows/Fonts`。 | 已抽成参数化 `tools/build_static_master.py`（高度/锚点可传参、仅 Pillow+numpy、无盘符）。**黄裙母版自带 alpha，无需去背**，只做 alpha<8 清零。 |
-| **B** | **尺寸/锚点取值**：Rei 188 px、(96,195)（实测 rei-school 标准格高度中位 188、底边中位 195）。现有 Asuka 实显更大：school 标准格高度中位 193（idle 首格 198）、底边中位 201（idle 首格 203）；work 同为 193/201。 | 初始候选按任务书用 188/(96,195)；同时给出“贴近 Asuka”的仅预览备选（196 px / y=202）。**需用户拍板**，冻结后全部帧共用。 |
+| **B** | **尺寸/锚点取值**：Rei 188 px、(96,195)（实测 rei-school 标准格高度中位 188、底边中位 195）。现有 Asuka 实显更大：school 标准格高度中位 193（idle 首格 198）、底边中位 201（idle 首格 203）；work 同为 193/201。 | **已定（用户 2026-11-27 批准）：采用贴近 Asuka 的 196 px / 脚底 (96,202)**；Rei 188/(96,195) 仅作预览备选。全部帧共用。 |
 | **B** | **装配/打包** `p4d_assemble.py`（1116 行）：88 格装配、R0C6 取 idle/00、264 格离线 QA、确定性 ZIP、两层完整性（外层 SHA256SUMS + 内层 PAYLOAD_MANIFEST）、10 项完整性测试。当前硬编码 3 个 Rei 形态与目录名。 | T5 参数化为单形态 `asuka-summer`；保留两层完整性与幂等打包逻辑。 |
 | **B** | **云端可复现流程**（`REPRODUCIBILITY.md`、`CLOUD_RUNTIME_LOCK.txt`：Ubuntu 24.04 / Python 3.12 / Pillow 13.0.0 / libwebp 1.6.0）。本箱 Pillow 13.0.0，一致。 | 新增 `variants/asuka-summer` 的运行锁与恢复说明；干净克隆复算测试放 T6。 |
 | **B** | **人工验收中心** `build_review_center.py` + Review-Center 静态页（离线可开）。 | 可选：为黄裙首批 idle/running-right 生成评审页。 |
@@ -70,6 +70,6 @@
 
 1. **生图/动画生产**：Rei 以 Codex Cloud 美术管线（`CODEX_CLOUD_ART_PIPELINE_QUALIFIED`，校服 waiting 六帧与黑服四方向）产帧；本助手不负责新角色动作帧的生成（T4），也无原生 Alpha 生图证据。
 2. **连通域规则**：见第 1 节发现 2。
-3. **尺寸一致性**：见 B 行，需用户拍板 188 vs 约 196。
+3. **尺寸一致性**：见 B 行，已定为约 196 px（用户 2026-11-27 批准）；188 为备选。
 4. **形象一致性**：黄裙母版相对既有 Asuka 基准，腿更长、头占比更小、发量更大（目测，未量化），是否仍满足“约 3.5 头身精致 Q 版”需用户判断。
 5. **权利**：角色为第三方作品同人；黄裙母版权利未核实，不得入公开仓库（见 PUBLIC_SHOWCASE_REPORT.md）。

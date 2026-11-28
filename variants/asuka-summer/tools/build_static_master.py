@@ -103,7 +103,7 @@ def guides(im, anchor, scale=1):
     return im
 
 
-def sheet(tiles, labels, bgcolor, scale, anchor_y=None):
+def sheet(tiles, labels, bgcolor, scale, anchor=(96, 195)):
     f = font(12)
     tw, th = CELL[0] * scale, CELL[1] * scale
     pad = 8
@@ -115,7 +115,7 @@ def sheet(tiles, labels, bgcolor, scale, anchor_y=None):
         tile = over(t, bgcolor)
         if scale > 1:
             tile = up4(tile)
-        tile = guides(tile, (96, 195), scale)
+        tile = guides(tile, anchor, scale)
         out.paste(tile, (x, pad + 40))
         for k, line in enumerate(lab.split('\n')):
             d.text((x, pad + k * 14), line, fill=txt, font=f)
@@ -128,10 +128,10 @@ def main():
     ap.add_argument('--asuka-sheet')
     ap.add_argument('--asuka-sheet2')
     ap.add_argument('--out-root', default='.')
-    ap.add_argument('--height', type=int, default=188)
-    ap.add_argument('--anchor', type=int, nargs=2, default=(96, 195))
-    ap.add_argument('--alt-height', type=int, default=196)
-    ap.add_argument('--alt-anchor-y', type=int, default=202)
+    ap.add_argument('--height', type=int, default=196)
+    ap.add_argument('--anchor', type=int, nargs=2, default=(96, 202))
+    ap.add_argument('--alt-height', type=int, default=188)
+    ap.add_argument('--alt-anchor-y', type=int, default=195)
     a = ap.parse_args()
     root = Path(a.out_root)
     (root / 'masters').mkdir(exist_ok=True); (root / 'qa').mkdir(exist_ok=True)
@@ -141,19 +141,19 @@ def main():
     cell, info = fit_cell(derived, a.height, tuple(a.anchor))
     cell.save(root / 'masters/asuka-summer-cell-192x208.png')
     alt, alt_info = fit_cell(derived, a.alt_height, (96, a.alt_anchor_y))
-    alt.save(root / 'qa/_alt_asuka_matched_cell-192x208_PREVIEW_ONLY.png')
+    alt.save(root / 'qa/_alt_rei188_cell-192x208_PREVIEW_ONLY.png')
     # previews
     for name, color in (('light', LIGHT), ('dark', DARK)):
         over(cell, color).convert('RGB').save(root / f'qa/summer_native_192x208_{name}.png')
         up4(over(cell, color)).convert('RGB').save(root / f'qa/summer_4x_nearest_{name}.png')
     if a.asuka_sheet:
         tiles = [cell, alt, asuka_cell(a.asuka_sheet)]
-        labels = [f'asuka-summer\n{a.height}px / anchor {tuple(a.anchor)}', f'summer ALT (preview)\n{a.alt_height}px / y={a.alt_anchor_y}', 'asuka-school idle R0C0\n(existing delivery)']
+        labels = [f'asuka-summer (approved size)\n{a.height}px / anchor {tuple(a.anchor)}', f'summer ALT Rei 188 (preview)\n{a.alt_height}px / y={a.alt_anchor_y}', 'asuka-school idle R0C0\n(existing delivery)']
         if a.asuka_sheet2:
             tiles.append(asuka_cell(a.asuka_sheet2)); labels.append('asuka-work idle R0C0\n(existing delivery)')
         for name, color in (('light', LIGHT), ('dark', DARK)):
-            sheet(tiles, labels, color, 1).convert('RGB').save(root / f'qa/compare_vs_asuka_native_{name}.png')
-            sheet(tiles, labels, color, 4).convert('RGB').save(root / f'qa/compare_vs_asuka_4x_nearest_{name}.png')
+            sheet(tiles, labels, color, 1, tuple(a.anchor)).convert('RGB').save(root / f'qa/compare_vs_asuka_native_{name}.png')
+            sheet(tiles, labels, color, 4, tuple(a.anchor)).convert('RGB').save(root / f'qa/compare_vs_asuka_4x_nearest_{name}.png')
     json.dump({'primary': info, 'alt_preview_only': alt_info}, open(root / 'qa/fit_params.json', 'w'), indent=2)
     print(json.dumps({'primary': info, 'alt': alt_info}, indent=1))
 
