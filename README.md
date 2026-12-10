@@ -1,6 +1,6 @@
 # Asuka Desktop Pet | 明日香桌面宠物
 
-**EVA Desktop Pets Series** · [Asuka](https://github.com/waynewayne893/asuka-desktop-pet) · [Rei](https://github.com/waynewayne893/rei-desktop-pet)
+**EVA Desktop Pets Series** · [Asuka](https://github.com/waynewayne893/asuka-desktop-pet) · [Rei](https://github.com/waynewayne893/rei-desktop-pet) · [DSH Desktop Pet](https://github.com/waynewayne893/DSH-Desktop-Pet)
 
 **An EVA-inspired, unofficial desktop pet design and animation project for Codex Desktop Pets.**
 
@@ -104,9 +104,13 @@ The [Rei Desktop Pet project](https://github.com/waynewayne893/rei-desktop-pet) 
 
 ## Rights and public visibility / 权利与公开范围
 
-This is an unofficial fan project, not affiliated with or endorsed by the EVA rights holders or OpenAI. All underlying character, franchise and trademark rights remain with their respective owners.
+**Unofficial, fan-made, non-commercial.** Neon Genesis Evangelion characters, names, designs and trademarks belong to their respective rights holders (khara, Inc., GAINAX and other licensors). This project is not affiliated with, endorsed by or sponsored by them or OpenAI. Rights have **not** been cleared; nothing here is a license to the character material.
 
-当前公开可见性不代表素材已获公开发布或再分发许可。仓库原有 [LICENSE](LICENSE) 为 All Rights Reserved，不授予第三方角色素材权利；[ASSET_RIGHTS.md](ASSET_RIGHTS.md) 与 [PUBLIC_RELEASE_CHECKLIST.md](PUBLIC_RELEASE_CHECKLIST.md) 仍记录未完成的权利与公开发布审查。其中 **明日香·黄裙夏日版 V1.0** 的 Release 是仓库所有者在知晓权利风险后于 2026-11-28 明确决定发布的，素材权利**仍未核实**，该 Release 不构成授权；相关素材存在被权利人要求下架的风险。校服 / 战斗服历史版本仍不提供下载推广入口。
+**非官方粉丝自制作品，非商业用途。** 《新世纪福音战士》角色、名称、设计及商标归其各自权利人所有（khara、GAINAX 及其他授权方）。本项目与上述权利人、OpenAI 均无关联，也未获其认可或赞助。素材权利**未经核实**，本仓库不授予任何角色素材的许可。
+
+**Takedown / 下架：** If you are a rights holder and want any content removed, please [open an issue](https://github.com/waynewayne893/asuka-desktop-pet/issues) or contact [@waynewayne893](https://github.com/waynewayne893) on GitHub — the owner will promptly remove the affected content upon receiving the notice. 权利人如需下架，请[提交 issue](https://github.com/waynewayne893/asuka-desktop-pet/issues) 或通过 GitHub 联系 [@waynewayne893](https://github.com/waynewayne893)，收到下架通知后将及时下架相关内容。
+
+当前公开可见性不代表素材已获公开发布或再分发许可。仓库原有 [LICENSE](LICENSE) 为 All Rights Reserved，不授予第三方角色素材权利；[ASSET_RIGHTS.md](ASSET_RIGHTS.md) 与 [PUBLIC_RELEASE_CHECKLIST.md](PUBLIC_RELEASE_CHECKLIST.md) 仍记录未完成的权利与公开发布审查。其中 **明日香·黄裙夏日版 V1.0** 的 Release 是仓库所有者在知晓权利风险后于 2026-11-28 明确决定发布的，素材权利**仍未核实**，该 Release 不构成授权；相关素材存在被权利人要求下架的风险。校服 / 战斗服历史版本未单独发布 Release；自 2026-12-10 起，它们与黄裙夏日版一起按所有者决定内置于 [DSH Desktop Pet](https://github.com/waynewayne893/DSH-Desktop-Pet) 预发布中（同样未核实权利）。
 
 ---
 
